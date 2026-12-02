@@ -684,15 +684,15 @@ def create_item_with_correct_classification(world: PerfectDarkWorld, name: str) 
     classification = DEFAULT_ITEM_CLASSIFICATIONS[name]
 
     if world.options.mission_logic >= MissionLogic.option_veteran \
-            and world.options.agent \
-            and not world.options.special_agent \
-            and not world.options.perfect_agent \
+            and "Agent" in world.options.difficulties \
+            and not "Special Agent" in world.options.difficulties \
+            and not "Perfect Agent" in world.options.difficulties \
             and name == "President Scanner":
         classification = ItemClassification.useful
 
     if world.options.mission_logic >= MissionLogic.option_hard \
             and not world.options.device_training \
-            and not world.options.perfect_agent \
+            and not "Perfect Agent" in world.options.difficulties \
             and not world.options.pickupsanity \
             and name == "Night Vision":
         classification = ItemClassification.useful
@@ -726,10 +726,10 @@ def create_item_with_correct_classification(world: PerfectDarkWorld, name: str) 
         classification = ItemClassification.progression | ItemClassification.useful
 
     if (has_challenges(world) and world.options.challenge_logic.value == ChallengeLogic.option_hard) \
-            and not (world.options.pickupsanity and world.options.agent) \
+            and not (world.options.pickupsanity and "Agent" in world.options.difficulties) \
             and not world.options.device_training \
-            and not world.options.special_agent \
-            and not world.options.perfect_agent \
+            and not "Special Agent" in world.options.difficulties \
+            and not "Perfect Agent" in world.options.difficulties \
             and world.options.mission_logic.value >= MissionLogic.option_hard \
             and name == "Cloaking Device":
         classification = ItemClassification.useful
@@ -759,17 +759,17 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             itempool.append(world.create_item("Lab Clothes"))
         
         if (has_mission(world, "G5 Building")
-            or (world.options.perfect_agent and has_mission(world, "Deep Sea"))):
+            or ("Perfect Agent" in world.options.difficulties and has_mission(world, "Deep Sea"))):
             itempool.append(world.create_item("Backup Disk"))
         
         if has_mission(world, "Carrington Villa"):
             itempool.append(world.create_item("Cellar Key Card"))
 
-    if (world.options.special_agent or world.options.perfect_agent or world.options.glassanity) \
+    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties or world.options.glassanity) \
             and has_mission(world, "A51 Escape"):
         itempool.append(world.create_item("Alien Medpack"))
 
-    if (world.options.special_agent or world.options.perfect_agent) \
+    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) \
             and (has_mission(world, "Air Base") or has_mission(world, "Air Force One")):
         itempool.append(world.create_item("Suitcase"))
         
@@ -787,14 +787,14 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             or world.options.device_training \
             or (has_any_difficulty(world) 
                 and (has_mission(world, "dD Investigation") or has_mission(world, "Chicago") or has_mission(world, "CI Defense"))) \
-            or (world.options.perfect_agent and has_mission(world, "A51 Rescue")) \
+            or ("Perfect Agent" in world.options.difficulties and has_mission(world, "A51 Rescue")) \
             or (world.options.glassanity and has_mission(world, "dD Investigation")):
         itempool.append(world.create_item("Data Uplink"))
 
     if world.options.device_training \
             or ((world.options.pickupsanity or has_any_difficulty(world) or world.options.glassanity) 
                 and has_mission(world, "dD Extraction")) \
-            or (world.options.perfect_agent and has_mission(world, "dD Investigation")) \
+            or ("Perfect Agent" in world.options.difficulties and has_mission(world, "dD Investigation")) \
             or (world.options.pickupsanity and has_mission(world, "Crash Site")):
         itempool.append(world.create_item("Night Vision"))
         
@@ -815,14 +815,14 @@ def create_all_items(world:PerfectDarkWorld) -> None:
 
     if world.options.device_training \
             or (has_any_difficulty(world) and has_mission(world, "Pelagic II")) \
-            or ((world.options.special_agent or world.options.perfect_agent) and has_mission(world, "A51 Rescue")):
+            or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "A51 Rescue")):
         itempool.append(world.create_item("X-Ray Scanner"))
 
     if world.options.device_training \
             or (has_any_difficulty(world) and has_mission(world, "G5 Building")):
         itempool.append(world.create_item("Door Decoder"))
 
-    if world.options.perfect_agent:
+    if "Perfect Agent" in world.options.difficulties:
         if has_mission(world, "Chicago"):
             itempool.append(world.create_item("Tracer Bug"))
 
@@ -836,17 +836,17 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             itempool.append(world.create_item("Shield Tech Item"))
 
     # Items in both Special and Perfect Agent
-    if (world.options.special_agent or world.options.perfect_agent) \
+    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) \
             and has_mission(world, "Mr. Blonde's Revenge"):
         itempool.append(world.create_item("Skedar Bomb"))
 
-    if (world.options.pickupsanity or world.options.special_agent or world.options.perfect_agent) \
+    if (world.options.pickupsanity or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) \
             and has_mission(world, "A51 Infiltration"):
         itempool.append(world.create_item("Comms Rider"))
 
     # Create ECM Mine
     if world.options.device_training \
-            or ((world.options.special_agent or world.options.perfect_agent)
+            or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties)
                 and has_mission(world, "dD Defection")):
         itempool.append(world.create_item("ECM Mine"))
 
@@ -854,8 +854,8 @@ def create_all_items(world:PerfectDarkWorld) -> None:
         itempool.append(world.create_item("Briefcase"))
 
     # Shield
-    if world.options.agent \
-            or world.options.special_agent \
+    if "Agent" in world.options.difficulties \
+            or "Special Agent" in world.options.difficulties \
             or world.options.pickupsanity \
             or has_challenges(world):
         itempool.append(world.create_item("Shield"))
@@ -881,9 +881,9 @@ def create_all_items(world:PerfectDarkWorld) -> None:
 
     # Create key cards
     if world.options.master_key:
-        if ((world.options.special_agent or world.options.perfect_agent) and has_mission(world, "dD Defection")) \
+        if (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "dD Defection")) \
                 or ((world.options.pickupsanity or world.options.glassanity) and has_mission(world, "dD Extraction"))  \
-                or ((world.options.pickupsanity and world.options.perfect_agent) and has_mission(world, "Attack Ship")):
+                or ((world.options.pickupsanity and "Perfect Agent" in world.options.difficulties) and has_mission(world, "Attack Ship")):
             itempool.append(world.create_item("dataDyne Master Key"))
 
         if has_any_difficulty(world) and (has_mission(world, "A51 Infiltration") or has_mission(world, "A51 Rescue")):
@@ -912,7 +912,7 @@ def create_all_items(world:PerfectDarkWorld) -> None:
 
 
         if (world.options.pickupsanity and has_mission(world, "Attack Ship")) \
-                or ((world.options.special_agent or world.options.perfect_agent) and has_mission(world, "dD Defection")):
+                or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "dD Defection")):
             itempool.append(world.create_item("De Vries' Necklace"))
 
         if (has_any_difficulty(world) or world.options.pickupsanity or world.options.glassanity) \
@@ -924,7 +924,7 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             itempool.append(world.create_item("Air Force One Left Room Key Card"))
             itempool.append(world.create_item("Air Force One Right Room Key Card"))
 
-        if (world.options.special_agent or world.options.perfect_agent) and has_mission(world, "Air Force One"):
+        if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "Air Force One"):
             itempool.append(world.create_item("Air Force One Lift Key Card"))
 
 
@@ -945,7 +945,7 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             itempool.append(world.create_item("Dr. Caroll"))
 
         if (has_any_difficulty(world) and (has_mission(world, "A51 Infiltration") or has_mission(world, "A51 Rescue") or has_mission(world, "A51 Escape"))) \
-                or ((world.options.special_agent or world.options.perfect_agent) and has_mission(world, "The Duel")) \
+                or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "The Duel")) \
                 or ((world.options.pickupsanity or world.options.glassanity) and has_mission(world, "A51 Rescue")) \
                 or (world.options.glassanity and has_mission(world, "A51 Escape")):
             itempool.append(world.create_item("Jonathan"))
@@ -1120,11 +1120,11 @@ def create_all_items(world:PerfectDarkWorld) -> None:
 
     # Place items based on the goal
     if world.options.goal.value == Goal.option_complete_skedar_ruins:
-        if world.options.agent:
+        if "Agent" in world.options.difficulties:
             world.get_location("Complete: Skedar Ruins - Agent").place_locked_item(world.create_item("Victory"))
-        if world.options.special_agent:
+        if "Special Agent" in world.options.difficulties:
             world.get_location("Complete: Skedar Ruins - Special Agent").place_locked_item(world.create_item("Victory"))
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             world.get_location("Complete: Skedar Ruins - Perfect Agent").place_locked_item(world.create_item("Victory"))
 
         if not has_any_difficulty(world):
@@ -1490,7 +1490,7 @@ def is_skedar_ruins_in_itempool(world: PerfectDarkWorld) -> bool:
 
 
 def has_any_difficulty(world: PerfectDarkWorld) -> bool:
-    if (world.options.agent or world.options.special_agent or world.options.perfect_agent):
+    if ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
         return True
 
     return False
@@ -1504,17 +1504,17 @@ def add_mission_to_itempool(world:PerfectDarkWorld, item:str, itempool:list[Item
 
     elif (world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled_per_difficulty
             and item not in world.options.excluded_missions):
-        if world.options.agent:
+        if "Agent" in world.options.difficulties:
             mission_name = f"{item} - Agent"
             itempool.append(world.create_item(mission_name))
             mission_list.append(mission_name)
 
-        if world.options.special_agent:
+        if "Special Agent" in world.options.difficulties:
             mission_name = f"{item} - Special Agent"
             itempool.append(world.create_item(mission_name))
             mission_list.append(mission_name)
 
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             mission_name = f"{item} - Perfect Agent"
             itempool.append(world.create_item(mission_name))
             mission_list.append(mission_name)

@@ -1291,7 +1291,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
     
 
     # Missions
-    if world.options.agent:
+    if "Agent" in world.options.difficulties:
         if "dD Defection" not in world.options.excluded_missions:
             defection_locations_list.append("dD Defection - Agent Objective 1")
             defection_locations_list.append("Complete: dD Defection - Agent")
@@ -1424,7 +1424,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 "Complete Air Base (Agent): Ladder Exit"
             ]
 
-            if (((world.options.special_agent or world.options.perfect_agent) and "Chicago" not in world.options.excluded_missions)
+            if ((("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and "Chicago" not in world.options.excluded_missions)
                     or world.options.weapon_progression.value >= WeaponProgression.option_all_guns) \
                     and "G5 Building" not in world.options.excluded_missions:
                 g5_item = world.random.choice(g5_building_exits)
@@ -1439,7 +1439,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
-            if (((world.options.special_agent or world.options.perfect_agent) and "Chicago" not in world.options.excluded_missions)
+            if ((("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and "Chicago" not in world.options.excluded_missions)
                     or world.options.weapon_progression.value >= WeaponProgression.option_all_guns) \
                     and "G5 Building" not in world.options.excluded_missions:
                 g5_locations_list.append("Complete G5 Building (Agent): Bottom Exit")
@@ -1454,7 +1454,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 airbase_locations_list.append("Complete Air Base (Agent): Ladder Exit")
 
 
-    if world.options.special_agent:
+    if "Special Agent" in world.options.difficulties:
         if "dD Defection" not in world.options.excluded_missions:
             defection_locations_list.append("dD Defection - Special Agent Objective 1")
             defection_locations_list.append("dD Defection - Special Agent Objective 2")
@@ -1637,7 +1637,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 airbase_locations_list.append("Complete Air Base (Special Agent): Ladder Exit")
 
 
-    if world.options.perfect_agent:
+    if "Perfect Agent" in world.options.difficulties:
         if "dD Defection" not in world.options.excluded_missions:
             defection_locations_list.append("dD Defection - Perfect Agent Objective 1")
             defection_locations_list.append("dD Defection - Perfect Agent Objective 2")
@@ -1842,7 +1842,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if world.options.goal.value == Goal.option_complete_skedar_ruins \
-            and not (world.options.agent or world.options.special_agent or world.options.perfect_agent):
+            and not ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
         skedarruins_locations_list.append("Skedar Ruins - Agent Objective 1")
         skedarruins_locations_list.append("Skedar Ruins - Agent Objective 2")
         skedarruins_locations_list.append("Skedar Ruins - Agent Objective 3")
@@ -2048,7 +2048,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if world.options.completion_cheats \
-            and (world.options.agent or world.options.special_agent or world.options.perfect_agent):
+            and ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
         if "dD Defection" not in world.options.excluded_missions:
             defection_locations_list.append("Cheat Unlock: Complete dD Defection")
 
@@ -2102,7 +2102,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if world.options.timed_cheats:
-        if world.options.agent:
+        if "Agent" in world.options.difficulties:
             if "dD Extraction" not in world.options.excluded_missions:
                 extraction_locations_list.append("Cheat Unlock: Complete dD Extraction (Agent) in under 2:03")
 
@@ -2118,7 +2118,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             if "CI Defense" not in world.options.excluded_missions:
                 defense_locations_list.append("Cheat Unlock: Complete CI Defense (Agent) in under 1:45")
 
-        if world.options.special_agent:
+        if "Special Agent" in world.options.difficulties:
             if "dD Defection" not in world.options.excluded_missions:
                 defection_locations_list.append("Cheat Unlock: Complete dD Defection (Special Agent) in under 1:30")
 
@@ -2137,7 +2137,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             if "Attack Ship" not in world.options.excluded_missions:
                 attackship_locations_list.append("Cheat Unlock: Complete Attack Ship (Special Agent) in under 5:17")
 
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             if "dD Investigation" not in world.options.excluded_missions:
                 investigation_locations_list.append("Cheat Unlock: Complete dD Investigation (Perfect Agent) in under 6:30")
 
@@ -2207,7 +2207,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if world.options.pickupsanity \
-            and (world.options.agent or world.options.special_agent or world.options.perfect_agent):
+            and ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
         if "dD Defection" not in world.options.excluded_missions:
             defection_locations_list.append("dD Defection: 2F double Falcon 2 (silencer)")
             defection_locations_list.append("dD Defection: 3F tiny ammo box (on corner desk)")
@@ -2313,7 +2313,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             maiansos_locations_list.append("Maian SOS: double DY357-LX (from dual-wielding guard)")
             maiansos_locations_list.append("Maian SOS: Psychosis Gun (on desk near the start)")
 
-        if world.options.agent:
+        if "Agent" in world.options.difficulties:
             if "dD Defection" not in world.options.excluded_missions:
                 defection_locations_list.append("dD Defection (Agent): 1F Shield")
 
@@ -2367,7 +2367,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 mbr_locations_list.append("Mr. Blonde's Revenge (Agent): 1F Shield")
 
 
-        if world.options.agent or world.options.special_agent:
+        if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties:
             if "dD Defection" not in world.options.excluded_missions:
                 defection_locations_list.append("dD Defection (Agent/Special): 3F Shield")
 
@@ -2417,7 +2417,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 mbr_locations_list.append("Mr. Blonde's Revenge (Agent/Special): 3F Shield")
 
 
-        if world.options.special_agent or world.options.perfect_agent:
+        if "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
             if "dD Investigation" not in world.options.excluded_missions:
                 investigation_locations_list.append("dD Investigation: ammo box (front of room with one scientist)")
                 investigation_locations_list.append("dD Investigation: ammo box (back of room with one scientist)")
@@ -2431,7 +2431,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 infiltration_locations_list.append("A51 Infiltration: double MagSec 4 (after placing comms rider)")
 
 
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             if "Carrington Villa" not in world.options.excluded_missions:
                 villa_locations_list.append("Carrington Villa (Perfect Agent): Sniper Rifle (in the bathroom)")
 
@@ -2446,7 +2446,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on left)")
 
 
-        if world.options.perfect_agent \
+        if "Perfect Agent" in world.options.difficulties \
                 or world.options.mission_logic.value == MissionLogic.option_perfect:
             if "dD Defection" not in world.options.excluded_missions:
                 defection_locations_list.append("dD Defection: 2F Laptop Gun")
@@ -2835,7 +2835,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             defense_locations_list.append("CI Defense: Carrington's Office Glass 1")
             defense_locations_list.append("CI Defense: Carrington's Office Glass 2")
 
-        if world.options.special_agent or world.options.perfect_agent:
+        if "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
             if "dD Investigation" not in world.options.excluded_missions:
                 investigation_locations_list.append("dD Investigation: Glass 1 (room with one scientist)")
                 investigation_locations_list.append("dD Investigation: Glass 2 (room with one scientist)")
@@ -2864,7 +2864,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 attackship_locations_list.append("Attack Ship: Engine System Glass 5")
                 attackship_locations_list.append("Attack Ship: Engine System Glass 6")
 
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             if "Pelagic II" not in world.options.excluded_missions:
                 pelagic_locations_list.append("Pelagic II: Glass on Door 1 (near research tapes)")
                 pelagic_locations_list.append("Pelagic II: Glass on Door 2 (near research tapes)")

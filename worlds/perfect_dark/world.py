@@ -32,12 +32,8 @@ class PerfectDarkWorld(World):
                 self.options.cheese_total.value = passthrough["options"]["cheese_total"]
                 self.options.required_cheese_percentage.value = passthrough["options"]["required_cheese_percentage"]
                 self.options.mission_logic.value = passthrough["options"]["mission_logic"]
-                self.options.agent.value = passthrough["options"]["agent"]
-                self.options.required_agent_mission_stars.value = passthrough["options"]["required_agent_mission_stars"]
-                self.options.special_agent.value = passthrough["options"]["special_agent"]
-                self.options.required_special_agent_mission_stars.value = passthrough["options"]["required_special_agent_mission_stars"]
-                self.options.perfect_agent.value = passthrough["options"]["perfect_agent"]
-                self.options.required_perfect_agent_mission_stars.value = passthrough["options"]["required_perfect_agent_mission_stars"]
+                self.options.difficulties.value = passthrough["options"]["difficulties"]
+                self.options.required_mission_stars.value = passthrough["options"]["required_mission_stars"]
                 self.options.mission_unlock_item.value = passthrough["options"]["mission_unlock_item"]
                 self.options.weapon_progression.value = passthrough["options"]["weapon_progression"]
                 self.options.challenges.value = passthrough["options"]["challenges"]
@@ -88,12 +84,8 @@ class PerfectDarkWorld(World):
                 "cheese_total": self.options.cheese_total.value,
                 "required_cheese_percentage": self.options.required_cheese_percentage.value,
                 "mission_logic": self.options.mission_logic.value,
-                "agent": self.options.agent.value,
-                "required_agent_mission_stars": self.options.required_agent_mission_stars.value,
-                "special_agent": self.options.special_agent.value,
-                "required_special_agent_mission_stars": self.options.required_special_agent_mission_stars.value,
-                "perfect_agent": self.options.perfect_agent.value,
-                "required_perfect_agent_mission_stars": self.options.required_perfect_agent_mission_stars.value,
+                "difficulties": self.options.difficulties.value,
+                "required_mission_stars": self.options.required_mission_stars.value,
                 "total_required_missions": total_required_missions,
                 "mission_unlock_item": self.options.mission_unlock_item.value,
                 "weapon_progression": self.options.weapon_progression.value,

@@ -13,9 +13,7 @@ from .options import (
     Goal, 
     SkedarRuinsRequirements, 
     MissionLogic, 
-    IncludeAgent,
-    IncludeSpecialAgent, 
-    IncludePerfectAgent, 
+    Difficulties,
     MissionUnlockItem,     
     WeaponProgression, 
     ChallengeLogic, 
@@ -28,9 +26,9 @@ from .options import (
 npc_filter = OptionFilter(NPCs, True)
 challenge_item_pool_filter = OptionFilter(ChallengeUnlockItem, True)
 mission_item_pool_filter = OptionFilter(MissionUnlockItem, MissionUnlockItem.option_enabled, operator="ge")
-has_agent = OptionFilter(IncludeAgent, True)
-has_special_agent = OptionFilter(IncludeSpecialAgent, True)
-has_perfect_agent = OptionFilter(IncludePerfectAgent, True)
+has_agent = OptionFilter(Difficulties, "Agent", operator="contains")
+has_special_agent = OptionFilter(Difficulties, "Special Agent", operator="contains")
+has_perfect_agent = OptionFilter(Difficulties, "Perfect Agent", operator="contains")
 has_normal_weapons = OptionFilter(RandomEnemyWeapons, False)
 has_random_weapons = OptionFilter(RandomEnemyWeapons, True)
 
@@ -367,9 +365,6 @@ def set_all_rules(world: PerfectDarkWorld) -> None:
     set_all_entrance_rules(world)
     set_all_location_rules(world)
 
-    required_mission_stars = get_mission_stars(world)
-    required_challenge_stars = get_challenge_stars(world)
-
     def get_completable_missions(state: CollectionState) -> int:
         completable_missions = 0
 
@@ -489,10 +484,10 @@ def set_all_rules(world: PerfectDarkWorld) -> None:
         
         return completable_challenges
 
-    can_complete_enough_missions = lambda state: (get_completable_missions(state) >= required_mission_stars)
-    can_complete_enough_challenges = lambda state: (get_completable_challenges(state) >= required_challenge_stars)
-    can_complete_both = lambda state: ((get_completable_missions(state) >= required_mission_stars) 
-                                      and (get_completable_challenges(state) >= required_challenge_stars))
+    can_complete_enough_missions = lambda state: (get_completable_missions(state) >= world.options.required_mission_stars.value)
+    can_complete_enough_challenges = lambda state: (get_completable_challenges(state) >= world.options.required_challenge_stars.value)
+    can_complete_both = lambda state: ((get_completable_missions(state) >= world.options.required_mission_stars.value) 
+                                        and (get_completable_challenges(state) >= world.options.required_challenge_stars.value))
  
     if (world.options.goal.value == Goal.option_complete_skedar_ruins
             and world.options.skedar_ruins_requirements.value == SkedarRuinsRequirements.option_complete_missions):
@@ -4464,32 +4459,32 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Attack Ship: Engine System Glass 6": can_break_attack_ship_glass,
     }
 
-    if world.options.agent:
+    if "Agent" in world.options.difficulties:
         add_rules(world, agent_rules)
 
-    if world.options.special_agent:
+    if "Special Agent" in world.options.difficulties:
         add_rules(world, special_agent_rules)
 
-    if world.options.perfect_agent:
+    if "Perfect Agent" in world.options.difficulties:
         add_rules(world, perfect_agent_rules)
 
     if world.options.alternate_exits.value >= AlternateExits.option_one:
         add_rules(world, alternate_exits_rules)
 
     if world.options.completion_cheats:
-        if world.options.agent or world.options.special_agent or world.options.perfect_agent:
+        if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
             add_rules(world, cheat_rules)
 
     if world.options.timed_cheats:
-        if world.options.agent:
+        if "Agent" in world.options.difficulties:
             add_rules(world, cheat_agent_rules)
-        if world.options.special_agent:
+        if "Special Agent" in world.options.difficulties:
             add_rules(world, cheat_sp_agent_rules)
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             add_rules(world, cheat_pf_agent_rules)
 
     if world.options.goal.value == Goal.option_complete_skedar_ruins \
-            and not (world.options.agent or world.options.special_agent or world.options.perfect_agent):
+            and not ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
         world.set_rule(world.get_location("Skedar Ruins - Agent Objective 1"), agent_rules["Skedar Ruins - Agent Objective 1"])
         world.set_rule(world.get_location("Skedar Ruins - Agent Objective 2"), agent_rules["Skedar Ruins - Agent Objective 2"])
         world.set_rule(world.get_location("Skedar Ruins - Agent Objective 3"), agent_rules["Skedar Ruins - Agent Objective 3"])
@@ -4512,19 +4507,19 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
             world.set_rule(world.get_location("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31"), cheat_pf_agent_rules["Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31"])
 
     if world.options.pickupsanity:
-        if world.options.agent or world.options.special_agent or world.options.perfect_agent:
+        if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules)
 
-        if world.options.agent:
+        if "Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules_agent_only)
 
-        if world.options.agent or world.options.special_agent:
+        if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules_agent_or_special)
 
-        if world.options.special_agent or world.options.perfect_agent:
+        if "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules_special_or_perfect)
 
-        if world.options.perfect_agent:
+        if "Perfect Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules_perfect)
 
     if world.options.glassanity:
@@ -5812,30 +5807,7 @@ def get_mission_stars(world: PerfectDarkWorld) -> int:
     required_mission_stars = 0
 
     if world.options.goal.value == Goal.option_complete_skedar_ruins:
-        num_of_difficulties = 0
-
-        if world.options.agent:
-            required_mission_stars += world.options.required_agent_mission_stars.value
-            num_of_difficulties += 1
-        if world.options.special_agent:
-            required_mission_stars += world.options.required_special_agent_mission_stars.value
-            num_of_difficulties += 1
-        if world.options.perfect_agent:
-            required_mission_stars += world.options.required_perfect_agent_mission_stars.value
-            num_of_difficulties += 1
-
-        total_missions = 20 * num_of_difficulties
-        excluded_missions_num = len(world.options.excluded_missions.value)
-        if "Skedar Ruins" in world.options.excluded_missions:
-            if world.options.agent or world.options.special_agent or world.options.perfect_agent:
-                excluded_missions_num -= num_of_difficulties
-            else:
-                excluded_missions_num -= 3
-
-        total_missing = excluded_missions_num * num_of_difficulties
-
-        if required_mission_stars > (total_missions - total_missing):
-            required_mission_stars = total_missions - total_missing
+        return world.options.required_mission_stars.value
 
     return required_mission_stars
 

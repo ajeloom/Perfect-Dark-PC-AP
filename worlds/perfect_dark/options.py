@@ -85,79 +85,40 @@ class MissionLogic(Choice):
     default = option_normal
 
 
-class IncludeAgent(Toggle):
+class Difficulties(OptionSet):
     """
-    Adds Agent objectives and mission completions as checks. 
-    """
-
-    display_name = "Include Agent"
-
-
-class RequiredAgentMissionStars(Range):
-    """
-    Sets the required amount of Agent mission stars to beat the game.
-    This option only matters if you have to collect mission stars and Agent is enabled.
-    If you are playing more than one difficulty, then the number of mission stars 
-    you must collect for the goal is combined from each enabled difficulty.
-    """
-
-    display_name = "Required Agent Mission Stars"
-
-    range_start = 1
-    range_end = 20
-    default = 7
-
-
-class IncludeSpecialAgent(Toggle):
-    """
-    Adds Special Agent objectives and mission completions as checks. 
-    """
-
-    display_name = "Include Special Agent"
-    default = True
-
-
-class RequiredSpecialAgentMissionStars(Range):
-    """
-    Sets the required amount of Special Agent mission stars to beat the game.
-    This option only matters if you have to collect mission stars and Special Agent is enabled.
-    If you are playing more than one difficulty, then the number of mission stars 
-    you must collect for the goal is combined from each enabled difficulty.
-    """
-
-    display_name = "Required Special Agent Mission Stars"
-
-    range_start = 1
-    range_end = 20
-    default = 7
-
-
-class IncludePerfectAgent(Toggle):
-    """
-    Adds Perfect Agent objectives and mission completions as checks. 
-
+    Picks which difficulties will have checks for missions and objectives.
+    If no difficulty is given, then it automatically gives you Special Agent.
     If Perfect Agent is too difficult, you can use Perfect Dark mode
     to lower enemies' health, damage, and accuracy to make it easier.
-    Note: Lowering enemy health will also lower your ally's health. 
-          Keep this in mind when playing missions with allies you need to keep alive.
+    Note: Perfect Dark mode also affects allies like Elvis.
+    Valid difficulties:
+        - Agent
+        - Special Agent
+        - Perfect Agent
+    Ex: ['Agent', 'Special Agent', "Perfect Agent"]
+    """
+    display_name = "Difficulties"
+    valid_keys = frozenset({
+        "Agent",
+        "Special Agent",
+        "Perfect Agent",
+    })
+    default = frozenset({"Special Agent"})
+
+
+class RequiredMissionStars(Range):
+    """
+    Sets the required amount of mission stars to beat the game.
+    This option only matters if you have to collect mission stars.
+    On each difficulty, the most you can collect is 20 stars.
     """
 
-    display_name = "Include Perfect Agent"
+    display_name = "Required Mission Stars"
 
-
-class RequiredPerfectAgentMissionStars(Range):
-    """
-    Sets the required amount of Perfect Agent mission stars to beat the game.
-    This option only matters if you have to collect mission stars and Perfect Agent is enabled.
-    If you are playing more than one difficulty, then the number of mission stars 
-    you must collect for the goal is combined from each enabled difficulty.
-    """
-
-    display_name = "Required Perfect Agent Mission Stars"
-
-    range_start = 1
-    range_end = 20
-    default = 7
+    range_start = 10
+    range_end = 60
+    default = 12
 
 
 class MissionUnlockItem(Choice):
@@ -758,12 +719,8 @@ class PerfectDarkOptions(PerGameCommonOptions):
     cheese_total: CheeseTotal
     required_cheese_percentage: RequiredCheesePercentage
     mission_logic: MissionLogic
-    agent: IncludeAgent
-    required_agent_mission_stars: RequiredAgentMissionStars
-    special_agent: IncludeSpecialAgent
-    required_special_agent_mission_stars: RequiredSpecialAgentMissionStars
-    perfect_agent: IncludePerfectAgent
-    required_perfect_agent_mission_stars: RequiredPerfectAgentMissionStars
+    difficulties: Difficulties
+    required_mission_stars: RequiredMissionStars
     mission_unlock_item: MissionUnlockItem
     excluded_missions: ExcludedMissions
     weapon_progression: WeaponProgression
@@ -810,12 +767,8 @@ option_groups = [
             CheeseTotal,
             RequiredCheesePercentage,
             MissionLogic,
-            IncludeAgent,
-            RequiredAgentMissionStars,
-            IncludeSpecialAgent,
-            RequiredSpecialAgentMissionStars,
-            IncludePerfectAgent,
-            RequiredPerfectAgentMissionStars,
+            Difficulties,
+            RequiredMissionStars,
             MissionUnlockItem,
             ExcludedMissions,
             WeaponProgression,
@@ -862,12 +815,8 @@ option_presets = {
         "cheese_total": 50,
         "required_cheese_percentage": 50,
         "mission_logic": MissionLogic.option_normal,
-        "agent": False,
-        "required_agent_mission_stars": 7,
-        "special_agent": False,
-        "required_special_agent_mission_stars": 7,
-        "perfect_agent": True,
-        "required_perfect_agent_mission_stars": 7,
+        "difficulties": frozenset({"Special Agent"}),
+        "required_mission_stars": 12,
         "mission_unlock_item": MissionUnlockItem.option_enabled,
         "weapon_progression": WeaponProgression.option_normal,
         "allow_progressive_weapon_in_challenges": False,
@@ -906,12 +855,8 @@ option_presets = {
         "cheese_total": 50,
         "required_cheese_percentage": 50,
         "mission_logic": MissionLogic.option_hard,
-        "agent": False,
-        "required_agent_mission_stars": 7,
-        "special_agent": False,
-        "required_special_agent_mission_stars": 7,
-        "perfect_agent": True,
-        "required_perfect_agent_mission_stars": 21,
+        "difficulties": frozenset({"Perfect Agent"}),
+        "required_mission_stars": 20,
         "mission_unlock_item": MissionUnlockItem.option_enabled_per_difficulty,
         "weapon_progression": WeaponProgression.option_progressive_weapon,
         "allow_progressive_weapon_in_challenges": False,
