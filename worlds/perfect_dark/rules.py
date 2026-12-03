@@ -4483,29 +4483,6 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         if "Perfect Agent" in world.options.difficulties:
             add_rules(world, cheat_pf_agent_rules)
 
-    if world.options.goal.value == Goal.option_complete_skedar_ruins \
-            and not ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
-        world.set_rule(world.get_location("Skedar Ruins - Agent Objective 1"), agent_rules["Skedar Ruins - Agent Objective 1"])
-        world.set_rule(world.get_location("Skedar Ruins - Agent Objective 2"), agent_rules["Skedar Ruins - Agent Objective 2"])
-        world.set_rule(world.get_location("Skedar Ruins - Agent Objective 3"), agent_rules["Skedar Ruins - Agent Objective 3"])
-        world.set_rule(world.get_location("Complete: Skedar Ruins - Agent"), agent_rules["Complete: Skedar Ruins - Agent"])
-        world.set_rule(world.get_location("Skedar Ruins - Special Agent Objective 1"), special_agent_rules["Skedar Ruins - Special Agent Objective 1"])
-        world.set_rule(world.get_location("Skedar Ruins - Special Agent Objective 2"), special_agent_rules["Skedar Ruins - Special Agent Objective 2"])
-        world.set_rule(world.get_location("Skedar Ruins - Special Agent Objective 3"), special_agent_rules["Skedar Ruins - Special Agent Objective 3"])
-        world.set_rule(world.get_location("Skedar Ruins - Special Agent Objective 4"), special_agent_rules["Skedar Ruins - Special Agent Objective 4"])
-        world.set_rule(world.get_location("Complete: Skedar Ruins - Special Agent"), special_agent_rules["Complete: Skedar Ruins - Special Agent"])
-        world.set_rule(world.get_location("Skedar Ruins - Perfect Agent Objective 1"), perfect_agent_rules["Skedar Ruins - Perfect Agent Objective 1"])
-        world.set_rule(world.get_location("Skedar Ruins - Perfect Agent Objective 2"), perfect_agent_rules["Skedar Ruins - Perfect Agent Objective 2"])
-        world.set_rule(world.get_location("Skedar Ruins - Perfect Agent Objective 3"), perfect_agent_rules["Skedar Ruins - Perfect Agent Objective 3"])
-        world.set_rule(world.get_location("Skedar Ruins - Perfect Agent Objective 4"), perfect_agent_rules["Skedar Ruins - Perfect Agent Objective 4"])
-        world.set_rule(world.get_location("Skedar Ruins - Perfect Agent Objective 5"), perfect_agent_rules["Skedar Ruins - Perfect Agent Objective 5"])
-        world.set_rule(world.get_location("Complete: Skedar Ruins - Perfect Agent"), perfect_agent_rules["Complete: Skedar Ruins - Perfect Agent"])
-
-        if world.options.completion_cheats:
-            world.set_rule(world.get_location("Cheat Unlock: Complete Skedar Ruins"), cheat_rules["Cheat Unlock: Complete Skedar Ruins"])
-        if world.options.timed_cheats:
-            world.set_rule(world.get_location("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31"), cheat_pf_agent_rules["Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31"])
-
     if world.options.pickupsanity:
         if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules)
@@ -5799,27 +5776,6 @@ def set_completion_condition(world: PerfectDarkWorld) -> None:
         percent = float(world.options.required_cheese_percentage.value) / 100
         required_cheese = int(round(world.options.cheese_total.value * percent, 0))
         world.set_completion_rule(Has("Cheese", count=required_cheese))
-
-
-def get_mission_stars(world: PerfectDarkWorld) -> int:
-    required_mission_stars = 0
-
-    if world.options.goal.value == Goal.option_complete_skedar_ruins:
-        return world.options.required_mission_stars.value
-
-    return required_mission_stars
-
-
-def get_challenge_stars(world: PerfectDarkWorld) -> int:
-    required_challenge_stars = 0
-    number_of_challenges = 30 - len(world.options.excluded_challenges.value)
-
-    if (world.options.required_challenge_stars.value > number_of_challenges):
-        required_challenge_stars = number_of_challenges
-    else:
-        required_challenge_stars = world.options.required_challenge_stars.value
-
-    return required_challenge_stars
 
 
 def add_rule(world: PerfectDarkWorld, rules: dict) -> None:

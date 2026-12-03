@@ -47,8 +47,8 @@ class CheeseTotal(Range):
 
     display_name = "Total Cheese Required"
 
-    range_start = 1
-    range_end = 100
+    range_start = 15
+    range_end = 50
     default = 25
 
 
@@ -252,7 +252,7 @@ class ProgressiveWeaponsInChallenges(Toggle):
     - True: Your progressive weapons will be in your inventory.
     """
 
-    display_name = "Progressive Weapons In Challenges"
+    display_name = "Prog. Weapons In Challenges"
 
 
 class StartingItems(Toggle):
@@ -280,6 +280,7 @@ class Challenges(Toggle):
     """
     Adds the combat simulator challenges as checks.
     Each challenge is an item you need to find in order to play it.
+    This automatically enables if you need to complete challenges for the goal.
     """
 
     display_name = "Challenges"
@@ -296,7 +297,7 @@ class RequiredChallengeStars(Range):
 
     display_name = "Required Challenge Stars"
 
-    range_start = 1
+    range_start = 10
     range_end = 30
     default = 15
 
@@ -482,6 +483,7 @@ class Holotraining(Toggle):
     """
     Adds the 7 holotraining as checks.
     Recommend enabling this so you have checks at the start.
+    This will automatically be enabled if you are playing alone.
     """
 
     display_name = "Holotraining"
@@ -512,6 +514,7 @@ class WeaponCheatUnlocks(Toggle):
     """
     Adds the 8 cheat unlocks that require you to
     get gold medals in the firing range as checks.
+    This automatically enables weapon training if this option is true.
     """
 
     display_name = "Weapon Cheat Unlocks"
@@ -713,7 +716,7 @@ class PerfectDarkOptions(PerGameCommonOptions):
     mission_unlock_item: MissionUnlockItem
     excluded_missions: ExcludedMissions
     weapon_progression: WeaponProgression
-    allow_progressive_weapon_in_challenges: ProgressiveWeaponsInChallenges
+    prog_weapons_in_challenges: ProgressiveWeaponsInChallenges
     starting_items: StartingItems
     master_key: MasterKey
     challenges: Challenges
@@ -806,7 +809,7 @@ option_presets = {
         "required_mission_stars": 12,
         "mission_unlock_item": MissionUnlockItem.option_enabled,
         "weapon_progression": WeaponProgression.option_normal,
-        "allow_progressive_weapon_in_challenges": False,
+        "prog_weapons_in_challenges": False,
         "starting_items": True,
         "master_key": False,
         "challenges": False,
@@ -845,7 +848,7 @@ option_presets = {
         "required_mission_stars": 20,
         "mission_unlock_item": MissionUnlockItem.option_enabled_per_difficulty,
         "weapon_progression": WeaponProgression.option_progressive_weapon,
-        "allow_progressive_weapon_in_challenges": False,
+        "prog_weapons_in_challenges": False,
         "starting_items": True,
         "master_key": False,
         "challenges": True,

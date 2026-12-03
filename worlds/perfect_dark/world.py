@@ -6,7 +6,10 @@ from worlds.AutoWorld import World
 from . import items, locations, regions, rules, web_world
 from . import options as pd_options
 
-from .rules import get_mission_stars, get_challenge_stars
+from .options import (
+    Goal,
+    SkedarRuinsRequirements,
+)
 
 class PerfectDarkWorld(World):
     game = "Perfect Dark"
@@ -22,35 +25,64 @@ class PerfectDarkWorld(World):
     origin_region_name = "Carrington Institute"
 
     def generate_early(self) -> None:
+        # Give a difficulty if none is selected
+        if not self.options.difficulties:
+            self.options.difficulties.value = frozenset({"Special Agent"})
+
+        # Set mission stars to the max you can complete
+        if (self.options.goal.value == Goal.option_complete_skedar_ruins 
+                and (self.options.skedar_ruins_requirements.value == SkedarRuinsRequirements.option_complete_missions
+                or self.options.skedar_ruins_requirements.value == SkedarRuinsRequirements.option_complete_both)):
+            # Check how many missions are available
+            num_of_difficulties = len(self.options.difficulties.value)
+            total_missions = 20 * num_of_difficulties
+
+            if self.options.required_mission_stars.value > total_missions:
+                self.options.required_mission_stars.value = total_missions
+
+        # Turn on challenges if the goal is to complete them
+        if (self.options.goal.value == Goal.option_complete_skedar_ruins 
+                and (self.options.skedar_ruins_requirements.value == SkedarRuinsRequirements.option_complete_challenges
+                or self.options.skedar_ruins_requirements.value == SkedarRuinsRequirements.option_complete_both)):
+            self.options.challenges.value = True
+
+        # Turn on weapon training if you have weapon cheats enabled
+        if self.options.weapon_cheats and not self.options.weapon_training:
+            self.options.weapon_training.value = True
+
+        # Turn on holotraining for checks when playing alone
+        if self.multiworld.players == 1 and not self.options.holotraining:
+            self.options.holotraining.value = True
+
         if hasattr(self.multiworld, "re_gen_passthrough"):
             if "Perfect Dark" in self.multiworld.re_gen_passthrough:
                 passthrough = self.multiworld.re_gen_passthrough["Perfect Dark"]
 
                 # Sync options for weighted values
-                self.options.goal.value = passthrough["options"]["goal"]
-                self.options.skedar_ruins_requirements.value = passthrough["options"]["skedar_ruins_requirements"]
-                self.options.cheese_total.value = passthrough["options"]["cheese_total"]
-                self.options.required_cheese_percentage.value = passthrough["options"]["required_cheese_percentage"]
-                self.options.mission_logic.value = passthrough["options"]["mission_logic"]
-                self.options.difficulties.value = passthrough["options"]["difficulties"]
-                self.options.required_mission_stars.value = passthrough["options"]["required_mission_stars"]
-                self.options.mission_unlock_item.value = passthrough["options"]["mission_unlock_item"]
-                self.options.weapon_progression.value = passthrough["options"]["weapon_progression"]
-                self.options.challenges.value = passthrough["options"]["challenges"]
-                self.options.required_challenge_stars.value = passthrough["options"]["required_challenge_stars"]
-                self.options.challenge_logic.value = passthrough["options"]["challenge_logic"]
-                self.options.challenge_unlock_item.value = passthrough["options"]["challenge_unlock_item"]
-                self.options.weapon_training.value = passthrough["options"]["weapon_training"]
-                self.options.device_training.value = passthrough["options"]["device_training"]
-                self.options.holotraining.value = passthrough["options"]["holotraining"]
-                self.options.completion_cheats.value = passthrough["options"]["completion_cheats"]
-                self.options.timed_cheats.value = passthrough["options"]["timed_cheats"]
-                self.options.weapon_cheats.value = passthrough["options"]["weapon_cheats"]
-                self.options.npcs.value = passthrough["options"]["npcs"]
-                self.options.alternate_exits.value = passthrough["options"]["alternate_exits"]
-                self.options.pickupsanity.value = passthrough["options"]["pickupsanity"]
-                self.options.glassanity.value = passthrough["options"]["glassanity"]
-                self.options.random_enemy_weapons.value = passthrough["options"]["random_enemy_weapons"]
+                self.options.goal.value = passthrough["goal"]
+                self.options.skedar_ruins_requirements.value = passthrough["skedar_ruins_requirements"]
+                self.options.cheese_total.value = passthrough["cheese_total"]
+                self.options.required_cheese_percentage.value = passthrough["required_cheese_percentage"]
+                self.options.mission_logic.value = passthrough["mission_logic"]
+                self.options.difficulties.value = passthrough["difficulties"]
+                self.options.required_mission_stars.value = passthrough["required_mission_stars"]
+                self.options.mission_unlock_item.value = passthrough["mission_unlock_item"]
+                self.options.weapon_progression.value = passthrough["weapon_progression"]
+                self.options.challenges.value = passthrough["challenges"]
+                self.options.required_challenge_stars.value = passthrough["required_challenge_stars"]
+                self.options.challenge_logic.value = passthrough["challenge_logic"]
+                self.options.challenge_unlock_item.value = passthrough["challenge_unlock_item"]
+                self.options.weapon_training.value = passthrough["weapon_training"]
+                self.options.device_training.value = passthrough["device_training"]
+                self.options.holotraining.value = passthrough["holotraining"]
+                self.options.completion_cheats.value = passthrough["completion_cheats"]
+                self.options.timed_cheats.value = passthrough["timed_cheats"]
+                self.options.weapon_cheats.value = passthrough["weapon_cheats"]
+                self.options.npcs.value = passthrough["npcs"]
+                self.options.alternate_exits.value = passthrough["alternate_exits"]
+                self.options.pickupsanity.value = passthrough["pickupsanity"]
+                self.options.glassanity.value = passthrough["glassanity"]
+                self.options.random_enemy_weapons.value = passthrough["random_enemy_weapons"]
 
     def create_regions(self) -> None:
         regions.create_and_connect_regions(self)
@@ -72,50 +104,43 @@ class PerfectDarkWorld(World):
         percent = float(self.options.required_cheese_percentage.value) / 100
         required_cheese = int(round(self.options.cheese_total.value * percent, 0))
 
-        total_required_missions = get_mission_stars(self)
-        total_required_challenges = get_challenge_stars(self)
-
         slot_data: dict[str, Any] = {
-            "options": {
-                "goal": self.options.goal.value,
-                "skedar_ruins_requirements": self.options.skedar_ruins_requirements.value,
-                "required_cheese": required_cheese,
-                "cheese_total": self.options.cheese_total.value,
-                "required_cheese_percentage": self.options.required_cheese_percentage.value,
-                "mission_logic": self.options.mission_logic.value,
-                "difficulties": self.options.difficulties.value,
-                "required_mission_stars": self.options.required_mission_stars.value,
-                "total_required_missions": total_required_missions,
-                "mission_unlock_item": self.options.mission_unlock_item.value,
-                "weapon_progression": self.options.weapon_progression.value,
-                "allow_progressive_weapon_in_challenges": self.options.allow_progressive_weapon_in_challenges.value,
-                "master_key": self.options.master_key.value,
-                "challenges": self.options.challenges.value,
-                "required_challenge_stars": self.options.required_challenge_stars.value,
-                "total_required_challenges": total_required_challenges,
-                "challenge_logic": self.options.challenge_logic.value,
-                "challenge_unlock_item": self.options.challenge_unlock_item.value,
-                "shorter_challenges": self.options.shorter_challenges.value,
-                "weapon_training": self.options.weapon_training.value,
-                "device_training": self.options.device_training.value,
-                "holotraining": self.options.holotraining.value,
-                "completion_cheats": self.options.completion_cheats.value,
-                "timed_cheats": self.options.timed_cheats.value,
-                "weapon_cheats": self.options.weapon_cheats.value,
-                "include_cheats_in_pool": self.options.include_cheats_in_item_pool.value,
-                "npcs": self.options.npcs.value,
-                "alternate_exits": self.options.alternate_exits.value,
-                "pickupsanity": self.options.pickupsanity.value,
-                "glassanity": self.options.glassanity.value,
-                "random_music": self.options.random_music.value,
-                "random_heads": self.options.random_heads.value,
-                "random_bodies": self.options.random_bodies.value,
-                "random_enemy_weapons": self.options.random_enemy_weapons.value,
-                "random_buddy_weapons": self.options.random_buddy_weapons.value,
-                "random_challenge_stages": self.options.random_challenge_stages.value,
-                "blur": self.options.blur.value,
-                "deathlink": self.options.deathlink.value,
-            },
+            "goal": self.options.goal.value,
+            "skedar_ruins_requirements": self.options.skedar_ruins_requirements.value,
+            "required_cheese": required_cheese,
+            "cheese_total": self.options.cheese_total.value,
+            "required_cheese_percentage": self.options.required_cheese_percentage.value,
+            "mission_logic": self.options.mission_logic.value,
+            "difficulties": self.options.difficulties.value,
+            "required_mission_stars": self.options.required_mission_stars.value,
+            "mission_unlock_item": self.options.mission_unlock_item.value,
+            "weapon_progression": self.options.weapon_progression.value,
+            "prog_weapons_in_challenges": self.options.prog_weapons_in_challenges.value,
+            "master_key": self.options.master_key.value,
+            "challenges": self.options.challenges.value,
+            "required_challenge_stars": self.options.required_challenge_stars.value,
+            "challenge_logic": self.options.challenge_logic.value,
+            "challenge_unlock_item": self.options.challenge_unlock_item.value,
+            "shorter_challenges": self.options.shorter_challenges.value,
+            "weapon_training": self.options.weapon_training.value,
+            "device_training": self.options.device_training.value,
+            "holotraining": self.options.holotraining.value,
+            "completion_cheats": self.options.completion_cheats.value,
+            "timed_cheats": self.options.timed_cheats.value,
+            "weapon_cheats": self.options.weapon_cheats.value,
+            "include_cheats_in_pool": self.options.include_cheats_in_item_pool.value,
+            "npcs": self.options.npcs.value,
+            "alternate_exits": self.options.alternate_exits.value,
+            "pickupsanity": self.options.pickupsanity.value,
+            "glassanity": self.options.glassanity.value,
+            "random_music": self.options.random_music.value,
+            "random_heads": self.options.random_heads.value,
+            "random_bodies": self.options.random_bodies.value,
+            "random_enemy_weapons": self.options.random_enemy_weapons.value,
+            "random_buddy_weapons": self.options.random_buddy_weapons.value,
+            "random_challenge_stages": self.options.random_challenge_stages.value,
+            "blur": self.options.blur.value,
+            "deathlink": self.options.deathlink.value,
         }
 
         return slot_data

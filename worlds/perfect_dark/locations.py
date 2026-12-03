@@ -1796,35 +1796,6 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
                 airbase_locations_list.append("Complete Air Base (Perfect Agent): Ladder Exit")
 
 
-    if world.options.goal.value == Goal.option_complete_skedar_ruins \
-            and not ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
-        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 1")
-        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 2")
-        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 3")
-        skedarruins_locations_list.append("Complete: Skedar Ruins - Agent")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 1")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 2")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 3")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 4")
-        skedarruins_locations_list.append("Complete: Skedar Ruins - Special Agent")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 1")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 2")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 3")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 4")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 5")
-        skedarruins_locations_list.append("Complete: Skedar Ruins - Perfect Agent")
-
-        if world.options.completion_cheats:
-            skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins")
-            skedar_cheat = PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins")
-            skedar_cheat.progress_type = LocationProgressType.EXCLUDED
-
-        if world.options.timed_cheats:
-            skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31")
-            skedar_cheat_timed = PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31")
-            skedar_cheat_timed.progress_type = LocationProgressType.EXCLUDED
-
-
     if (world.options.goal.value == Goal.option_complete_skedar_ruins
             and world.options.skedar_ruins_requirements.value >= SkedarRuinsRequirements.option_complete_missions):
         institute_locations_list.append("Collect All Stars")
@@ -2054,6 +2025,9 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
         if "Skedar Ruins" not in world.options.excluded_missions:
             skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins")
 
+            if world.options.goal.value == Goal.option_complete_skedar_ruins:
+                PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins").progress_type = LocationProgressType.EXCLUDED
+
 
     if world.options.timed_cheats:
         if "Agent" in world.options.difficulties:
@@ -2110,6 +2084,8 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             if "Skedar Ruins" not in world.options.excluded_missions:
                 skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31")
 
+                if world.options.goal.value == Goal.option_complete_skedar_ruins:
+                    PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31").progress_type = LocationProgressType.EXCLUDED
 
     if world.options.weapon_cheats:
         if ("Falcon 2" not in world.options.excluded_fr_weapons
