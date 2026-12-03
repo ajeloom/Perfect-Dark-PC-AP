@@ -337,7 +337,9 @@ PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID = {
 
 weapon_types = ("Progressive Pistol", "Progressive SMG", "Progressive Rifle", "Progressive Explosive")
 HAS_ANY_WEAPON_TYPE = ((Has("Progressive Other Weapon", count=4) & HasFromList(*weapon_types, count=1)) | HasFromList(*weapon_types, count=2))
-HAS_ANY_WEAPON_TYPE_ATTACKSHIP = (HasAll("Progressive SMG", "Progressive Rifle", "Progressive Pistol"))
+HAS_WEAPON_TYPES_FOR_HARD_MISSION = (Has("Progressive SMG", count=5)
+                                    & Has("Progressive Rifle", count=3)
+                                    & Has("Progressive Other Weapon", count=7))
 
 has_defection = HasAny("dD Defection - Agent", "dD Defection - Special Agent", "dD Defection - Perfect Agent", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
 has_investigation = HasAny("dD Investigation - Agent", "dD Investigation - Special Agent", "dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
@@ -827,13 +829,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
     has_deep_sea_weapon = (HasAny("Falcon 2 (Scope)", "Shotgun")
                           | (all_guns_filter & HasFromList(*WEAPON_NAME_LIST, count=1))
                           | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                          | HAS_ANY_WEAPON_TYPE)
+                          | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
 
     complete_deep_sea_weapons = (HasAll("Falcon 2 (Scope)", "Shotgun", options=[normal_and_veteran_logic])
                                 | HasAny("Falcon 2 (Scope)", "Shotgun", options=[hard_and_perfect_logic])
                                 | (all_guns_filter & HasFromList(*WEAPON_NAME_LIST, count=3))
                                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                                | HAS_ANY_WEAPON_TYPE)
+                                | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
 
     has_farsight = (Has("FarSight XR-20")
                    | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["FarSight XR-20"])
@@ -873,25 +875,25 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                              | Has("Mauler", options=[perfect_logic])
                              | (all_guns_filter & HAS_ANY_RIFLE & HasFromList(*WEAPON_NAME_LIST, count=2))
                              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                             | HAS_ANY_WEAPON_TYPE_ATTACKSHIP)
+                             | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
     
     complete_attack_ship_weapons = (HasAll("Combat Knife", "Mauler", "AR34", options=[hard_and_below_logic])
                                    | HasAll("Mauler", "AR34", options=[perfect_logic])
                                    | (all_guns_filter & HAS_ANY_RIFLE & HasFromList(*WEAPON_NAME_LIST, count=3))
                                    | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                                   | HAS_ANY_WEAPON_TYPE_ATTACKSHIP)
+                                   | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
 
 
     # Skedar Ruins
     has_skedar_ruins_weapon = (HasAny("Falcon 2 (Scope)", "Callisto NTG")
                               | (all_guns_filter & HasFromList(*WEAPON_NAME_LIST, count=1))
                               | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                              | HAS_ANY_WEAPON_TYPE)
+                              | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
 
     complete_skedar_ruins_weapons = (HasAll("Falcon 2 (Scope)", "Callisto NTG", "Devastator")
                                     | (all_guns_filter & HasAny(*EXPLOSIVE_LIST) & HasFromList(*exclude_weapons_from_list(EXPLOSIVE_LIST), count=2))
                                     | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
-                                    | (Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]) & HAS_ANY_WEAPON_TYPE))
+                                    | (Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]) & HAS_WEAPON_TYPES_FOR_HARD_MISSION))
 
     has_skedar_ruins_explosive = (Has("Devastator") | has_explosive)
 
@@ -919,7 +921,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                            | HasAny("Callisto NTG", "Mauler", options=[has_normal_weapons, perfect_logic])
                            | (all_guns_filter & HAS_ANY_RIFLE & HasFromList(*WEAPON_NAME_LIST, count=2))
                            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                           | HAS_ANY_WEAPON_TYPE)
+                           | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
 
 
     # The Duel
@@ -2854,11 +2856,11 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                        & has_investigation_weapon,
 
         "dD Investigation: CMP150 (left of secret weapons compartment)": has_investigation
-                                                                         & Has("CamSpy")
+                                                                         & Has("CamSpy", options=[hard_and_below_logic], filtered_resolution=True)
                                                                          & has_cmp150,
 
         "dD Investigation: CMP150 (right of secret weapons compartment)": has_investigation
-                                                                          & Has("CamSpy")
+                                                                          & Has("CamSpy", options=[hard_and_below_logic], filtered_resolution=True)
                                                                           & has_cmp150,
 
         "dD Investigation: Proximity Mine (in radioactive room)": has_investigation
