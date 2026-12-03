@@ -2261,8 +2261,11 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
         if "A51 Infiltration" not in world.options.excluded_missions:
             infiltration_locations_list.append("A51 Infiltration: Rocket Launcher (in mine field)")
 
-        if "A51 Rescue" not in world.options.excluded_missions:
+        if ("A51 Infiltration" not in world.options.excluded_missions
+                and "A51 Rescue" not in world.options.excluded_missions):
             rescue_locations_list.append("A51 Rescue: Phoenix (past locked hangar door)")
+
+        if "A51 Rescue" not in world.options.excluded_missions:
             rescue_locations_list.append("A51 Rescue: double Falcon 2 (silencer) (hidden in barrel)")
 
         if "A51 Escape" not in world.options.excluded_missions:
