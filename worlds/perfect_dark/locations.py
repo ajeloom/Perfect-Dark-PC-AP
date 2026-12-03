@@ -1409,33 +1409,18 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             duel_locations_list.append("Complete: The Duel - Agent")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
-            g5_building_exits = [
-                "Complete G5 Building (Agent): Bottom Exit",
-                "Complete G5 Building (Agent): Upper Exit"
-            ]
-
-            escape_exits = [
-                "Complete A51 Escape (Agent): UFO Escape",
-                "Complete A51 Escape (Agent): Alternate Escape"
-            ]
-
-            air_base_exits = [
-                "Complete Air Base (Agent): Shuttle Exit",
-                "Complete Air Base (Agent): Ladder Exit"
-            ]
-
             if ((("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and "Chicago" not in world.options.excluded_missions)
                     or world.options.weapon_progression.value >= WeaponProgression.option_all_guns) \
                     and "G5 Building" not in world.options.excluded_missions:
-                g5_item = world.random.choice(g5_building_exits)
+                g5_item = world.random.choice(["Complete G5 Building (Agent): Bottom Exit", "Complete G5 Building (Agent): Upper Exit"])
                 g5_locations_list.append(g5_item)
 
             if "A51 Escape" not in world.options.excluded_missions:
-                escape_item = world.random.choice(escape_exits)
+                escape_item = world.random.choice(["Complete A51 Escape (Agent): UFO Escape", "Complete A51 Escape (Agent): Alternate Escape"])
                 escape_locations_list.append(escape_item)
 
             if "Air Base" not in world.options.excluded_missions:
-                air_base_item = world.random.choice(air_base_exits)
+                air_base_item = world.random.choice(["Complete Air Base (Agent): Shuttle Exit", "Complete Air Base (Agent): Ladder Exit"])
                 airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
@@ -1596,31 +1581,16 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             duel_locations_list.append("Complete: The Duel - Special Agent")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
-            g5_building_exits = [
-                "Complete G5 Building (Special Agent): Bottom Exit",
-                "Complete G5 Building (Special Agent): Upper Exit"
-            ]
-
-            escape_exits = [
-                "Complete A51 Escape (Special Agent): UFO Escape",
-                "Complete A51 Escape (Special Agent): Alternate Escape"
-            ]
-
-            air_base_exits = [
-                "Complete Air Base (Special Agent): Shuttle Exit",
-                "Complete Air Base (Special Agent): Ladder Exit"
-            ]
-
             if "G5 Building" not in world.options.excluded_missions:
-                g5_item = world.random.choice(g5_building_exits)
+                g5_item = world.random.choice(["Complete G5 Building (Special Agent): Bottom Exit", "Complete G5 Building (Special Agent): Upper Exit"])
                 g5_locations_list.append(g5_item)
 
             if "A51 Escape" not in world.options.excluded_missions:
-                escape_item = world.random.choice(escape_exits)
+                escape_item = world.random.choice(["Complete A51 Escape (Special Agent): UFO Escape", "Complete A51 Escape (Special Agent): Alternate Escape"])
                 escape_locations_list.append(escape_item)
 
             if "Air Base" not in world.options.excluded_missions:
-                air_base_item = world.random.choice(air_base_exits)
+                air_base_item = world.random.choice(["Complete Air Base (Special Agent): Shuttle Exit", "Complete Air Base (Special Agent): Ladder Exit"])
                 airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
@@ -1800,31 +1770,16 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             duel_locations_list.append("Complete: The Duel - Perfect Agent")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
-            g5_building_exits = [
-                "Complete G5 Building (Perfect Agent): Bottom Exit",
-                "Complete G5 Building (Perfect Agent): Upper Exit"
-            ]
-
-            escape_exits = [
-                "Complete A51 Escape (Perfect Agent): UFO Escape",
-                "Complete A51 Escape (Perfect Agent): Alternate Escape"
-            ]
-
-            air_base_exits = [
-                "Complete Air Base (Perfect Agent): Shuttle Exit",
-                "Complete Air Base (Perfect Agent): Ladder Exit"
-            ]
-
             if "G5 Building" not in world.options.excluded_missions:
-                g5_item = world.random.choice(g5_building_exits)
+                g5_item = world.random.choice(["Complete G5 Building (Perfect Agent): Bottom Exit", "Complete G5 Building (Perfect Agent): Upper Exit"])
                 g5_locations_list.append(g5_item)
 
             if "A51 Escape" not in world.options.excluded_missions:
-                escape_item = world.random.choice(escape_exits)
+                escape_item = world.random.choice(["Complete A51 Escape (Perfect Agent): UFO Escape", "Complete A51 Escape (Perfect Agent): Alternate Escape"])
                 escape_locations_list.append(escape_item)
 
             if "Air Base" not in world.options.excluded_missions:
-                air_base_item = world.random.choice(air_base_exits)
+                air_base_item = world.random.choice(["Complete Air Base (Perfect Agent): Shuttle Exit", "Complete Air Base (Perfect Agent): Ladder Exit"])
                 airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
