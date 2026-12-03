@@ -23,7 +23,7 @@ On the default settings, the game randomizes missions, weapons, and devices into
 - **Progressive Weapons In Challenges:** If true, your weapons will be in your inventory during challenges.
 <!-- - **Starting Items:** Gives you items at the start, so that you have checks to do. -->
 - **Master Key:** If true, combines key cards into one master key item for that mission area.
-- **Challenges:** Adds the combat simulator challenges as locations. Challeges can be done in any order.
+- **Challenges:** Adds the combat simulator challenges and multiplayer unlocks as locations. Challenges can be done in any order.
 - **Excluded Challenges:** Sets which challenges will not be a location.
 - **Challenge Logic:** There are three logic levels for challenges: Strict, Normal, and Hard. Each logic will change what weapons it expects you to have to beat a challenge.
 - **Challenges in Item Pool:** If true, each challenge is an item and must be found before being accessible.
@@ -36,7 +36,6 @@ On the default settings, the game randomizes missions, weapons, and devices into
 - **Weapon Cheat Unlocks:** Adds the cheats unlocked by getting gold medals in the firing range as locations.
 - **Cheats in the Item Pool:** If true, each cheat will be an item in the item pool.
 - **NPCs:** Adds five characters to the item pool: Carrington, Cassandra, Dr. Caroll, Jonathan, Elvis, and the President. Certain missions and objectives cannot be completed until you have the character.
-- **Multiplayer Unlocks:** Adds the multiplayer unlockables from completing challenges as locations.
 - **Pickupsanity:** Adds checks for picking up hidden weapons, ammo crates, and shields in missions. 
 <!-- - **Glassanity:** Adds checks for destroying glass in missions or multiplayer levels. -->
 - **Traps:** There are traps that will last for a short period of time or activate at the start of a mission/challenge.

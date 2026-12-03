@@ -5615,7 +5615,7 @@ def set_all_extra_location_rules(world: PerfectDarkWorld) -> None:
 
     complete_challenge_unlock_rules = {}
 
-    if has_challenges(world) and world.options.multiplayer_unlocks:
+    if has_challenges(world):
         challenge_total = 0
 
         for x in range(1, 31):
@@ -5743,9 +5743,7 @@ def set_all_extra_location_rules(world: PerfectDarkWorld) -> None:
 
     if has_challenges(world):
         add_challenge_rules(world, challenge_rules)
-
-        if world.options.multiplayer_unlocks:
-            add_rules(world, complete_challenge_unlock_rules)
+        add_rules(world, complete_challenge_unlock_rules)
 
     if world.options.holotraining:
         ht7 = world.get_location("Holotraining 7: Live Combat 2")

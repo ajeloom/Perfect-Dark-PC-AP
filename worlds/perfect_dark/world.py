@@ -47,7 +47,6 @@ class PerfectDarkWorld(World):
                 self.options.timed_cheats.value = passthrough["options"]["timed_cheats"]
                 self.options.weapon_cheats.value = passthrough["options"]["weapon_cheats"]
                 self.options.npcs.value = passthrough["options"]["npcs"]
-                self.options.multiplayer_unlocks.value = passthrough["options"]["multiplayer_unlocks"]
                 self.options.alternate_exits.value = passthrough["options"]["alternate_exits"]
                 self.options.pickupsanity.value = passthrough["options"]["pickupsanity"]
                 self.options.glassanity.value = passthrough["options"]["glassanity"]
@@ -105,7 +104,6 @@ class PerfectDarkWorld(World):
                 "weapon_cheats": self.options.weapon_cheats.value,
                 "include_cheats_in_pool": self.options.include_cheats_in_item_pool.value,
                 "npcs": self.options.npcs.value,
-                "multiplayer_unlocks": self.options.multiplayer_unlocks.value,
                 "alternate_exits": self.options.alternate_exits.value,
                 "pickupsanity": self.options.pickupsanity.value,
                 "glassanity": self.options.glassanity.value,

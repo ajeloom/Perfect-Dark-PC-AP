@@ -538,18 +538,6 @@ class NPCs(Toggle):
     display_name = "NPCs in the Item Pool"
 
 
-class MultiplayerUnlocks(Toggle):
-    """
-    Adds 65 checks for getting the multiplayer unlockables
-    by completing a number of challenges.
-    This option only works if you have challenges enabled.
-    """
-
-    display_name = "Multiplayer Unlocks"
-
-    default = True
-
-
 class AlternateExits(Choice):
     """
     Adds checks for the different exits you can take on
@@ -743,7 +731,6 @@ class PerfectDarkOptions(PerGameCommonOptions):
     weapon_cheats: WeaponCheatUnlocks
     include_cheats_in_item_pool: IncludeCheatsInItemPool
     npcs: NPCs
-    multiplayer_unlocks: MultiplayerUnlocks
     alternate_exits: AlternateExits
     pickupsanity: Pickupsanity
     glassanity: Glassanity
@@ -791,7 +778,6 @@ option_groups = [
             WeaponCheatUnlocks,
             IncludeCheatsInItemPool,
             NPCs,
-            MultiplayerUnlocks,
             AlternateExits,
             Pickupsanity,
             Glassanity,
@@ -836,7 +822,6 @@ option_presets = {
         "weapon_cheats": False,
         "include_cheats_in_item_pool": True,
         "npcs": False,
-        "multiplayer_unlocks": False,
         "alternate_exits": AlternateExits.option_disabled,
         "pickupsanity": False,
         "glassanity": False,
@@ -876,7 +861,6 @@ option_presets = {
         "weapon_cheats": True,
         "include_cheats_in_item_pool": False,
         "npcs": True,
-        "multiplayer_unlocks": True,
         "alternate_exits": AlternateExits.option_disabled,
         "pickupsanity": False,
         "glassanity": False,
