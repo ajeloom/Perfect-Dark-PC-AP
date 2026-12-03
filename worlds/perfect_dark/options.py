@@ -257,7 +257,8 @@ class ProgressiveWeaponsInChallenges(Toggle):
 
 class StartingItems(Toggle):
     """
-    Gives you items, so you have checks to do at the start.
+    Gives you the starting weapons for the missions.
+    If device training is enabled, you are given the first device in the list.
     """
 
     display_name = "Starting Items"
