@@ -752,7 +752,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                 | HAS_ANY_WEAPON_TYPE)
 
     has_sedate = (HasAny("Crossbow", "CamSpy")
-                 | (all_guns_filter & HasAny("Crossbow", "CamSpy", "Tranquilizer")))
+                 | HasAny("Tranquilizer", "N-Bomb", options=[all_guns_filter]))
 
     has_air_base_explosive = ((Has("Proximity Mine")
                              & (Has("Dragon", options=[has_normal_weapons, hard_and_below_logic], filtered_resolution=True) 
@@ -1036,7 +1036,8 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                            & complete_g5_weapons,
 
         "G5 Building - Agent Objective 3": HAS_G5_AGENT
-                                           & HasAll("Door Decoder", "Backup Disk")
+                                           & (HasAll("Door Decoder", "Backup Disk")
+                                            | has_explosive)
                                            & HAS_G5_KEYS
                                            & complete_g5_weapons,
 
@@ -3387,7 +3388,14 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
     can_break_air_base_glass = (has_air_base
                                & Has("Stewardess Disguise")
                                & has_sedate
+                               & complete_air_base_weapons
                                & has_air_base_explosive)
+
+    can_break_flight_plan_glass = (has_air_base
+                                  & Has("Stewardess Disguise")
+                                  & has_sedate
+                                  & (complete_air_base_weapons
+                                  | has_air_base_explosive))
 
 
     # Pelagic II
@@ -3949,13 +3957,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
         "Chicago: Glass 2 (above stacked barrels)": has_chicago
                                                     & has_chicago_weapon
-                                                    & (Has("CamSpy")
+                                                    & (Has("CamSpy", options=[veteran_and_above_logic])
                                                     | has_remote_mine
                                                     | has_explosive),
 
         "Chicago: Glass 3 (above stacked barrels)": has_chicago
                                                     & has_chicago_weapon
-                                                    & (Has("CamSpy")
+                                                    & (Has("CamSpy", options=[veteran_and_above_logic])
                                                     | has_remote_mine
                                                     | has_explosive),
     
@@ -4037,9 +4045,9 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                              & has_sedate
                                              & can_break_strong_glass,
     
-        "Air Base: Window 1 (next to flight plans room)": can_break_air_base_glass & complete_air_base_weapons,
+        "Air Base: Window 1 (next to flight plans room)": can_break_air_base_glass,
     
-        "Air Base: Window 2 (next to flight plans room)": can_break_air_base_glass & complete_air_base_weapons,
+        "Air Base: Window 2 (next to flight plans room)": can_break_air_base_glass,
     
         "Air Base: Window (in front of plane)": has_air_base
                                                 & Has("Stewardess Disguise")
@@ -4047,9 +4055,9 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & complete_air_base_weapons
                                                 & can_break_strong_glass,
     
-        "Air Base: Window 1 (near flight plans)": can_break_air_base_glass & complete_air_base_weapons,
+        "Air Base: Window 1 (near flight plans)": can_break_flight_plan_glass,
     
-        "Air Base: Window 2 (near flight plans)": can_break_air_base_glass & complete_air_base_weapons,
+        "Air Base: Window 2 (near flight plans)": can_break_flight_plan_glass,
         
         "Pelagic II: Glass on Door (1st door)": can_break_pelagic_glass,
 
