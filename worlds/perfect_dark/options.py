@@ -96,7 +96,7 @@ class Difficulties(OptionSet):
         - Agent
         - Special Agent
         - Perfect Agent
-    Ex: ['Agent', 'Special Agent', "Perfect Agent"]
+    Ex: ['Agent', 'Special Agent', 'Perfect Agent']
     """
     display_name = "Difficulties"
     valid_keys = frozenset({
@@ -396,7 +396,7 @@ class Pickupsanity(Toggle):
 
 class Glassanity(Toggle):
     """
-    Adds checks for breaking the bottles in Carrington Villa.
+    Adds checks for breaking glass in the missions.
     """
 
     display_name = "Glassanity"
@@ -412,7 +412,7 @@ class RandomMusic(Toggle):
 
 class RandomHeads(Toggle):
     """
-    Randomizes the heads of characters based on the seed.
+    Randomizes the heads of characters in missions based on the seed.
     """
 
     display_name = "Random Heads"
@@ -420,7 +420,7 @@ class RandomHeads(Toggle):
 
 class RandomBodies(Toggle):
     """
-    Randomizes the outfits of characters based on the seed.
+    Randomizes the outfits of characters in missions based on the seed.
     """
 
     display_name = "Random Bodies"
@@ -451,13 +451,13 @@ class RandomChallengeStages(Toggle):
     display_name = "Random Challenge Stages"
 
 
-class Blur(Toggle):
+class DisableBlur(Toggle):
     """
     Enables or disables the blur effect when taking damage from certain weapons.
-    Recommend disabling this if you have the N-Bomb Trap or prone to motion sickness.
+    Recommend enabling this if you have the N-Bomb Trap or prone to motion sickness.
     """
 
-    display_name = "Blur"
+    display_name = "Disable Blur"
 
     default = True
 
@@ -563,7 +563,7 @@ class PerfectDarkOptions(PerGameCommonOptions):
     random_enemy_weapons: RandomEnemyWeapons
     random_buddy_weapons: RandomBuddyWeapons
     random_challenge_stages: RandomChallengeStages
-    blur: Blur
+    disable_blur: DisableBlur
     trap_chance: TrapChance
     excluded_traps: ExcludedTraps
     deathlink: DeathLink
@@ -607,7 +607,7 @@ option_groups = [
             RandomEnemyWeapons,
             RandomBuddyWeapons,
             RandomChallengeStages,
-            Blur,
+            DisableBlur,
             TrapChance,
             ExcludedTraps,
             DeathLink
@@ -651,7 +651,7 @@ option_presets = {
         "random_enemy_weapons": False,
         "random_buddy_weapons": False,
         "random_challenge_stages": False,
-        "blur": False,
+        "disable_blur": False,
         "trap_chance": 0,
         "deathlink": False,
     },
@@ -690,7 +690,7 @@ option_presets = {
         "random_enemy_weapons": True,
         "random_buddy_weapons": False,
         "random_challenge_stages": True,
-        "blur": True,
+        "disable_blur": True,
         "trap_chance": 100,
         "deathlink": True,
     },
