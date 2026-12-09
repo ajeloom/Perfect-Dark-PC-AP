@@ -1895,9 +1895,6 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
         skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins")
 
-        if world.options.goal.value == Goal.option_complete_skedar_ruins:
-            PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins").progress_type = LocationProgressType.EXCLUDED
-
 
     if world.options.timed_cheats:
         if "Agent" in world.options.difficulties:
@@ -1936,9 +1933,6 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             deepsea_locations_list.append("Cheat Unlock: Complete Deep Sea (Perfect Agent) in under 7:27")
 
             skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31")
-
-            if world.options.goal.value == Goal.option_complete_skedar_ruins:
-                PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31").progress_type = LocationProgressType.EXCLUDED
 
     if world.options.weapon_cheats:
         institute_locations_list.append("Cheat Unlock: Get gold on Falcon 2, Falcon 2 (Silencer), and Falcon 2 (Scope)")
@@ -2724,3 +2718,41 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
     inner_a51_locations = get_location_names_with_ids(inner_a51_locations_list)
     inner_a51.add_locations(inner_a51_locations, PerfectDarkLocation)
+
+    # Make sure no progressive items are in Skedar Ruins
+    if world.options.goal.value == Goal.option_complete_skedar_ruins:
+        if "Agent" in world.options.difficulties:
+            world.multiworld.get_location("Skedar Ruins - Agent Objective 1", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Agent Objective 2", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Agent Objective 3", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Complete: Skedar Ruins - Agent", world.player).progress_type = LocationProgressType.EXCLUDED
+
+        if "Special Agent" in world.options.difficulties:
+            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 1", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 2", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 3", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 4", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Complete: Skedar Ruins - Special Agent", world.player).progress_type = LocationProgressType.EXCLUDED
+
+        if "Perfect Agent" in world.options.difficulties:
+            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 1", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 2", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 3", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 4", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 5", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Complete: Skedar Ruins - Perfect Agent", world.player).progress_type = LocationProgressType.EXCLUDED
+
+        if world.options.completion_cheats:
+            world.multiworld.get_location("Cheat Unlock: Complete Skedar Ruins", world.player).progress_type = LocationProgressType.EXCLUDED
+
+        if world.options.timed_cheats and "Perfect Agent" in world.options.difficulties:
+                world.multiworld.get_location("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31", world.player).progress_type = LocationProgressType.EXCLUDED
+
+        if world.options.pickupsanity:
+            world.multiworld.get_location("Skedar Ruins: double Phoenix (near the gap)", world.player).progress_type = LocationProgressType.EXCLUDED
+
+            if "Agent" in world.options.difficulties:
+                world.multiworld.get_location("Skedar Ruins (Agent): Shield (behind the fallen pillar)", world.player).progress_type = LocationProgressType.EXCLUDED
+
+            if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties:
+                world.multiworld.get_location("Skedar Ruins (Agent/Special): Shield (area past the gap to the right)", world.player).progress_type = LocationProgressType.EXCLUDED
