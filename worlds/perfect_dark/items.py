@@ -650,8 +650,8 @@ def get_random_filler_item_name(world: PerfectDarkWorld) -> str:
         "Buddy",
     ]
 
-    if world.options.goal.value == Goal.option_complete_skedar_ruins:
-        filler.append("Cheese")
+    if world.options.weapon_progression.value == WeaponProgression.option_progressive_one_gun:
+        filler.remove("Ammo Refill")
 
     if world.random.randint(0, 99) < world.options.trap_chance:
         traps = [
@@ -983,11 +983,6 @@ def create_all_items(world:PerfectDarkWorld) -> None:
         if "Perfect Agent" in world.options.difficulties:
             world.get_location("Complete: Skedar Ruins - Perfect Agent").place_locked_item(world.create_item("Victory"))
 
-        if not has_any_difficulty(world):
-            world.get_location("Complete: Skedar Ruins - Agent").place_locked_item(world.create_item("Victory"))
-            world.get_location("Complete: Skedar Ruins - Special Agent").place_locked_item(world.create_item("Victory"))
-            world.get_location("Complete: Skedar Ruins - Perfect Agent").place_locked_item(world.create_item("Victory"))
-
         if world.options.skedar_ruins_requirements.value >= SkedarRuinsRequirements.option_complete_missions:
             world.get_location("Collect All Stars").place_locked_item(world.create_item("Skedar Ruins"))
 
@@ -1007,6 +1002,7 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             remove_starting_item_from_pool(world, "Shotgun", itempool)
             remove_starting_item_from_pool(world, "Sniper Rifle", itempool)
             remove_starting_item_from_pool(world, "Combat Knife", itempool)
+            remove_starting_item_from_pool(world, "Crossbow", itempool)
             
         elif (world.options.weapon_progression.value == WeaponProgression.option_progressive_weapon
                     or world.options.weapon_progression.value == WeaponProgression.option_progressive_one_gun):
