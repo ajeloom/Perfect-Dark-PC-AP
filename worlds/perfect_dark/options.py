@@ -139,63 +139,6 @@ class MissionUnlockItem(Choice):
     default = option_enabled
 
 
-class ExcludedMissions(OptionSet):
-    """
-    Sets which missions will not appear in the run.
-    Skedar Ruins cannot be excluded if the goal is to complete it.
-    Any items needed for an excluded mission will also be removed from the item pool.
-    This will also exclude locations from Pickupsanity and Glassanity.
-    Valid missions:
-        - dD Defection
-        - dD Investigation
-        - dD Extraction
-        - Carrington Villa
-        - Chicago
-        - G5 Building
-        - A51 Infiltration
-        - A51 Rescue
-        - A51 Escape
-        - Air Base
-        - Air Force One
-        - Crash Site
-        - Pelagic II
-        - Deep Sea
-        - CI Defense
-        - Attack Ship
-        - Skedar Ruins
-        - Mr. Blonde's Revenge
-        - Maian SOS
-        - WAR!
-        - The Duel
-    Ex: ['dD Defection', 'Crash Site', "Mr. Blonde's Revenge"]
-    """
-    display_name = "Excluded Missions"
-    valid_keys = frozenset({
-        "dD Defection",
-        "dD Investigation",
-        "dD Extraction",
-        "Carrington Villa",
-        "Chicago",
-        "G5 Building",
-        "A51 Infiltration",
-        "A51 Rescue",
-        "A51 Escape",
-        "Air Base",
-        "Air Force One",
-        "Crash Site",
-        "Pelagic II",
-        "Deep Sea",
-        "CI Defense",
-        "Attack Ship",
-        "Skedar Ruins",
-        "Mr. Blonde's Revenge",
-        "Maian SOS",
-        "WAR!",
-        "The Duel"
-    })
-    default = frozenset({})
-
-
 class WeaponProgression(Choice):
     """
     Choose how weapon progression will work in your game.
@@ -302,49 +245,6 @@ class RequiredChallengeStars(Range):
     default = 15
 
 
-class ExcludedChallenges(OptionSet):
-    """
-    Sets which challenges will not appear in the run,
-    allowing you to leave out any difficult ones. 
-    Valid challenges are Challenge 1 through Challenge 30.
-    Ex: ['Challenge 1', 'Challenge 5', 'Challenge 26']
-    """
-    display_name = "Excluded Challenges"
-    valid_keys = frozenset({
-        "Challenge 1",
-        "Challenge 2",
-        "Challenge 3",
-        "Challenge 4",
-        "Challenge 5",
-        "Challenge 6",
-        "Challenge 7",
-        "Challenge 8",
-        "Challenge 9",
-        "Challenge 10",
-        "Challenge 11",
-        "Challenge 12",
-        "Challenge 13",
-        "Challenge 14",
-        "Challenge 15",
-        "Challenge 16",
-        "Challenge 17",
-        "Challenge 18",
-        "Challenge 19",
-        "Challenge 20",
-        "Challenge 21",
-        "Challenge 22",
-        "Challenge 23",
-        "Challenge 24",
-        "Challenge 25",
-        "Challenge 26",
-        "Challenge 27",
-        "Challenge 28",
-        "Challenge 29",
-        "Challenge 30"
-    })
-    default = frozenset({})
-
-
 class ChallengeLogic(Choice):
     """
     Choose how hard the logic will be for the challenges. 
@@ -392,83 +292,6 @@ class WeaponTraining(Toggle):
     """
 
     display_name = "Weapon Training"
-
-
-class ExcludedFiringRangeWeapons(OptionSet):
-    """
-    Sets which weapons you will not have to get medals for in the Firing Range.
-    This allows you to leave out any difficult ones.
-    Valid weapons:
-        - Falcon 2
-        - Falcon 2 (Silencer)
-        - Falcon 2 (Scope)
-        - MagSec 4
-        - Mauler
-        - Phoenix
-        - DY357 Magnum
-        - DY357-LX
-        - CMP150
-        - Cyclone
-        - Callisto NTG
-        - RC-P120
-        - Laptop Gun
-        - Dragon
-        - K7 Avenger
-        - AR34
-        - SuperDragon
-        - Shotgun
-        - Reaper
-        - Sniper Rifle
-        - FarSight XR-20
-        - Devastator
-        - Rocket Launcher
-        - Slayer
-        - Combat Knife
-        - Crossbow
-        - Tranquilizer
-        - Laser
-        - Grenade
-        - Timed Mine
-        - Proximity Mine
-        - Remote Mine
-    Ex: ['Falcon 2', 'Laser', 'Slayer']
-    """
-    display_name = "Excluded Firing Range Weapons"
-    valid_keys = frozenset({
-        "Falcon 2",
-        "Falcon 2 (Silencer)",
-        "Falcon 2 (Scope)",
-        "MagSec 4",
-        "Mauler",
-        "Phoenix",
-        "DY357 Magnum",
-        "DY357-LX",
-        "CMP150",
-        "Cyclone",
-        "Callisto NTG",
-        "RC-P120",
-        "Laptop Gun",
-        "Dragon",
-        "K7 Avenger",
-        "AR34",
-        "SuperDragon",
-        "Shotgun",
-        "Reaper",
-        "Sniper Rifle",
-        "FarSight XR-20",
-        "Devastator",
-        "Rocket Launcher",
-        "Slayer",
-        "Combat Knife",
-        "Crossbow",
-        "Tranquilizer",
-        "Laser",
-        "Grenade",
-        "Timed Mine",
-        "Proximity Mine",
-        "Remote Mine"
-    })
-    default = frozenset({})
 
 
 class DeviceTraining(Toggle):
@@ -714,7 +537,6 @@ class PerfectDarkOptions(PerGameCommonOptions):
     difficulties: Difficulties
     required_mission_stars: RequiredMissionStars
     mission_unlock_item: MissionUnlockItem
-    excluded_missions: ExcludedMissions
     weapon_progression: WeaponProgression
     prog_weapons_in_challenges: ProgressiveWeaponsInChallenges
     starting_items: StartingItems
@@ -723,10 +545,8 @@ class PerfectDarkOptions(PerGameCommonOptions):
     required_challenge_stars: RequiredChallengeStars
     challenge_logic: ChallengeLogic
     challenge_unlock_item: ChallengeUnlockItem
-    excluded_challenges: ExcludedChallenges
     shorter_challenges: ShorterChallenges
     weapon_training: WeaponTraining
-    excluded_fr_weapons: ExcludedFiringRangeWeapons
     device_training: DeviceTraining
     holotraining: Holotraining
     completion_cheats: CompletionCheatUnlocks
@@ -761,7 +581,6 @@ option_groups = [
             Difficulties,
             RequiredMissionStars,
             MissionUnlockItem,
-            ExcludedMissions,
             WeaponProgression,
             ProgressiveWeaponsInChallenges,
             StartingItems,
@@ -770,10 +589,8 @@ option_groups = [
             RequiredChallengeStars,
             ChallengeLogic,
             ChallengeUnlockItem,
-            ExcludedChallenges,
             ShorterChallenges,
             WeaponTraining,
-            ExcludedFiringRangeWeapons,
             DeviceTraining,
             Holotraining,
             CompletionCheatUnlocks,

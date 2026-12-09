@@ -746,222 +746,81 @@ def create_all_items(world:PerfectDarkWorld) -> None:
     
     # Create items needed for missions
     if has_any_difficulty(world):
-        if (has_mission(world, "Air Base") or has_mission(world, "Crash Site")):
-            itempool.append(world.create_item("Horizon Scanner"))
-
-        if has_mission(world, "Crash Site"):
-            itempool.append(world.create_item("President Scanner"))
-
-        if has_mission(world, "A51 Infiltration"):
-            itempool.append(world.create_item("Explosives"))
-
-        if has_mission(world, "A51 Rescue"):
-            itempool.append(world.create_item("Lab Clothes"))
-        
-        if (has_mission(world, "G5 Building")
-            or ("Perfect Agent" in world.options.difficulties and has_mission(world, "Deep Sea"))):
-            itempool.append(world.create_item("Backup Disk"))
-        
-        if has_mission(world, "Carrington Villa"):
-            itempool.append(world.create_item("Cellar Key Card"))
-
-    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties or world.options.glassanity) \
-            and has_mission(world, "A51 Escape"):
-        itempool.append(world.create_item("Alien Medpack"))
-
-    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) \
-            and (has_mission(world, "Air Base") or has_mission(world, "Air Force One")):
-        itempool.append(world.create_item("Suitcase"))
-        
-    if has_challenges(world) \
-            or (has_any_difficulty(world) and has_mission(world, "CI Defense")):
         itempool.append(world.create_item("Combat Boost"))
-
-    if has_challenges(world) \
-            or world.options.device_training \
-            or ((world.options.pickupsanity or has_any_difficulty(world) or world.options.glassanity)
-                and has_mission(world, "Mr. Blonde's Revenge")):
-        itempool.append(world.create_item("Cloaking Device"))
-
-    if has_challenges(world) \
-            or world.options.device_training \
-            or (has_any_difficulty(world) 
-                and (has_mission(world, "dD Investigation") or has_mission(world, "Chicago") or has_mission(world, "CI Defense"))) \
-            or ("Perfect Agent" in world.options.difficulties and has_mission(world, "A51 Rescue")) \
-            or (world.options.glassanity and has_mission(world, "dD Investigation")):
-        itempool.append(world.create_item("Data Uplink"))
-
-    if world.options.device_training \
-            or ((world.options.pickupsanity or has_any_difficulty(world) or world.options.glassanity) 
-                and has_mission(world, "dD Extraction")) \
-            or ("Perfect Agent" in world.options.difficulties and has_mission(world, "dD Investigation")) \
-            or (world.options.pickupsanity and has_mission(world, "Crash Site")):
         itempool.append(world.create_item("Night Vision"))
-        
-    if world.options.device_training \
-            or ((world.options.pickupsanity or has_any_difficulty(world)) 
-                and (has_mission(world, "dD Investigation") or has_mission(world, "Chicago"))) \
-            or ((world.options.glassanity or world.options.timed_cheats) and has_mission(world, "Chicago")) \
-            or (has_any_difficulty(world)
-                and (has_mission(world, "G5 Building") 
-                    or has_mission(world, "Air Base") 
-                    or has_mission(world, "Mr. Blonde's Revenge"))):
         itempool.append(world.create_item("CamSpy"))
-
-    if world.options.device_training \
-            or ((world.options.pickupsanity or has_any_difficulty(world) or world.options.glassanity) 
-                and has_mission(world, "Air Base")):
-        itempool.append(world.create_item("Stewardess Disguise"))
-
-    if world.options.device_training \
-            or (has_any_difficulty(world) and has_mission(world, "Pelagic II")) \
-            or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "A51 Rescue")):
         itempool.append(world.create_item("X-Ray Scanner"))
-
-    if world.options.device_training \
-            or (has_any_difficulty(world) and has_mission(world, "G5 Building")):
+        itempool.append(world.create_item("IR Scanner"))
+        itempool.append(world.create_item("Cloaking Device"))
+        itempool.append(world.create_item("Horizon Scanner"))
+        itempool.append(world.create_item("Data Uplink"))
+        itempool.append(world.create_item("R-Tracker"))
+        itempool.append(world.create_item("President Scanner"))
         itempool.append(world.create_item("Door Decoder"))
+        itempool.append(world.create_item("Explosives"))
+        itempool.append(world.create_item("Target Amplifier"))
+        itempool.append(world.create_item("Lab Clothes"))
+        itempool.append(world.create_item("Stewardess Disguise"))
+        itempool.append(world.create_item("Backup Disk"))
+        itempool.append(world.create_item("Cellar Key Card"))
+
+    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
+        itempool.append(world.create_item("Alien Medpack"))
+        itempool.append(world.create_item("Skedar Bomb"))
+        itempool.append(world.create_item("Comms Rider"))
+        itempool.append(world.create_item("Suitcase"))
 
     if "Perfect Agent" in world.options.difficulties:
-        if has_mission(world, "Chicago"):
-            itempool.append(world.create_item("Tracer Bug"))
+        itempool.append(world.create_item("Tracer Bug"))
+        itempool.append(world.create_item("Flight Plans"))
+        itempool.append(world.create_item("Research Tape"))
+        itempool.append(world.create_item("Shield Tech Item"))
 
-        if has_mission(world, "Air Base"):
-            itempool.append(world.create_item("Flight Plans"))
-
-        if has_mission(world, "Pelagic II"):
-            itempool.append(world.create_item("Research Tape"))
-
-        if has_mission(world, "dD Investigation"):
-            itempool.append(world.create_item("Shield Tech Item"))
-
-    # Items in both Special and Perfect Agent
-    if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) \
-            and has_mission(world, "Mr. Blonde's Revenge"):
-        itempool.append(world.create_item("Skedar Bomb"))
-
-    if (world.options.pickupsanity or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) \
-            and has_mission(world, "A51 Infiltration"):
-        itempool.append(world.create_item("Comms Rider"))
-
-    # Create ECM Mine
     if world.options.device_training \
-            or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties)
-                and has_mission(world, "dD Defection")):
+            or "Special Agent" in world.options.difficulties \
+            or "Perfect Agent" in world.options.difficulties:
         itempool.append(world.create_item("ECM Mine"))
 
-    if (has_challenges(world)):
+    if has_challenges(world):
         itempool.append(world.create_item("Briefcase"))
 
     # Shield
     if "Agent" in world.options.difficulties \
             or "Special Agent" in world.options.difficulties \
-            or world.options.pickupsanity \
             or has_challenges(world):
         itempool.append(world.create_item("Shield"))
 
-    # Create items needed to beat Skedar Ruins
-    if world.options.device_training \
-            or ((world.options.pickupsanity or has_any_difficulty(world) or world.options.glassanity)
-                and has_mission(world, "Deep Sea")) \
-            or (has_any_difficulty(world) and has_mission(world, "Skedar Ruins")) \
-            or world.options.goal.value == Goal.option_complete_skedar_ruins:
-        itempool.append(world.create_item("IR Scanner"))
-
-    if world.options.device_training \
-            or ((world.options.pickupsanity or has_any_difficulty(world)) and has_mission(world, "Skedar Ruins")) \
-            or world.options.goal.value == Goal.option_complete_skedar_ruins:
-        itempool.append(world.create_item("R-Tracker"))
-
-    if world.options.pickupsanity \
-            or ((world.options.pickupsanity or has_any_difficulty(world)) and has_mission(world, "Skedar Ruins")) \
-            or world.options.goal.value == Goal.option_complete_skedar_ruins:
-        itempool.append(world.create_item("Target Amplifier"))
-
-
     # Create key cards
     if world.options.master_key:
-        if (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "dD Defection")) \
-                or ((world.options.pickupsanity or world.options.glassanity) and has_mission(world, "dD Extraction"))  \
-                or ((world.options.pickupsanity and "Perfect Agent" in world.options.difficulties) and has_mission(world, "Attack Ship")):
-            itempool.append(world.create_item("dataDyne Master Key"))
-
-        if has_any_difficulty(world) and (has_mission(world, "A51 Infiltration") or has_mission(world, "A51 Rescue")):
-            itempool.append(world.create_item("Area 51 Master Key"))
-
-        if (has_any_difficulty(world) or world.options.pickupsanity or world.options.glassanity) \
-                and has_mission(world, "G5 Building"):
-            itempool.append(world.create_item("G5 Building Master Key"))
-
-        if (has_any_difficulty(world) or world.options.pickupsanity) \
-                and has_mission(world, "Air Force One"):
-            itempool.append(world.create_item("Air Force One Master Key"))
-
-    else:
-        if (has_any_difficulty(world) or world.options.pickupsanity or world.options.glassanity) \
-                and has_mission(world, "dD Extraction"):
-            itempool.append(world.create_item("Cassandra's Office Key Card"))
-
         if has_any_difficulty(world):
-            if has_mission(world, "A51 Rescue"):
-                itempool.append(world.create_item("Medlab 2 Key Card"))
-                itempool.append(world.create_item("Op Room Key Card"))
-
-            if has_mission(world, "A51 Infiltration"):
-                itempool.append(world.create_item("Area 51 Lift Key Card"))
-
-
-        if (world.options.pickupsanity and has_mission(world, "Attack Ship")) \
-                or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "dD Defection")):
-            itempool.append(world.create_item("De Vries' Necklace"))
-
-        if (has_any_difficulty(world) or world.options.pickupsanity or world.options.glassanity) \
-                and has_mission(world, "G5 Building"):
+            itempool.append(world.create_item("dataDyne Master Key"))
+            itempool.append(world.create_item("Area 51 Master Key"))
+            itempool.append(world.create_item("G5 Building Master Key"))
+            itempool.append(world.create_item("Air Force One Master Key"))
+    else:
+        if has_any_difficulty(world):
+            itempool.append(world.create_item("Cassandra's Office Key Card"))
             itempool.append(world.create_item("G5 Building Level 1 Key Card"))
             itempool.append(world.create_item("G5 Building Level 2 Key Card"))
-
-        if (has_any_difficulty(world) or world.options.pickupsanity) and has_mission(world, "Air Force One"):
+            itempool.append(world.create_item("Area 51 Lift Key Card"))
+            itempool.append(world.create_item("Medlab 2 Key Card"))
+            itempool.append(world.create_item("Op Room Key Card"))
             itempool.append(world.create_item("Air Force One Left Room Key Card"))
             itempool.append(world.create_item("Air Force One Right Room Key Card"))
 
-        if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "Air Force One"):
+        if ("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
+            itempool.append(world.create_item("De Vries' Necklace"))
             itempool.append(world.create_item("Air Force One Lift Key Card"))
-
 
     # Create NPCs
     if world.options.npcs:
-        if world.options.device_training \
-                or ((has_any_difficulty(world) or world.options.pickupsanity or world.options.glassanity) 
-                    and (has_mission(world, "Carrington Villa") or has_mission(world, "CI Defense"))):
+        if has_any_difficulty(world):
             itempool.append(world.create_item("Carrington"))
-
-        if (has_any_difficulty(world) and (has_mission(world, "dD Defection") or has_mission(world, "dD Extraction")
-                or has_mission(world, "G5 Building") or has_mission(world, "Attack Ship") or has_mission(world, "Mr. Blonde's Revenge"))) \
-                or ((world.options.pickupsanity or world.options.glassanity) and has_mission(world, "Attack Ship")):
             itempool.append(world.create_item("Cassandra"))
-
-        if (has_any_difficulty(world) 
-                and (has_mission(world, "dD Investigation") or has_mission(world, "dD Extraction") or has_mission(world, "Deep Sea"))):
             itempool.append(world.create_item("Dr. Caroll"))
-
-        if (has_any_difficulty(world) and (has_mission(world, "A51 Infiltration") or has_mission(world, "A51 Rescue") or has_mission(world, "A51 Escape"))) \
-                or (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and has_mission(world, "The Duel")) \
-                or ((world.options.pickupsanity or world.options.glassanity) and has_mission(world, "A51 Rescue")) \
-                or (world.options.glassanity and has_mission(world, "A51 Escape")):
             itempool.append(world.create_item("Jonathan"))
-
-        if (has_any_difficulty(world) and (has_mission(world, "A51 Rescue") or has_mission(world, "A51 Escape") or has_mission(world, "Air Force One")
-                    or has_mission(world, "Crash Site") or has_mission(world, "Pelagic II") or has_mission(world, "Deep Sea")
-                    or has_mission(world, "Attack Ship") or has_mission(world, "Skedar Ruins") or has_mission(world, "Maian SOS"))) \
-                or (world.options.pickupsanity and (has_mission(world, "A51 Escape") 
-                        or has_mission(world, "Crash Site") or has_mission(world, "Attack Ship") or has_mission(world, "Skedar Ruins"))) \
-                or (world.options.glassanity and (has_mission(world, "A51 Escape") or has_mission(world, "Deep Sea") 
-                        or has_mission(world, "Attack Ship") or has_mission(world, "Maian SOS"))):
             itempool.append(world.create_item("Elvis"))
-
-        if has_any_difficulty(world) and (has_mission(world, "Air Force One") or has_mission(world, "Crash Site")):
             itempool.append(world.create_item("President"))
-
 
     # Cheats
     if world.options.include_cheats_in_item_pool:
@@ -1042,326 +901,7 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             add_mission_to_itempool(world, "Skedar Ruins", itempool)
 
     # Weapons
-    if (world.options.weapon_progression.value == WeaponProgression.option_normal):
-        if (has_mission(world, "dD Investigation")
-                or has_mission(world, "A51 Infiltration")
-                or (world.options.pickupsanity or has_mission(world, "Mr. Blonde's Revenge"))
-                or has_mission(world, "Maian SOS")
-                or has_challenge(world, "Challenge 1")
-                or has_challenge(world, "Challenge 2")
-                or has_challenge(world, "Challenge 9")
-                or has_challenge(world, "Challenge 16")
-                or has_challenge(world, "Challenge 18")
-                or has_challenge(world, "Challenge 20")
-                or has_challenge(world, "Challenge 22")
-                or has_challenge(world, "Challenge 26")
-                or has_challenge(world, "Challenge 27")
-                or has_challenge(world, "Challenge 28")
-                or has_challenge(world, "Challenge 29")
-                or has_challenge(world, "Challenge 30")
-                or has_weapon_training(world, "Falcon 2")
-                or world.options.holotraining):
-            itempool.append(world.create_item("Falcon 2"))
-
-        if (has_mission(world, "dD Defection")
-                or has_mission(world, "G5 Building")
-                or has_mission(world, "A51 Rescue")
-                or has_mission(world, "Pelagic II")
-                or has_challenge(world, "Challenge 7")
-                or has_challenge(world, "Challenge 13")
-                or has_challenge(world, "Challenge 28")
-                or has_weapon_training(world, "Falcon 2 (Silencer)")):
-            itempool.append(world.create_item("Falcon 2 (Silencer)"))
-
-        if (has_mission(world, "dD Extraction")
-                or has_mission(world, "Chicago")
-                or has_mission(world, "A51 Escape")
-                or has_mission(world, "Crash Site")
-                or has_mission(world, "Skedar Ruins")
-                or has_mission(world, "The Duel")
-                or has_challenge(world, "Challenge 12")
-                or has_challenge(world, "Challenge 30")
-                or has_weapon_training(world, "Falcon 2 (Scope)")):
-            itempool.append(world.create_item("Falcon 2 (Scope)"))
-        
-        if (((world.options.pickupsanity or not world.options.random_enemy_weapons) 
-                    and has_mission(world, "A51 Infiltration"))
-                or has_challenge(world, "Challenge 3")
-                or has_challenge(world, "Challenge 4")
-                or has_challenge(world, "Challenge 7")
-                or has_challenge(world, "Challenge 8")
-                or has_challenge(world, "Challenge 11")
-                or has_challenge(world, "Challenge 15")
-                or has_challenge(world, "Challenge 20")
-                or has_challenge(world, "Challenge 23")
-                or has_challenge(world, "Challenge 27")
-                or has_challenge(world, "Challenge 30")
-                or has_weapon_training(world, "MagSec 4")):
-            itempool.append(world.create_item("MagSec 4"))
-
-        if (has_mission(world, "Attack Ship")
-                or has_mission(world, "Mr. Blonde's Revenge")
-                or (not world.options.random_enemy_weapons and has_mission(world, "WAR!"))
-                or has_challenge(world, "Challenge 20")
-                or has_challenge(world, "Challenge 21")
-                or has_challenge(world, "Challenge 25")
-                or has_challenge(world, "Challenge 26")
-                or has_challenge(world, "Challenge 30")
-                or has_weapon_training(world, "Mauler")):
-            itempool.append(world.create_item("Mauler"))
-
-        if ((world.options.pickupsanity and has_mission(world, "A51 Infiltration") and has_mission(world, "A51 Rescue"))
-                or (world.options.mission_logic.value == MissionLogic.option_perfect and not world.options.random_enemy_weapons and has_mission(world, "Pelagic II"))
-                or (world.options.pickupsanity and has_mission(world, "Skedar Ruins"))
-                or has_mission(world, "WAR!")
-                or has_challenge(world, "Challenge 18")
-                or has_weapon_training(world, "Phoenix")):
-            itempool.append(world.create_item("Phoenix"))
-
-        if ((world.options.pickupsanity and has_mission(world, "dD Extraction"))
-                or (world.options.mission_logic.value == MissionLogic.option_perfect and not world.options.random_enemy_weapons and has_mission(world, "Chicago"))
-                or (world.options.pickupsanity and has_mission(world, "Air Base"))
-                or has_challenge(world, "Challenge 1")
-                or has_challenge(world, "Challenge 6")
-                or has_challenge(world, "Challenge 9")
-                or has_challenge(world, "Challenge 17")
-                or has_challenge(world, "Challenge 20")
-                or has_challenge(world, "Challenge 28")
-                or has_challenge(world, "Challenge 29")
-                or has_challenge(world, "Challenge 30")
-                or has_weapon_training(world, "DY357 Magnum")):
-            itempool.append(world.create_item("DY357 Magnum"))
-
-        if (has_mission(world, "Crash Site")
-                or has_mission(world, "Maian SOS")
-                or has_challenge(world, "Challenge 24")
-                or has_weapon_training(world, "DY357-LX")):
-            itempool.append(world.create_item("DY357-LX"))
-
-        if ((not world.options.random_enemy_weapons and has_mission(world, "dD Defection"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "dD Investigation"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "dD Extraction"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "Carrington Villa"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "Chicago"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "G5 Building"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "Pelagic II"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "Mr. Blonde's Revenge"))
-                or has_challenge(world, "Challenge 1")
-                or has_challenge(world, "Challenge 3")
-                or has_challenge(world, "Challenge 4")
-                or has_challenge(world, "Challenge 6")
-                or has_challenge(world, "Challenge 10")
-                or has_challenge(world, "Challenge 19")
-                or has_challenge(world, "Challenge 24")
-                or has_challenge(world, "Challenge 27")
-                or has_challenge(world, "Challenge 29")
-                or has_weapon_training(world, "CMP150")):
-            itempool.append(world.create_item("CMP150"))
-
-        if (((world.options.pickupsanity or not world.options.random_enemy_weapons) and has_mission(world, "Air Force One"))
-                or has_challenge(world, "Challenge 2")
-                or has_challenge(world, "Challenge 5")
-                or has_challenge(world, "Challenge 7")
-                or has_challenge(world, "Challenge 10")
-                or has_challenge(world, "Challenge 14")
-                or has_challenge(world, "Challenge 26")
-                or has_challenge(world, "Challenge 29")
-                or has_weapon_training(world, "Cyclone")):
-            itempool.append(world.create_item("Cyclone"))
-
-        if (has_mission(world, "Skedar Ruins")
-                or (not world.options.random_enemy_weapons and has_mission(world, "WAR!"))
-                or has_challenge(world, "Challenge 21")
-                or has_weapon_training(world, "Callisto NTG")):
-            itempool.append(world.create_item("Callisto NTG"))
-
-        if (has_mission(world, "CI Defense")
-                or has_challenge(world, "Challenge 23")
-                or has_weapon_training(world, "RC-P120")):
-            itempool.append(world.create_item("RC-P120"))
-
-        if ((world.options.pickupsanity and has_mission(world, "dD Defection"))
-                or (has_difficulty(world, "Perfect Agent") and has_mission(world, "Carrington Villa"))
-                or has_mission(world, "Air Force One")
-                or has_mission(world, "Pelagic II")
-                or (world.options.pickupsanity and has_mission(world, "Mr. Blonde's Revenge"))
-                or has_challenge(world, "Challenge 9")
-                or has_challenge(world, "Challenge 13")
-                or has_challenge(world, "Challenge 18")
-                or has_challenge(world, "Challenge 23")
-                or has_challenge(world, "Challenge 26")
-                or has_weapon_training(world, "Laptop Gun")):
-            itempool.append(world.create_item("Laptop Gun"))
-
-        if ((not world.options.random_enemy_weapons and has_mission(world, "A51 Infiltration"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "A51 Rescue"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "Air Base"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "Maian SOS"))
-                or has_challenge(world, "Challenge 1")
-                or has_challenge(world, "Challenge 2")
-                or has_challenge(world, "Challenge 3")
-                or has_challenge(world, "Challenge 4")
-                or has_challenge(world, "Challenge 15")
-                or has_challenge(world, "Challenge 29")
-                or has_weapon_training(world, "Dragon")):
-            itempool.append(world.create_item("Dragon"))
-
-        if ((has_difficulty(world, "Perfect Agent") and has_mission(world, "dD Investigation"))
-                or has_mission(world, "Air Base")
-                or has_mission(world, "Air Force One")
-                or has_mission(world, "Crash Site")
-                or has_challenge(world, "Challenge 4")
-                or has_challenge(world, "Challenge 6")
-                or has_challenge(world, "Challenge 8")
-                or has_challenge(world, "Challenge 11")
-                or has_challenge(world, "Challenge 14")
-                or has_challenge(world, "Challenge 16")
-                or has_challenge(world, "Challenge 22")
-                or has_challenge(world, "Challenge 25")
-                or has_weapon_training(world, "K7 Avenger")):
-            itempool.append(world.create_item("K7 Avenger"))
-
-        if (has_mission(world, "CI Defense")
-                or has_mission(world, "Attack Ship")
-                or has_challenge(world, "Challenge 3")
-                or has_challenge(world, "Challenge 5")
-                or has_challenge(world, "Challenge 10")
-                or has_challenge(world, "Challenge 17")
-                or has_challenge(world, "Challenge 28")
-                or has_weapon_training(world, "AR34")):
-            itempool.append(world.create_item("AR34"))
-
-        if ((not world.options.random_enemy_weapons and has_mission(world, "A51 Rescue"))
-                or (not world.options.random_enemy_weapons and has_mission(world, "A51 Escape"))
-                or has_challenge(world, "Challenge 8")
-                or has_challenge(world, "Challenge 12")
-                or has_challenge(world, "Challenge 14")
-                or has_challenge(world, "Challenge 16")
-                or has_challenge(world, "Challenge 24")
-                or has_weapon_training(world, "SuperDragon")):
-            itempool.append(world.create_item("SuperDragon"))
-
-        if ((not world.options.random_enemy_weapons and has_mission(world, "dD Extraction"))
-                or has_mission(world, "Deep Sea")
-                or has_challenge(world, "Challenge 6")
-                or has_challenge(world, "Challenge 8")
-                or has_challenge(world, "Challenge 11")
-                or has_challenge(world, "Challenge 12")
-                or has_challenge(world, "Challenge 15")
-                or has_challenge(world, "Challenge 19")
-                or has_challenge(world, "Challenge 21")
-                or has_challenge(world, "Challenge 28")
-                or has_weapon_training(world, "Shotgun")):
-            itempool.append(world.create_item("Shotgun"))
-
-        if (has_challenge(world, "Challenge 13")
-                or has_challenge(world, "Challenge 17")
-                or has_challenge(world, "Challenge 21")
-                or has_challenge(world, "Challenge 26")
-                or has_weapon_training(world, "Reaper")):
-            itempool.append(world.create_item("Reaper"))
-
-        if (has_mission(world, "Carrington Villa")
-                or (not world.options.random_enemy_weapons and has_mission(world, "Crash Site"))
-                or has_challenge(world, "Challenge 1")
-                or has_challenge(world, "Challenge 12")
-                or has_challenge(world, "Challenge 22")
-                or has_weapon_training(world, "Sniper Rifle")):
-            itempool.append(world.create_item("Sniper Rifle"))
-
-        if (has_mission(world, "Deep Sea")
-                or has_challenge(world, "Challenge 5")
-                or has_challenge(world, "Challenge 9")
-                or has_challenge(world, "Challenge 14")
-                or has_challenge(world, "Challenge 19")
-                or has_challenge(world, "Challenge 25")
-                or has_weapon_training(world, "FarSight XR-20")):
-            itempool.append(world.create_item("FarSight XR-20"))
-
-        if ((world.options.pickupsanity and has_mission(world, "Carrington Villa"))
-                or (world.options.pickupsanity and has_mission(world, "CI Defense"))
-                or has_mission(world, "Skedar Ruins")
-                or has_challenge(world, "Challenge 15")
-                or has_challenge(world, "Challenge 24")
-                or has_weapon_training(world, "Devastator")):
-            itempool.append(world.create_item("Devastator"))
-
-        if (has_mission(world, "dD Extraction")
-                or has_mission(world, "A51 Infiltration")
-                or has_challenge(world, "Challenge 2")
-                or has_challenge(world, "Challenge 19")
-                or has_challenge(world, "Challenge 27")
-                or has_weapon_training(world, "Rocket Launcher")):
-            itempool.append(world.create_item("Rocket Launcher"))
-
-        if ((world.options.pickupsanity and has_mission(world, "Attack Ship"))
-                or has_challenge(world, "Challenge 17")
-                or has_weapon_training(world, "Slayer")):
-            itempool.append(world.create_item("Slayer"))
-
-        if (has_mission(world, "Attack Ship")
-                or has_challenge(world, "Challenge 2")
-                or has_weapon_training(world, "Combat Knife")):
-            itempool.append(world.create_item("Combat Knife"))
-
-        if ((world.options.pickupsanity and has_mission(world, "G5 Building"))
-                or has_mission(world, "Air Base")
-                or has_challenge(world, "Challenge 22")
-                or has_weapon_training(world, "Crossbow")):
-            itempool.append(world.create_item("Crossbow"))
-
-        if (has_mission(world, "A51 Escape")
-                or has_challenge(world, "Challenge 11")
-                or has_challenge(world, "Challenge 13")
-                or has_challenge(world, "Challenge 18")
-                or has_challenge(world, "Challenge 24")
-                or has_weapon_training(world, "Tranquilizer")):
-            itempool.append(world.create_item("Tranquilizer"))
-
-        if (has_mission(world, "CI Defense")
-                or has_weapon_training(world, "Laser")):
-            itempool.append(world.create_item("Laser"))
-
-        if ((world.options.pickupsanity and has_mission(world, "dD Extraction"))
-                or has_challenge(world, "Challenge 5")
-                or has_challenge(world, "Challenge 7")
-                or has_challenge(world, "Challenge 13")
-                or has_challenge(world, "Challenge 23")
-                or has_weapon_training(world, "Grenade")):
-            itempool.append(world.create_item("Grenade"))
-
-        if ((world.options.pickupsanity and (has_difficulty(world, "Special Agent") or has_difficulty(world, "Perfect Agent")) and has_mission(world, "Chicago") and has_mission(world, "G5 Building"))
-                or has_mission(world, "Pelagic II")
-                or has_challenge(world, "Challenge 25")
-                or has_weapon_training(world, "N-Bomb")):
-            itempool.append(world.create_item("N-Bomb"))
-
-        if (has_mission(world, "Air Force One")
-                or has_challenge(world, "Challenge 3")
-                or has_challenge(world, "Challenge 9")
-                or has_weapon_training(world, "Timed Mine")):
-            itempool.append(world.create_item("Timed Mine"))
-
-        if ((world.options.pickupsanity and has_mission(world, "dD Investigation"))
-                or (world.options.pickupsanity and has_mission(world, "Air Base"))
-                or (world.options.pickupsanity and has_mission(world, "Crash Site"))
-                or (world.options.pickupsanity and has_mission(world, "Deep Sea"))
-                or has_challenge(world, "Challenge 16")
-                or has_weapon_training(world, "Proximity Mine")):
-            itempool.append(world.create_item("Proximity Mine"))
-
-        if (has_mission(world, "Chicago")
-                or ((has_difficulty(world, "Special Agent") or has_difficulty(world, "Perfect Agent")) and has_mission(world, "G5 Building"))
-                or (world.options.pickupsanity and has_mission(world, "A51 Escape"))
-                or has_mission(world, "Crash Site")
-                or has_challenge(world, "Challenge 10")
-                or has_weapon_training(world, "Remote Mine")):
-            itempool.append(world.create_item("Remote Mine"))
-
-        if world.options.pickupsanity and has_mission(world, "Maian SOS"):
-            itempool.append(world.create_item("Psychosis Gun"))
-    
-    elif world.options.weapon_progression.value == WeaponProgression.option_all_guns:
+    if world.options.weapon_progression.value <= WeaponProgression.option_all_guns:
         itempool.append(world.create_item("Falcon 2"))
         itempool.append(world.create_item("Falcon 2 (Silencer)"))
         itempool.append(world.create_item("Falcon 2 (Scope)"))
@@ -1396,14 +936,17 @@ def create_all_items(world:PerfectDarkWorld) -> None:
         itempool.append(world.create_item("Proximity Mine"))
         itempool.append(world.create_item("Remote Mine"))
         itempool.append(world.create_item("Psychosis Gun"))
-        itempool.append(world.create_item("PP9i"))
-        itempool.append(world.create_item("CC13"))
-        itempool.append(world.create_item("KL01313"))
-        itempool.append(world.create_item("KF7 Special"))
-        itempool.append(world.create_item("ZZT (9mm)"))
-        itempool.append(world.create_item("DMC"))
-        itempool.append(world.create_item("AR53"))
-        itempool.append(world.create_item("RC-P45"))
+
+        if world.options.weapon_progression.value == WeaponProgression.option_all_guns \
+                or world.options.random_enemy_weapons:
+            itempool.append(world.create_item("PP9i"))
+            itempool.append(world.create_item("CC13"))
+            itempool.append(world.create_item("KL01313"))
+            itempool.append(world.create_item("KF7 Special"))
+            itempool.append(world.create_item("ZZT (9mm)"))
+            itempool.append(world.create_item("DMC"))
+            itempool.append(world.create_item("AR53"))
+            itempool.append(world.create_item("RC-P45"))
 
     elif (world.options.weapon_progression.value == WeaponProgression.option_progressive_weapon
             or world.options.weapon_progression.value == WeaponProgression.option_progressive_one_gun):
@@ -1426,11 +969,9 @@ def create_all_items(world:PerfectDarkWorld) -> None:
     if has_challenges(world):
         for x in range(1, 31):
             challenge_name = f"Challenge {x}"
-            if (world.options.excluded_challenges.__contains__(challenge_name) == False):
-                challenge_list.append(challenge_name)
-                    
-                if world.options.challenge_unlock_item:
-                    itempool.append(world.create_item(challenge_name))
+            challenge_list.append(challenge_name)
+            if world.options.challenge_unlock_item:
+                itempool.append(world.create_item(challenge_name))
 
 
     # Place items based on the goal
@@ -1515,13 +1056,11 @@ def has_any_difficulty(world: PerfectDarkWorld) -> bool:
 
 
 def add_mission_to_itempool(world:PerfectDarkWorld, item:str, itempool:list[Item]) -> None:
-    if (world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled
-            and item not in world.options.excluded_missions):
+    if world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled:
         itempool.append(world.create_item(item))
         mission_list.append(item)
 
-    elif (world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled_per_difficulty
-            and item not in world.options.excluded_missions):
+    elif world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled_per_difficulty:
         if "Agent" in world.options.difficulties:
             mission_name = f"{item} - Agent"
             itempool.append(world.create_item(mission_name))
@@ -2421,32 +1960,3 @@ def get_challenge_items(world:PerfectDarkWorld, weaponlist:list[str], itempool:l
                 pistol_count = PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2"]
 
             select_one_type()
-
-
-def has_difficulty(world:PerfectDarkWorld, difficulty:str) -> bool:
-    if difficulty in world.options.difficulties:
-        return True
-
-    return False
-
-
-def has_mission(world:PerfectDarkWorld, mission_name:str) -> bool:
-    if mission_name not in world.options.excluded_missions:
-        return True
-
-    return False
-
-
-def has_challenge(world:PerfectDarkWorld, challenge_name:str) -> bool:
-    if world.options.challenges and challenge_name not in world.options.excluded_missions:
-        return True
-
-    return False
-
-
-def has_weapon_training(world:PerfectDarkWorld, weapon_name:str) -> bool:
-    if world.options.weapon_training and weapon_name not in world.options.excluded_fr_weapons:
-        return True
-
-    return False
-    

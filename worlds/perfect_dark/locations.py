@@ -1292,508 +1292,424 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
     # Missions
     if "Agent" in world.options.difficulties:
-        if "dD Defection" not in world.options.excluded_missions:
-            defection_locations_list.append("dD Defection - Agent Objective 1")
-            defection_locations_list.append("Complete: dD Defection - Agent")
+        defection_locations_list.append("dD Defection - Agent Objective 1")
+        defection_locations_list.append("Complete: dD Defection - Agent")
 
-        if "dD Investigation" not in world.options.excluded_missions:
-            investigation_locations_list.append("dD Investigation - Agent Objective 1")
-            investigation_locations_list.append("dD Investigation - Agent Objective 2")
-            investigation_locations_list.append("Complete: dD Investigation - Agent")
+        investigation_locations_list.append("dD Investigation - Agent Objective 1")
+        investigation_locations_list.append("dD Investigation - Agent Objective 2")
+        investigation_locations_list.append("Complete: dD Investigation - Agent")
 
-        if "dD Extraction" not in world.options.excluded_missions:
-            extraction_locations_list.append("dD Extraction - Agent Objective 1")
-            extraction_locations_list.append("dD Extraction - Agent Objective 2")
-            extraction_locations_list.append("dD Extraction - Agent Objective 3")
-            extraction_locations_list.append("Complete: dD Extraction - Agent")
+        extraction_locations_list.append("dD Extraction - Agent Objective 1")
+        extraction_locations_list.append("dD Extraction - Agent Objective 2")
+        extraction_locations_list.append("dD Extraction - Agent Objective 3")
+        extraction_locations_list.append("Complete: dD Extraction - Agent")
 
-        if "Carrington Villa" not in world.options.excluded_missions:
-            villa_locations_list.append("Carrington Villa - Agent Objective 1")
-            villa_locations_list.append("Carrington Villa - Agent Objective 2")
-            villa_locations_list.append("Carrington Villa - Agent Objective 3")
-            villa_locations_list.append("Complete: Carrington Villa - Agent")
+        villa_locations_list.append("Carrington Villa - Agent Objective 1")
+        villa_locations_list.append("Carrington Villa - Agent Objective 2")
+        villa_locations_list.append("Carrington Villa - Agent Objective 3")
+        villa_locations_list.append("Complete: Carrington Villa - Agent")
 
-        if "Chicago" not in world.options.excluded_missions:
-            chicago_locations_list.append("Chicago - Agent Objective 1")
-            chicago_locations_list.append("Chicago - Agent Objective 2")
-            chicago_locations_list.append("Chicago - Agent Objective 3")
-            chicago_locations_list.append("Complete: Chicago - Agent")
+        chicago_locations_list.append("Chicago - Agent Objective 1")
+        chicago_locations_list.append("Chicago - Agent Objective 2")
+        chicago_locations_list.append("Chicago - Agent Objective 3")
+        chicago_locations_list.append("Complete: Chicago - Agent")
 
-        if "G5 Building" not in world.options.excluded_missions:
-            g5_locations_list.append("G5 Building - Agent Objective 1")
-            g5_locations_list.append("G5 Building - Agent Objective 2")
-            g5_locations_list.append("G5 Building - Agent Objective 3")
-            g5_locations_list.append("Complete: G5 Building - Agent")
+        g5_locations_list.append("G5 Building - Agent Objective 1")
+        g5_locations_list.append("G5 Building - Agent Objective 2")
+        g5_locations_list.append("G5 Building - Agent Objective 3")
+        g5_locations_list.append("Complete: G5 Building - Agent")
 
-        if "A51 Infiltration" not in world.options.excluded_missions:
-            infiltration_locations_list.append("A51 Infiltration - Agent Objective 1")
-            infiltration_locations_list.append("A51 Infiltration - Agent Objective 2")
-            infiltration_locations_list.append("A51 Infiltration - Agent Objective 3")
-            infiltration_locations_list.append("Complete: A51 Infiltration - Agent")
+        infiltration_locations_list.append("A51 Infiltration - Agent Objective 1")
+        infiltration_locations_list.append("A51 Infiltration - Agent Objective 2")
+        infiltration_locations_list.append("A51 Infiltration - Agent Objective 3")
+        infiltration_locations_list.append("Complete: A51 Infiltration - Agent")
 
-        if "A51 Rescue" not in world.options.excluded_missions:
-            rescue_locations_list.append("A51 Rescue - Agent Objective 1")
-            rescue_locations_list.append("A51 Rescue - Agent Objective 2")
-            rescue_locations_list.append("A51 Rescue - Agent Objective 3")
-            rescue_locations_list.append("Complete: A51 Rescue - Agent")
+        rescue_locations_list.append("A51 Rescue - Agent Objective 1")
+        rescue_locations_list.append("A51 Rescue - Agent Objective 2")
+        rescue_locations_list.append("A51 Rescue - Agent Objective 3")
+        rescue_locations_list.append("Complete: A51 Rescue - Agent")
 
-        if "A51 Escape" not in world.options.excluded_missions:
-            escape_locations_list.append("A51 Escape - Agent Objective 1")
-            escape_locations_list.append("A51 Escape - Agent Objective 2")
-            escape_locations_list.append("A51 Escape - Agent Objective 3")
-            escape_locations_list.append("Complete: A51 Escape - Agent")
+        escape_locations_list.append("A51 Escape - Agent Objective 1")
+        escape_locations_list.append("A51 Escape - Agent Objective 2")
+        escape_locations_list.append("A51 Escape - Agent Objective 3")
+        escape_locations_list.append("Complete: A51 Escape - Agent")
 
-        if "Air Base" not in world.options.excluded_missions:
-            airbase_locations_list.append("Air Base - Agent Objective 1")
-            airbase_locations_list.append("Air Base - Agent Objective 2")
-            airbase_locations_list.append("Air Base - Agent Objective 3")
-            airbase_locations_list.append("Complete: Air Base - Agent")
+        airbase_locations_list.append("Air Base - Agent Objective 1")
+        airbase_locations_list.append("Air Base - Agent Objective 2")
+        airbase_locations_list.append("Air Base - Agent Objective 3")
+        airbase_locations_list.append("Complete: Air Base - Agent")
 
-        if "Air Force One" not in world.options.excluded_missions:
-            afo_locations_list.append("Air Force One - Agent Objective 1")
-            afo_locations_list.append("Air Force One - Agent Objective 2")
-            afo_locations_list.append("Air Force One - Agent Objective 3")
-            afo_locations_list.append("Complete: Air Force One - Agent")
+        afo_locations_list.append("Air Force One - Agent Objective 1")
+        afo_locations_list.append("Air Force One - Agent Objective 2")
+        afo_locations_list.append("Air Force One - Agent Objective 3")
+        afo_locations_list.append("Complete: Air Force One - Agent")
 
-        if "Crash Site" not in world.options.excluded_missions:
-            crashsite_locations_list.append("Crash Site - Agent Objective 1")
-            crashsite_locations_list.append("Crash Site - Agent Objective 2")
-            crashsite_locations_list.append("Crash Site - Agent Objective 3")
-            crashsite_locations_list.append("Complete: Crash Site - Agent")
+        crashsite_locations_list.append("Crash Site - Agent Objective 1")
+        crashsite_locations_list.append("Crash Site - Agent Objective 2")
+        crashsite_locations_list.append("Crash Site - Agent Objective 3")
+        crashsite_locations_list.append("Complete: Crash Site - Agent")
 
-        if "Pelagic II" not in world.options.excluded_missions:
-            pelagic_locations_list.append("Pelagic II - Agent Objective 1")
-            pelagic_locations_list.append("Pelagic II - Agent Objective 2")
-            pelagic_locations_list.append("Pelagic II - Agent Objective 3")
-            pelagic_locations_list.append("Complete: Pelagic II - Agent")
+        pelagic_locations_list.append("Pelagic II - Agent Objective 1")
+        pelagic_locations_list.append("Pelagic II - Agent Objective 2")
+        pelagic_locations_list.append("Pelagic II - Agent Objective 3")
+        pelagic_locations_list.append("Complete: Pelagic II - Agent")
 
-        if "Deep Sea" not in world.options.excluded_missions:
-            deepsea_locations_list.append("Deep Sea - Agent Objective 1")
-            deepsea_locations_list.append("Deep Sea - Agent Objective 2")
-            deepsea_locations_list.append("Deep Sea - Agent Objective 3")
-            deepsea_locations_list.append("Complete: Deep Sea - Agent")
+        deepsea_locations_list.append("Deep Sea - Agent Objective 1")
+        deepsea_locations_list.append("Deep Sea - Agent Objective 2")
+        deepsea_locations_list.append("Deep Sea - Agent Objective 3")
+        deepsea_locations_list.append("Complete: Deep Sea - Agent")
 
-        if "CI Defense" not in world.options.excluded_missions:
-            defense_locations_list.append("CI Defense - Agent Objective 1")
-            defense_locations_list.append("CI Defense - Agent Objective 2")
-            defense_locations_list.append("CI Defense - Agent Objective 3")
-            defense_locations_list.append("Complete: CI Defense - Agent")
+        defense_locations_list.append("CI Defense - Agent Objective 1")
+        defense_locations_list.append("CI Defense - Agent Objective 2")
+        defense_locations_list.append("CI Defense - Agent Objective 3")
+        defense_locations_list.append("Complete: CI Defense - Agent")
 
-        if "Attack Ship" not in world.options.excluded_missions:
-            attackship_locations_list.append("Attack Ship - Agent Objective 1")
-            attackship_locations_list.append("Attack Ship - Agent Objective 2")
-            attackship_locations_list.append("Attack Ship - Agent Objective 3")
-            attackship_locations_list.append("Complete: Attack Ship - Agent")
+        attackship_locations_list.append("Attack Ship - Agent Objective 1")
+        attackship_locations_list.append("Attack Ship - Agent Objective 2")
+        attackship_locations_list.append("Attack Ship - Agent Objective 3")
+        attackship_locations_list.append("Complete: Attack Ship - Agent")
 
-        if ("Skedar Ruins" not in world.options.excluded_missions
-                or world.options.goal.value == Goal.option_complete_skedar_ruins):
-            skedarruins_locations_list.append("Skedar Ruins - Agent Objective 1")
-            skedarruins_locations_list.append("Skedar Ruins - Agent Objective 2")
-            skedarruins_locations_list.append("Skedar Ruins - Agent Objective 3")
-            skedarruins_locations_list.append("Complete: Skedar Ruins - Agent")
+        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 1")
+        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 2")
+        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 3")
+        skedarruins_locations_list.append("Complete: Skedar Ruins - Agent")
 
-        if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-            mbr_locations_list.append("Mr. Blonde's Revenge - Agent Objective 1")
-            mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Agent")
+        mbr_locations_list.append("Mr. Blonde's Revenge - Agent Objective 1")
+        mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Agent")
 
-        if "Maian SOS" not in world.options.excluded_missions:
-            maiansos_locations_list.append("Maian SOS - Agent Objective 1")
-            maiansos_locations_list.append("Complete: Maian SOS - Agent")
-        
-        if "WAR!" not in world.options.excluded_missions:
-            war_locations_list.append("WAR! - Agent Objective 1")
-            war_locations_list.append("Complete: WAR! - Agent")
-        
-        if "The Duel" not in world.options.excluded_missions:
-            duel_locations_list.append("The Duel - Agent Objective 1")
-            duel_locations_list.append("Complete: The Duel - Agent")
+        maiansos_locations_list.append("Maian SOS - Agent Objective 1")
+        maiansos_locations_list.append("Complete: Maian SOS - Agent")
+    
+        war_locations_list.append("WAR! - Agent Objective 1")
+        war_locations_list.append("Complete: WAR! - Agent")
+    
+        duel_locations_list.append("The Duel - Agent Objective 1")
+        duel_locations_list.append("Complete: The Duel - Agent")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
-            if ((("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and "Chicago" not in world.options.excluded_missions)
-                    or world.options.weapon_progression.value >= WeaponProgression.option_all_guns) \
-                    and "G5 Building" not in world.options.excluded_missions:
+            if (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties)
+                    or world.options.weapon_progression.value >= WeaponProgression.option_all_guns):
                 g5_item = world.random.choice(["Complete G5 Building (Agent): Bottom Exit", "Complete G5 Building (Agent): Upper Exit"])
                 g5_locations_list.append(g5_item)
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_item = world.random.choice(["Complete A51 Escape (Agent): UFO Escape", "Complete A51 Escape (Agent): Alternate Escape"])
-                escape_locations_list.append(escape_item)
+            escape_item = world.random.choice(["Complete A51 Escape (Agent): UFO Escape", "Complete A51 Escape (Agent): Alternate Escape"])
+            escape_locations_list.append(escape_item)
 
-            if "Air Base" not in world.options.excluded_missions:
-                air_base_item = world.random.choice(["Complete Air Base (Agent): Shuttle Exit", "Complete Air Base (Agent): Ladder Exit"])
-                airbase_locations_list.append(air_base_item)
+            air_base_item = world.random.choice(["Complete Air Base (Agent): Shuttle Exit", "Complete Air Base (Agent): Ladder Exit"])
+            airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
-            if ((("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties) and "Chicago" not in world.options.excluded_missions)
-                    or world.options.weapon_progression.value >= WeaponProgression.option_all_guns) \
-                    and "G5 Building" not in world.options.excluded_missions:
+            if (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties)
+                    or world.options.weapon_progression.value >= WeaponProgression.option_all_guns):
                 g5_locations_list.append("Complete G5 Building (Agent): Bottom Exit")
                 g5_locations_list.append("Complete G5 Building (Agent): Upper Exit")
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_locations_list.append("Complete A51 Escape (Agent): UFO Escape")
-                escape_locations_list.append("Complete A51 Escape (Agent): Alternate Escape")
+            escape_locations_list.append("Complete A51 Escape (Agent): UFO Escape")
+            escape_locations_list.append("Complete A51 Escape (Agent): Alternate Escape")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Complete Air Base (Agent): Shuttle Exit")
-                airbase_locations_list.append("Complete Air Base (Agent): Ladder Exit")
+            airbase_locations_list.append("Complete Air Base (Agent): Shuttle Exit")
+            airbase_locations_list.append("Complete Air Base (Agent): Ladder Exit")
 
 
     if "Special Agent" in world.options.difficulties:
-        if "dD Defection" not in world.options.excluded_missions:
-            defection_locations_list.append("dD Defection - Special Agent Objective 1")
-            defection_locations_list.append("dD Defection - Special Agent Objective 2")
-            defection_locations_list.append("dD Defection - Special Agent Objective 3")
-            defection_locations_list.append("dD Defection - Special Agent Objective 4")
-            defection_locations_list.append("Complete: dD Defection - Special Agent")
+        defection_locations_list.append("dD Defection - Special Agent Objective 1")
+        defection_locations_list.append("dD Defection - Special Agent Objective 2")
+        defection_locations_list.append("dD Defection - Special Agent Objective 3")
+        defection_locations_list.append("dD Defection - Special Agent Objective 4")
+        defection_locations_list.append("Complete: dD Defection - Special Agent")
 
-        if "dD Investigation" not in world.options.excluded_missions:
-            investigation_locations_list.append("dD Investigation - Special Agent Objective 1")
-            investigation_locations_list.append("dD Investigation - Special Agent Objective 2")
-            investigation_locations_list.append("dD Investigation - Special Agent Objective 3")
-            investigation_locations_list.append("dD Investigation - Special Agent Objective 4")
-            investigation_locations_list.append("Complete: dD Investigation - Special Agent")
+        investigation_locations_list.append("dD Investigation - Special Agent Objective 1")
+        investigation_locations_list.append("dD Investigation - Special Agent Objective 2")
+        investigation_locations_list.append("dD Investigation - Special Agent Objective 3")
+        investigation_locations_list.append("dD Investigation - Special Agent Objective 4")
+        investigation_locations_list.append("Complete: dD Investigation - Special Agent")
 
-        if "dD Extraction" not in world.options.excluded_missions:
-            extraction_locations_list.append("dD Extraction - Special Agent Objective 1")
-            extraction_locations_list.append("dD Extraction - Special Agent Objective 2")
-            extraction_locations_list.append("dD Extraction - Special Agent Objective 3")
-            extraction_locations_list.append("dD Extraction - Special Agent Objective 4")
-            extraction_locations_list.append("Complete: dD Extraction - Special Agent")
+        extraction_locations_list.append("dD Extraction - Special Agent Objective 1")
+        extraction_locations_list.append("dD Extraction - Special Agent Objective 2")
+        extraction_locations_list.append("dD Extraction - Special Agent Objective 3")
+        extraction_locations_list.append("dD Extraction - Special Agent Objective 4")
+        extraction_locations_list.append("Complete: dD Extraction - Special Agent")
 
-        if "Carrington Villa" not in world.options.excluded_missions:
-            villa_locations_list.append("Carrington Villa - Special Agent Objective 1")
-            villa_locations_list.append("Carrington Villa - Special Agent Objective 2")
-            villa_locations_list.append("Carrington Villa - Special Agent Objective 3")
-            villa_locations_list.append("Carrington Villa - Special Agent Objective 4")
-            villa_locations_list.append("Complete: Carrington Villa - Special Agent")
+        villa_locations_list.append("Carrington Villa - Special Agent Objective 1")
+        villa_locations_list.append("Carrington Villa - Special Agent Objective 2")
+        villa_locations_list.append("Carrington Villa - Special Agent Objective 3")
+        villa_locations_list.append("Carrington Villa - Special Agent Objective 4")
+        villa_locations_list.append("Complete: Carrington Villa - Special Agent")
 
-        if "Chicago" not in world.options.excluded_missions:
-            chicago_locations_list.append("Chicago - Special Agent Objective 1")
-            chicago_locations_list.append("Chicago - Special Agent Objective 2")
-            chicago_locations_list.append("Chicago - Special Agent Objective 3")
-            chicago_locations_list.append("Chicago - Special Agent Objective 4")
-            chicago_locations_list.append("Complete: Chicago - Special Agent")
+        chicago_locations_list.append("Chicago - Special Agent Objective 1")
+        chicago_locations_list.append("Chicago - Special Agent Objective 2")
+        chicago_locations_list.append("Chicago - Special Agent Objective 3")
+        chicago_locations_list.append("Chicago - Special Agent Objective 4")
+        chicago_locations_list.append("Complete: Chicago - Special Agent")
 
-        if "G5 Building" not in world.options.excluded_missions:
-            g5_locations_list.append("G5 Building - Special Agent Objective 1")
-            g5_locations_list.append("G5 Building - Special Agent Objective 2")
-            g5_locations_list.append("G5 Building - Special Agent Objective 3")
-            g5_locations_list.append("G5 Building - Special Agent Objective 4")
-            g5_locations_list.append("Complete: G5 Building - Special Agent")
+        g5_locations_list.append("G5 Building - Special Agent Objective 1")
+        g5_locations_list.append("G5 Building - Special Agent Objective 2")
+        g5_locations_list.append("G5 Building - Special Agent Objective 3")
+        g5_locations_list.append("G5 Building - Special Agent Objective 4")
+        g5_locations_list.append("Complete: G5 Building - Special Agent")
 
-        if "A51 Infiltration" not in world.options.excluded_missions:
-            infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 1")
-            infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 2")
-            infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 3")
-            infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 4")
-            infiltration_locations_list.append("Complete: A51 Infiltration - Special Agent")
+        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 1")
+        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 2")
+        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 3")
+        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 4")
+        infiltration_locations_list.append("Complete: A51 Infiltration - Special Agent")
 
-        if "A51 Rescue" not in world.options.excluded_missions:
-            rescue_locations_list.append("A51 Rescue - Special Agent Objective 1")
-            rescue_locations_list.append("A51 Rescue - Special Agent Objective 2")
-            rescue_locations_list.append("A51 Rescue - Special Agent Objective 3")
-            rescue_locations_list.append("A51 Rescue - Special Agent Objective 4")
-            rescue_locations_list.append("Complete: A51 Rescue - Special Agent")
+        rescue_locations_list.append("A51 Rescue - Special Agent Objective 1")
+        rescue_locations_list.append("A51 Rescue - Special Agent Objective 2")
+        rescue_locations_list.append("A51 Rescue - Special Agent Objective 3")
+        rescue_locations_list.append("A51 Rescue - Special Agent Objective 4")
+        rescue_locations_list.append("Complete: A51 Rescue - Special Agent")
 
-        if "A51 Escape" not in world.options.excluded_missions:
-            escape_locations_list.append("A51 Escape - Special Agent Objective 1")
-            escape_locations_list.append("A51 Escape - Special Agent Objective 2")
-            escape_locations_list.append("A51 Escape - Special Agent Objective 3")
-            escape_locations_list.append("A51 Escape - Special Agent Objective 4")
-            escape_locations_list.append("Complete: A51 Escape - Special Agent")
+        escape_locations_list.append("A51 Escape - Special Agent Objective 1")
+        escape_locations_list.append("A51 Escape - Special Agent Objective 2")
+        escape_locations_list.append("A51 Escape - Special Agent Objective 3")
+        escape_locations_list.append("A51 Escape - Special Agent Objective 4")
+        escape_locations_list.append("Complete: A51 Escape - Special Agent")
 
-        if "Air Base" not in world.options.excluded_missions:
-            airbase_locations_list.append("Air Base - Special Agent Objective 1")
-            airbase_locations_list.append("Air Base - Special Agent Objective 2")
-            airbase_locations_list.append("Air Base - Special Agent Objective 3")
-            airbase_locations_list.append("Air Base - Special Agent Objective 4")
-            airbase_locations_list.append("Complete: Air Base - Special Agent")
+        airbase_locations_list.append("Air Base - Special Agent Objective 1")
+        airbase_locations_list.append("Air Base - Special Agent Objective 2")
+        airbase_locations_list.append("Air Base - Special Agent Objective 3")
+        airbase_locations_list.append("Air Base - Special Agent Objective 4")
+        airbase_locations_list.append("Complete: Air Base - Special Agent")
 
-        if "Air Force One" not in world.options.excluded_missions:
-            afo_locations_list.append("Air Force One - Special Agent Objective 1")
-            afo_locations_list.append("Air Force One - Special Agent Objective 2")
-            afo_locations_list.append("Air Force One - Special Agent Objective 3")
-            afo_locations_list.append("Air Force One - Special Agent Objective 4")
-            afo_locations_list.append("Complete: Air Force One - Special Agent")
+        afo_locations_list.append("Air Force One - Special Agent Objective 1")
+        afo_locations_list.append("Air Force One - Special Agent Objective 2")
+        afo_locations_list.append("Air Force One - Special Agent Objective 3")
+        afo_locations_list.append("Air Force One - Special Agent Objective 4")
+        afo_locations_list.append("Complete: Air Force One - Special Agent")
 
-        if "Crash Site" not in world.options.excluded_missions:
-            crashsite_locations_list.append("Crash Site - Special Agent Objective 1")
-            crashsite_locations_list.append("Crash Site - Special Agent Objective 2")
-            crashsite_locations_list.append("Crash Site - Special Agent Objective 3")
-            crashsite_locations_list.append("Crash Site - Special Agent Objective 4")
-            crashsite_locations_list.append("Complete: Crash Site - Special Agent")
+        crashsite_locations_list.append("Crash Site - Special Agent Objective 1")
+        crashsite_locations_list.append("Crash Site - Special Agent Objective 2")
+        crashsite_locations_list.append("Crash Site - Special Agent Objective 3")
+        crashsite_locations_list.append("Crash Site - Special Agent Objective 4")
+        crashsite_locations_list.append("Complete: Crash Site - Special Agent")
 
-        if "Pelagic II" not in world.options.excluded_missions:
-            pelagic_locations_list.append("Pelagic II - Special Agent Objective 1")
-            pelagic_locations_list.append("Pelagic II - Special Agent Objective 2")
-            pelagic_locations_list.append("Pelagic II - Special Agent Objective 3")
-            pelagic_locations_list.append("Pelagic II - Special Agent Objective 4")
-            pelagic_locations_list.append("Complete: Pelagic II - Special Agent")
+        pelagic_locations_list.append("Pelagic II - Special Agent Objective 1")
+        pelagic_locations_list.append("Pelagic II - Special Agent Objective 2")
+        pelagic_locations_list.append("Pelagic II - Special Agent Objective 3")
+        pelagic_locations_list.append("Pelagic II - Special Agent Objective 4")
+        pelagic_locations_list.append("Complete: Pelagic II - Special Agent")
 
-        if "Deep Sea" not in world.options.excluded_missions:
-            deepsea_locations_list.append("Deep Sea - Special Agent Objective 1")
-            deepsea_locations_list.append("Deep Sea - Special Agent Objective 2")
-            deepsea_locations_list.append("Deep Sea - Special Agent Objective 3")
-            deepsea_locations_list.append("Deep Sea - Special Agent Objective 4")
-            deepsea_locations_list.append("Complete: Deep Sea - Special Agent")
+        deepsea_locations_list.append("Deep Sea - Special Agent Objective 1")
+        deepsea_locations_list.append("Deep Sea - Special Agent Objective 2")
+        deepsea_locations_list.append("Deep Sea - Special Agent Objective 3")
+        deepsea_locations_list.append("Deep Sea - Special Agent Objective 4")
+        deepsea_locations_list.append("Complete: Deep Sea - Special Agent")
 
-        if "CI Defense" not in world.options.excluded_missions:
-            defense_locations_list.append("CI Defense - Special Agent Objective 1")
-            defense_locations_list.append("CI Defense - Special Agent Objective 2")
-            defense_locations_list.append("CI Defense - Special Agent Objective 3")
-            defense_locations_list.append("CI Defense - Special Agent Objective 4")
-            defense_locations_list.append("Complete: CI Defense - Special Agent")
+        defense_locations_list.append("CI Defense - Special Agent Objective 1")
+        defense_locations_list.append("CI Defense - Special Agent Objective 2")
+        defense_locations_list.append("CI Defense - Special Agent Objective 3")
+        defense_locations_list.append("CI Defense - Special Agent Objective 4")
+        defense_locations_list.append("Complete: CI Defense - Special Agent")
 
-        if "Attack Ship" not in world.options.excluded_missions:
-            attackship_locations_list.append("Attack Ship - Special Agent Objective 1")
-            attackship_locations_list.append("Attack Ship - Special Agent Objective 2")
-            attackship_locations_list.append("Attack Ship - Special Agent Objective 3")
-            attackship_locations_list.append("Attack Ship - Special Agent Objective 4")
-            attackship_locations_list.append("Complete: Attack Ship - Special Agent")
+        attackship_locations_list.append("Attack Ship - Special Agent Objective 1")
+        attackship_locations_list.append("Attack Ship - Special Agent Objective 2")
+        attackship_locations_list.append("Attack Ship - Special Agent Objective 3")
+        attackship_locations_list.append("Attack Ship - Special Agent Objective 4")
+        attackship_locations_list.append("Complete: Attack Ship - Special Agent")
 
-        if ("Skedar Ruins" not in world.options.excluded_missions
-                or world.options.goal.value == Goal.option_complete_skedar_ruins):
-            skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 1")
-            skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 2")
-            skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 3")
-            skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 4")
-            skedarruins_locations_list.append("Complete: Skedar Ruins - Special Agent")
+        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 1")
+        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 2")
+        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 3")
+        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 4")
+        skedarruins_locations_list.append("Complete: Skedar Ruins - Special Agent")
 
-        if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-            mbr_locations_list.append("Mr. Blonde's Revenge - Special Agent Objective 1")
-            mbr_locations_list.append("Mr. Blonde's Revenge - Special Agent Objective 2")
-            mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Special Agent")
+        mbr_locations_list.append("Mr. Blonde's Revenge - Special Agent Objective 1")
+        mbr_locations_list.append("Mr. Blonde's Revenge - Special Agent Objective 2")
+        mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Special Agent")
 
-        if "Maian SOS" not in world.options.excluded_missions:
-            maiansos_locations_list.append("Maian SOS - Special Agent Objective 1")
-            maiansos_locations_list.append("Maian SOS - Special Agent Objective 2")
-            maiansos_locations_list.append("Complete: Maian SOS - Special Agent")
+        maiansos_locations_list.append("Maian SOS - Special Agent Objective 1")
+        maiansos_locations_list.append("Maian SOS - Special Agent Objective 2")
+        maiansos_locations_list.append("Complete: Maian SOS - Special Agent")
 
-        if "WAR!" not in world.options.excluded_missions:
-            war_locations_list.append("WAR! - Special Agent Objective 1")
-            war_locations_list.append("WAR! - Special Agent Objective 2")
-            war_locations_list.append("Complete: WAR! - Special Agent")
+        war_locations_list.append("WAR! - Special Agent Objective 1")
+        war_locations_list.append("WAR! - Special Agent Objective 2")
+        war_locations_list.append("Complete: WAR! - Special Agent")
 
-        if "The Duel" not in world.options.excluded_missions:
-            duel_locations_list.append("The Duel - Special Agent Objective 1")
-            duel_locations_list.append("The Duel - Special Agent Objective 2")
-            duel_locations_list.append("Complete: The Duel - Special Agent")
+        duel_locations_list.append("The Duel - Special Agent Objective 1")
+        duel_locations_list.append("The Duel - Special Agent Objective 2")
+        duel_locations_list.append("Complete: The Duel - Special Agent")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_item = world.random.choice(["Complete G5 Building (Special Agent): Bottom Exit", "Complete G5 Building (Special Agent): Upper Exit"])
-                g5_locations_list.append(g5_item)
+            g5_item = world.random.choice(["Complete G5 Building (Special Agent): Bottom Exit", "Complete G5 Building (Special Agent): Upper Exit"])
+            g5_locations_list.append(g5_item)
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_item = world.random.choice(["Complete A51 Escape (Special Agent): UFO Escape", "Complete A51 Escape (Special Agent): Alternate Escape"])
-                escape_locations_list.append(escape_item)
+            escape_item = world.random.choice(["Complete A51 Escape (Special Agent): UFO Escape", "Complete A51 Escape (Special Agent): Alternate Escape"])
+            escape_locations_list.append(escape_item)
 
-            if "Air Base" not in world.options.excluded_missions:
-                air_base_item = world.random.choice(["Complete Air Base (Special Agent): Shuttle Exit", "Complete Air Base (Special Agent): Ladder Exit"])
-                airbase_locations_list.append(air_base_item)
+            air_base_item = world.random.choice(["Complete Air Base (Special Agent): Shuttle Exit", "Complete Air Base (Special Agent): Ladder Exit"])
+            airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("Complete G5 Building (Special Agent): Bottom Exit")
-                g5_locations_list.append("Complete G5 Building (Special Agent): Upper Exit")
+            g5_locations_list.append("Complete G5 Building (Special Agent): Bottom Exit")
+            g5_locations_list.append("Complete G5 Building (Special Agent): Upper Exit")
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_locations_list.append("Complete A51 Escape (Special Agent): UFO Escape")
-                escape_locations_list.append("Complete A51 Escape (Special Agent): Alternate Escape")
+            escape_locations_list.append("Complete A51 Escape (Special Agent): UFO Escape")
+            escape_locations_list.append("Complete A51 Escape (Special Agent): Alternate Escape")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Complete Air Base (Special Agent): Shuttle Exit")
-                airbase_locations_list.append("Complete Air Base (Special Agent): Ladder Exit")
+            airbase_locations_list.append("Complete Air Base (Special Agent): Shuttle Exit")
+            airbase_locations_list.append("Complete Air Base (Special Agent): Ladder Exit")
 
 
     if "Perfect Agent" in world.options.difficulties:
-        if "dD Defection" not in world.options.excluded_missions:
-            defection_locations_list.append("dD Defection - Perfect Agent Objective 1")
-            defection_locations_list.append("dD Defection - Perfect Agent Objective 2")
-            defection_locations_list.append("dD Defection - Perfect Agent Objective 3")
-            defection_locations_list.append("dD Defection - Perfect Agent Objective 4")
-            defection_locations_list.append("dD Defection - Perfect Agent Objective 5")
-            defection_locations_list.append("Complete: dD Defection - Perfect Agent")
+        defection_locations_list.append("dD Defection - Perfect Agent Objective 1")
+        defection_locations_list.append("dD Defection - Perfect Agent Objective 2")
+        defection_locations_list.append("dD Defection - Perfect Agent Objective 3")
+        defection_locations_list.append("dD Defection - Perfect Agent Objective 4")
+        defection_locations_list.append("dD Defection - Perfect Agent Objective 5")
+        defection_locations_list.append("Complete: dD Defection - Perfect Agent")
 
-        if "dD Investigation" not in world.options.excluded_missions:
-            investigation_locations_list.append("dD Investigation - Perfect Agent Objective 1")
-            investigation_locations_list.append("dD Investigation - Perfect Agent Objective 2")
-            investigation_locations_list.append("dD Investigation - Perfect Agent Objective 3")
-            investigation_locations_list.append("dD Investigation - Perfect Agent Objective 4")
-            investigation_locations_list.append("dD Investigation - Perfect Agent Objective 5")
-            investigation_locations_list.append("Complete: dD Investigation - Perfect Agent")
+        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 1")
+        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 2")
+        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 3")
+        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 4")
+        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 5")
+        investigation_locations_list.append("Complete: dD Investigation - Perfect Agent")
 
-        if "dD Extraction" not in world.options.excluded_missions:
-            extraction_locations_list.append("dD Extraction - Perfect Agent Objective 1")
-            extraction_locations_list.append("dD Extraction - Perfect Agent Objective 2")
-            extraction_locations_list.append("dD Extraction - Perfect Agent Objective 3")
-            extraction_locations_list.append("dD Extraction - Perfect Agent Objective 4")
-            extraction_locations_list.append("dD Extraction - Perfect Agent Objective 5")
-            extraction_locations_list.append("Complete: dD Extraction - Perfect Agent")
+        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 1")
+        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 2")
+        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 3")
+        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 4")
+        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 5")
+        extraction_locations_list.append("Complete: dD Extraction - Perfect Agent")
 
-        if "Carrington Villa" not in world.options.excluded_missions:
-            villa_locations_list.append("Carrington Villa - Perfect Agent Objective 1")
-            villa_locations_list.append("Carrington Villa - Perfect Agent Objective 2")
-            villa_locations_list.append("Carrington Villa - Perfect Agent Objective 3")
-            villa_locations_list.append("Carrington Villa - Perfect Agent Objective 4")
-            villa_locations_list.append("Carrington Villa - Perfect Agent Objective 5")
-            villa_locations_list.append("Complete: Carrington Villa - Perfect Agent")
+        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 1")
+        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 2")
+        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 3")
+        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 4")
+        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 5")
+        villa_locations_list.append("Complete: Carrington Villa - Perfect Agent")
 
-        if "Chicago" not in world.options.excluded_missions:
-            chicago_locations_list.append("Chicago - Perfect Agent Objective 1")
-            chicago_locations_list.append("Chicago - Perfect Agent Objective 2")
-            chicago_locations_list.append("Chicago - Perfect Agent Objective 3")
-            chicago_locations_list.append("Chicago - Perfect Agent Objective 4")
-            chicago_locations_list.append("Chicago - Perfect Agent Objective 5")
-            chicago_locations_list.append("Complete: Chicago - Perfect Agent")
+        chicago_locations_list.append("Chicago - Perfect Agent Objective 1")
+        chicago_locations_list.append("Chicago - Perfect Agent Objective 2")
+        chicago_locations_list.append("Chicago - Perfect Agent Objective 3")
+        chicago_locations_list.append("Chicago - Perfect Agent Objective 4")
+        chicago_locations_list.append("Chicago - Perfect Agent Objective 5")
+        chicago_locations_list.append("Complete: Chicago - Perfect Agent")
 
-        if "G5 Building" not in world.options.excluded_missions:
-            g5_locations_list.append("G5 Building - Perfect Agent Objective 1")
-            g5_locations_list.append("G5 Building - Perfect Agent Objective 2")
-            g5_locations_list.append("G5 Building - Perfect Agent Objective 3")
-            g5_locations_list.append("G5 Building - Perfect Agent Objective 4")
-            g5_locations_list.append("G5 Building - Perfect Agent Objective 5")
-            g5_locations_list.append("Complete: G5 Building - Perfect Agent")
+        g5_locations_list.append("G5 Building - Perfect Agent Objective 1")
+        g5_locations_list.append("G5 Building - Perfect Agent Objective 2")
+        g5_locations_list.append("G5 Building - Perfect Agent Objective 3")
+        g5_locations_list.append("G5 Building - Perfect Agent Objective 4")
+        g5_locations_list.append("G5 Building - Perfect Agent Objective 5")
+        g5_locations_list.append("Complete: G5 Building - Perfect Agent")
 
-        if "A51 Infiltration" not in world.options.excluded_missions:
-            infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 1")
-            infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 2")
-            infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 3")
-            infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 4")
-            infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 5")
-            infiltration_locations_list.append("Complete: A51 Infiltration - Perfect Agent")
+        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 1")
+        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 2")
+        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 3")
+        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 4")
+        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 5")
+        infiltration_locations_list.append("Complete: A51 Infiltration - Perfect Agent")
 
-        if "A51 Rescue" not in world.options.excluded_missions:
-            rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 1")
-            rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 2")
-            rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 3")
-            rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 4")
-            rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 5")
-            rescue_locations_list.append("Complete: A51 Rescue - Perfect Agent")
+        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 1")
+        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 2")
+        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 3")
+        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 4")
+        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 5")
+        rescue_locations_list.append("Complete: A51 Rescue - Perfect Agent")
 
-        if "A51 Escape" not in world.options.excluded_missions:
-            escape_locations_list.append("A51 Escape - Perfect Agent Objective 1")
-            escape_locations_list.append("A51 Escape - Perfect Agent Objective 2")
-            escape_locations_list.append("A51 Escape - Perfect Agent Objective 3")
-            escape_locations_list.append("A51 Escape - Perfect Agent Objective 4")
-            escape_locations_list.append("A51 Escape - Perfect Agent Objective 5")
-            escape_locations_list.append("Complete: A51 Escape - Perfect Agent")
+        escape_locations_list.append("A51 Escape - Perfect Agent Objective 1")
+        escape_locations_list.append("A51 Escape - Perfect Agent Objective 2")
+        escape_locations_list.append("A51 Escape - Perfect Agent Objective 3")
+        escape_locations_list.append("A51 Escape - Perfect Agent Objective 4")
+        escape_locations_list.append("A51 Escape - Perfect Agent Objective 5")
+        escape_locations_list.append("Complete: A51 Escape - Perfect Agent")
 
-        if "Air Base" not in world.options.excluded_missions:
-            airbase_locations_list.append("Air Base - Perfect Agent Objective 1")
-            airbase_locations_list.append("Air Base - Perfect Agent Objective 2")
-            airbase_locations_list.append("Air Base - Perfect Agent Objective 3")
-            airbase_locations_list.append("Air Base - Perfect Agent Objective 4")
-            airbase_locations_list.append("Air Base - Perfect Agent Objective 5")
-            airbase_locations_list.append("Complete: Air Base - Perfect Agent")
+        airbase_locations_list.append("Air Base - Perfect Agent Objective 1")
+        airbase_locations_list.append("Air Base - Perfect Agent Objective 2")
+        airbase_locations_list.append("Air Base - Perfect Agent Objective 3")
+        airbase_locations_list.append("Air Base - Perfect Agent Objective 4")
+        airbase_locations_list.append("Air Base - Perfect Agent Objective 5")
+        airbase_locations_list.append("Complete: Air Base - Perfect Agent")
 
-        if "Air Force One" not in world.options.excluded_missions:
-            afo_locations_list.append("Air Force One - Perfect Agent Objective 1")
-            afo_locations_list.append("Air Force One - Perfect Agent Objective 2")
-            afo_locations_list.append("Air Force One - Perfect Agent Objective 3")
-            afo_locations_list.append("Air Force One - Perfect Agent Objective 4")
-            afo_locations_list.append("Air Force One - Perfect Agent Objective 5")
-            afo_locations_list.append("Complete: Air Force One - Perfect Agent")
+        afo_locations_list.append("Air Force One - Perfect Agent Objective 1")
+        afo_locations_list.append("Air Force One - Perfect Agent Objective 2")
+        afo_locations_list.append("Air Force One - Perfect Agent Objective 3")
+        afo_locations_list.append("Air Force One - Perfect Agent Objective 4")
+        afo_locations_list.append("Air Force One - Perfect Agent Objective 5")
+        afo_locations_list.append("Complete: Air Force One - Perfect Agent")
 
-        if "Crash Site" not in world.options.excluded_missions:
-            crashsite_locations_list.append("Crash Site - Perfect Agent Objective 1")
-            crashsite_locations_list.append("Crash Site - Perfect Agent Objective 2")
-            crashsite_locations_list.append("Crash Site - Perfect Agent Objective 3")
-            crashsite_locations_list.append("Crash Site - Perfect Agent Objective 4")
-            crashsite_locations_list.append("Crash Site - Perfect Agent Objective 5")
-            crashsite_locations_list.append("Complete: Crash Site - Perfect Agent")
+        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 1")
+        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 2")
+        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 3")
+        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 4")
+        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 5")
+        crashsite_locations_list.append("Complete: Crash Site - Perfect Agent")
 
-        if "Pelagic II" not in world.options.excluded_missions:
-            pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 1")
-            pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 2")
-            pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 3")
-            pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 4")
-            pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 5")
-            pelagic_locations_list.append("Complete: Pelagic II - Perfect Agent")
+        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 1")
+        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 2")
+        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 3")
+        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 4")
+        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 5")
+        pelagic_locations_list.append("Complete: Pelagic II - Perfect Agent")
 
-        if "Deep Sea" not in world.options.excluded_missions:
-            deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 1")
-            deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 2")
-            deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 3")
-            deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 4")
-            deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 5")
-            deepsea_locations_list.append("Complete: Deep Sea - Perfect Agent")
+        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 1")
+        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 2")
+        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 3")
+        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 4")
+        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 5")
+        deepsea_locations_list.append("Complete: Deep Sea - Perfect Agent")
 
-        if "CI Defense" not in world.options.excluded_missions:
-            defense_locations_list.append("CI Defense - Perfect Agent Objective 1")
-            defense_locations_list.append("CI Defense - Perfect Agent Objective 2")
-            defense_locations_list.append("CI Defense - Perfect Agent Objective 3")
-            defense_locations_list.append("CI Defense - Perfect Agent Objective 4")
-            defense_locations_list.append("CI Defense - Perfect Agent Objective 5")
-            defense_locations_list.append("Complete: CI Defense - Perfect Agent")
+        defense_locations_list.append("CI Defense - Perfect Agent Objective 1")
+        defense_locations_list.append("CI Defense - Perfect Agent Objective 2")
+        defense_locations_list.append("CI Defense - Perfect Agent Objective 3")
+        defense_locations_list.append("CI Defense - Perfect Agent Objective 4")
+        defense_locations_list.append("CI Defense - Perfect Agent Objective 5")
+        defense_locations_list.append("Complete: CI Defense - Perfect Agent")
 
-        if "Attack Ship" not in world.options.excluded_missions:
-            attackship_locations_list.append("Attack Ship - Perfect Agent Objective 1")
-            attackship_locations_list.append("Attack Ship - Perfect Agent Objective 2")
-            attackship_locations_list.append("Attack Ship - Perfect Agent Objective 3")
-            attackship_locations_list.append("Attack Ship - Perfect Agent Objective 4")
-            attackship_locations_list.append("Attack Ship - Perfect Agent Objective 5")
-            attackship_locations_list.append("Complete: Attack Ship - Perfect Agent")
+        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 1")
+        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 2")
+        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 3")
+        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 4")
+        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 5")
+        attackship_locations_list.append("Complete: Attack Ship - Perfect Agent")
 
-        if ("Skedar Ruins" not in world.options.excluded_missions
-                or world.options.goal.value == Goal.option_complete_skedar_ruins):
-            skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 1")
-            skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 2")
-            skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 3")
-            skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 4")
-            skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 5")
-            skedarruins_locations_list.append("Complete: Skedar Ruins - Perfect Agent")
+        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 1")
+        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 2")
+        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 3")
+        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 4")
+        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 5")
+        skedarruins_locations_list.append("Complete: Skedar Ruins - Perfect Agent")
 
-        if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-            mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 1")
-            mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 2")
-            mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 3")
-            mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Perfect Agent")
+        mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 1")
+        mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 2")
+        mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 3")
+        mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Perfect Agent")
 
-        if "Maian SOS" not in world.options.excluded_missions:
-            maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 1")
-            maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 2")
-            maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 3")
-            maiansos_locations_list.append("Complete: Maian SOS - Perfect Agent")
+        maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 1")
+        maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 2")
+        maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 3")
+        maiansos_locations_list.append("Complete: Maian SOS - Perfect Agent")
 
-        if "WAR!" not in world.options.excluded_missions:
-            war_locations_list.append("WAR! - Perfect Agent Objective 1")
-            war_locations_list.append("WAR! - Perfect Agent Objective 2")
-            war_locations_list.append("WAR! - Perfect Agent Objective 3")
-            war_locations_list.append("Complete: WAR! - Perfect Agent")
+        war_locations_list.append("WAR! - Perfect Agent Objective 1")
+        war_locations_list.append("WAR! - Perfect Agent Objective 2")
+        war_locations_list.append("WAR! - Perfect Agent Objective 3")
+        war_locations_list.append("Complete: WAR! - Perfect Agent")
 
-        if "The Duel" not in world.options.excluded_missions:
-            duel_locations_list.append("The Duel - Perfect Agent Objective 1")
-            duel_locations_list.append("The Duel - Perfect Agent Objective 2")
-            duel_locations_list.append("The Duel - Perfect Agent Objective 3")
-            duel_locations_list.append("Complete: The Duel - Perfect Agent")
+        duel_locations_list.append("The Duel - Perfect Agent Objective 1")
+        duel_locations_list.append("The Duel - Perfect Agent Objective 2")
+        duel_locations_list.append("The Duel - Perfect Agent Objective 3")
+        duel_locations_list.append("Complete: The Duel - Perfect Agent")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_item = world.random.choice(["Complete G5 Building (Perfect Agent): Bottom Exit", "Complete G5 Building (Perfect Agent): Upper Exit"])
-                g5_locations_list.append(g5_item)
+            g5_item = world.random.choice(["Complete G5 Building (Perfect Agent): Bottom Exit", "Complete G5 Building (Perfect Agent): Upper Exit"])
+            g5_locations_list.append(g5_item)
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_item = world.random.choice(["Complete A51 Escape (Perfect Agent): UFO Escape", "Complete A51 Escape (Perfect Agent): Alternate Escape"])
-                escape_locations_list.append(escape_item)
+            escape_item = world.random.choice(["Complete A51 Escape (Perfect Agent): UFO Escape", "Complete A51 Escape (Perfect Agent): Alternate Escape"])
+            escape_locations_list.append(escape_item)
 
-            if "Air Base" not in world.options.excluded_missions:
-                air_base_item = world.random.choice(["Complete Air Base (Perfect Agent): Shuttle Exit", "Complete Air Base (Perfect Agent): Ladder Exit"])
-                airbase_locations_list.append(air_base_item)
+            air_base_item = world.random.choice(["Complete Air Base (Perfect Agent): Shuttle Exit", "Complete Air Base (Perfect Agent): Ladder Exit"])
+            airbase_locations_list.append(air_base_item)
             
         elif world.options.alternate_exits.value == AlternateExits.option_all:
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("Complete G5 Building (Perfect Agent): Bottom Exit")
-                g5_locations_list.append("Complete G5 Building (Perfect Agent): Upper Exit")
+            g5_locations_list.append("Complete G5 Building (Perfect Agent): Bottom Exit")
+            g5_locations_list.append("Complete G5 Building (Perfect Agent): Upper Exit")
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_locations_list.append("Complete A51 Escape (Perfect Agent): UFO Escape")
-                escape_locations_list.append("Complete A51 Escape (Perfect Agent): Alternate Escape")
+            escape_locations_list.append("Complete A51 Escape (Perfect Agent): UFO Escape")
+            escape_locations_list.append("Complete A51 Escape (Perfect Agent): Alternate Escape")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Complete Air Base (Perfect Agent): Shuttle Exit")
-                airbase_locations_list.append("Complete Air Base (Perfect Agent): Ladder Exit")
+            airbase_locations_list.append("Complete Air Base (Perfect Agent): Shuttle Exit")
+            airbase_locations_list.append("Complete Air Base (Perfect Agent): Ladder Exit")
 
 
     if (world.options.goal.value == Goal.option_complete_skedar_ruins
@@ -1802,127 +1718,99 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if has_challenges(world):
-        challenge_total = 0
-
         for x in range(1, 31):
-            challenge_name = f"Challenge {x}"
-            if (world.options.excluded_challenges.__contains__(challenge_name) == False):
-                challenge_total += 1
-                challenge_location = f"Complete: Challenge {x}"
-                institute_locations_list.append(challenge_location)
+            challenge_location = f"Complete: Challenge {x}"
+            institute_locations_list.append(challenge_location)
 
-        if challenge_total >= 1:
-            institute_locations_list.append("Complete 1 Challenge: FarSight XR-20 Unlock")
-            institute_locations_list.append("Complete 1 Challenge: Complex Unlock")
-            institute_locations_list.append("Complete 1 Challenge: dataDyne Female Guard Unlock")
+        institute_locations_list.append("Complete 1 Challenge: FarSight XR-20 Unlock")
+        institute_locations_list.append("Complete 1 Challenge: Complex Unlock")
+        institute_locations_list.append("Complete 1 Challenge: dataDyne Female Guard Unlock")
 
-        if challenge_total >= 2:
-            institute_locations_list.append("Complete 2 Challenges: Shotgun Unlock")
-            institute_locations_list.append("Complete 2 Challenges: Hold the Briefcase Unlock")
-            institute_locations_list.append("Complete 2 Challenges: Office Suit and Office Casual Unlock")
+        institute_locations_list.append("Complete 2 Challenges: Shotgun Unlock")
+        institute_locations_list.append("Complete 2 Challenges: Hold the Briefcase Unlock")
+        institute_locations_list.append("Complete 2 Challenges: Office Suit and Office Casual Unlock")
 
-        if challenge_total >= 3:
-            institute_locations_list.append("Complete 3 Challenges: Falcon 2 (Silencer) Unlock")
-            institute_locations_list.append("Complete 3 Challenges: One-Hit Kills Unlock")
-            institute_locations_list.append("Complete 3 Challenges: Warehouse Unlock")
-        
-        if challenge_total >= 4:
-            institute_locations_list.append("Complete 4 Challenges: SuperDragon Unlock")
-            institute_locations_list.append("Complete 4 Challenges: Capture the Case Unlock")
-            institute_locations_list.append("Complete 4 Challenges: Carrington Villa Outfits Unlock")
+        institute_locations_list.append("Complete 3 Challenges: Falcon 2 (Silencer) Unlock")
+        institute_locations_list.append("Complete 3 Challenges: One-Hit Kills Unlock")
+        institute_locations_list.append("Complete 3 Challenges: Warehouse Unlock")
+    
+        institute_locations_list.append("Complete 4 Challenges: SuperDragon Unlock")
+        institute_locations_list.append("Complete 4 Challenges: Capture the Case Unlock")
+        institute_locations_list.append("Complete 4 Challenges: Carrington Villa Outfits Unlock")
 
-        if challenge_total >= 5:
-            institute_locations_list.append("Complete 5 Challenges: Laptop Gun Unlock")
-            institute_locations_list.append("Complete 5 Challenges: Ravine Unlock")
-            institute_locations_list.append("Complete 5 Challenges: Trent Unlock")
-            institute_locations_list.append("Complete 5 Challenges: NSA Lackey Unlock")
+        institute_locations_list.append("Complete 5 Challenges: Laptop Gun Unlock")
+        institute_locations_list.append("Complete 5 Challenges: Ravine Unlock")
+        institute_locations_list.append("Complete 5 Challenges: Trent Unlock")
+        institute_locations_list.append("Complete 5 Challenges: NSA Lackey Unlock")
 
-        if challenge_total >= 6:
-            institute_locations_list.append("Complete 6 Challenges: Remote Mine Unlock")
-            institute_locations_list.append("Complete 6 Challenges: Temple Unlock")
-            institute_locations_list.append("Complete 6 Challenges: G5 Building Outfits Unlock")
-            institute_locations_list.append("Complete 6 Challenges: Hacker Central Unlock")
-        
-        if challenge_total >= 7:
-            institute_locations_list.append("Complete 7 Challenges: Tranquilizer Unlock")
-            institute_locations_list.append("Complete 7 Challenges: Hard Bot Difficulty Unlock")
-            institute_locations_list.append("Complete 7 Challenges: Mr. Blonde Unlock")
-            institute_locations_list.append("Complete 7 Challenges: 8 Bots and Dinner Jacket Outfits Unlock")
+        institute_locations_list.append("Complete 6 Challenges: Remote Mine Unlock")
+        institute_locations_list.append("Complete 6 Challenges: Temple Unlock")
+        institute_locations_list.append("Complete 6 Challenges: G5 Building Outfits Unlock")
+        institute_locations_list.append("Complete 6 Challenges: Hacker Central Unlock")
+    
+        institute_locations_list.append("Complete 7 Challenges: Tranquilizer Unlock")
+        institute_locations_list.append("Complete 7 Challenges: Hard Bot Difficulty Unlock")
+        institute_locations_list.append("Complete 7 Challenges: Mr. Blonde Unlock")
+        institute_locations_list.append("Complete 7 Challenges: 8 Bots and Dinner Jacket Outfits Unlock")
 
-        if challenge_total >= 8:
-            institute_locations_list.append("Complete 8 Challenges: Falcon 2 (Scope) Unlock")
-            institute_locations_list.append("Complete 8 Challenges: Slow Motion Unlock")
-            institute_locations_list.append("Complete 8 Challenges: Joanna Trench Unlock")
+        institute_locations_list.append("Complete 8 Challenges: Falcon 2 (Scope) Unlock")
+        institute_locations_list.append("Complete 8 Challenges: Slow Motion Unlock")
+        institute_locations_list.append("Complete 8 Challenges: Joanna Trench Unlock")
 
-        if challenge_total >= 9:
-            institute_locations_list.append("Complete 9 Challenges: Reaper Unlock")
-            institute_locations_list.append("Complete 9 Challenges: G5 Building Unlock")
-            institute_locations_list.append("Complete 9 Challenges: CIA Agent and FBI Agent Unlock")
+        institute_locations_list.append("Complete 9 Challenges: Reaper Unlock")
+        institute_locations_list.append("Complete 9 Challenges: G5 Building Unlock")
+        institute_locations_list.append("Complete 9 Challenges: CIA Agent and FBI Agent Unlock")
 
 
-        if challenge_total >= 10:
-            institute_locations_list.append("Complete 10 Challenges: Cloaking Device Unlock")
-            institute_locations_list.append("Complete 10 Challenges: A51 Infiltration Outfits Unlock")
+        institute_locations_list.append("Complete 10 Challenges: Cloaking Device Unlock")
+        institute_locations_list.append("Complete 10 Challenges: A51 Infiltration Outfits Unlock")
 
 
-        if challenge_total >= 11:
-            institute_locations_list.append("Complete 11 Challenges: Devastator Unlock")
-            institute_locations_list.append("Complete 11 Challenges: Grid Unlock")
-            institute_locations_list.append("Complete 11 Challenges: Lab Technician Outfits Unlock")
+        institute_locations_list.append("Complete 11 Challenges: Devastator Unlock")
+        institute_locations_list.append("Complete 11 Challenges: Grid Unlock")
+        institute_locations_list.append("Complete 11 Challenges: Lab Technician Outfits Unlock")
 
-        if challenge_total >= 12:
-            institute_locations_list.append("Complete 12 Challenges: Proximity Mine Unlock")
-            institute_locations_list.append("Complete 12 Challenges: Perfect Bot Difficulty Unlock")
-            institute_locations_list.append("Complete 12 Challenges: Felicity Unlock")
-            institute_locations_list.append("Complete 12 Challenges: Biotechnician Unlock")
-            institute_locations_list.append("Complete 12 Challenges: Pop a Cap Unlock")
+        institute_locations_list.append("Complete 12 Challenges: Proximity Mine Unlock")
+        institute_locations_list.append("Complete 12 Challenges: Perfect Bot Difficulty Unlock")
+        institute_locations_list.append("Complete 12 Challenges: Felicity Unlock")
+        institute_locations_list.append("Complete 12 Challenges: Biotechnician Unlock")
+        institute_locations_list.append("Complete 12 Challenges: Pop a Cap Unlock")
 
-        if challenge_total >= 13:
-            institute_locations_list.append("Complete 13 Challenges: Slayer Unlock")
+        institute_locations_list.append("Complete 13 Challenges: Slayer Unlock")
 
-        if challenge_total >= 14:
-            institute_locations_list.append("Complete 14 Challenges: Phoenix Unlock")
-            institute_locations_list.append("Complete 14 Challenges: Villa Unlock")
-            institute_locations_list.append("Complete 14 Challenges: Elvis and Maian Soldier Unlock")
+        institute_locations_list.append("Complete 14 Challenges: Phoenix Unlock")
+        institute_locations_list.append("Complete 14 Challenges: Villa Unlock")
+        institute_locations_list.append("Complete 14 Challenges: Elvis and Maian Soldier Unlock")
 
-        if challenge_total >= 15:
-            institute_locations_list.append("Complete 15 Challenges: Combat Boost Unlock")
+        institute_locations_list.append("Complete 15 Challenges: Combat Boost Unlock")
 
-        if challenge_total >= 16:
-            institute_locations_list.append("Complete 16 Challenges: Mauler Unlock")
-            institute_locations_list.append("Complete 16 Challenges: Sewers Unlock")
-            institute_locations_list.append("Complete 16 Challenges: Air Force One Outfits Unlock")
+        institute_locations_list.append("Complete 16 Challenges: Mauler Unlock")
+        institute_locations_list.append("Complete 16 Challenges: Sewers Unlock")
+        institute_locations_list.append("Complete 16 Challenges: Air Force One Outfits Unlock")
 
-        if challenge_total >= 17:
-            institute_locations_list.append("Complete 17 Challenges: Callisto NTG Unlock")
-            institute_locations_list.append("Complete 17 Challenges: Car Park Unlock")
-            institute_locations_list.append("Complete 17 Challenges: Alaskan Guard Unlock")
-            institute_locations_list.append("Complete 17 Challenges: Joanna Arctic Unlock")
+        institute_locations_list.append("Complete 17 Challenges: Callisto NTG Unlock")
+        institute_locations_list.append("Complete 17 Challenges: Car Park Unlock")
+        institute_locations_list.append("Complete 17 Challenges: Alaskan Guard Unlock")
+        institute_locations_list.append("Complete 17 Challenges: Joanna Arctic Unlock")
 
-        if challenge_total >= 18:
-            institute_locations_list.append("Complete 18 Challenges: Crossbow Unlock")
-            institute_locations_list.append("Complete 18 Challenges: Base Unlock")
-            institute_locations_list.append("Complete 18 Challenges: Formal Outfits and President Unlock")
-            institute_locations_list.append("Complete 18 Challenges: Presidential Security Unlock")
+        institute_locations_list.append("Complete 18 Challenges: Crossbow Unlock")
+        institute_locations_list.append("Complete 18 Challenges: Base Unlock")
+        institute_locations_list.append("Complete 18 Challenges: Formal Outfits and President Unlock")
+        institute_locations_list.append("Complete 18 Challenges: Presidential Security Unlock")
 
-        if challenge_total >= 19:
-            institute_locations_list.append("Complete 19 Challenges: RC-P120 Unlock")
-            institute_locations_list.append("Complete 19 Challenges: President's Clone Unlock")
-            institute_locations_list.append("Complete 19 Challenges: NSA Bodyguard Unlock")
+        institute_locations_list.append("Complete 19 Challenges: RC-P120 Unlock")
+        institute_locations_list.append("Complete 19 Challenges: President's Clone Unlock")
+        institute_locations_list.append("Complete 19 Challenges: NSA Bodyguard Unlock")
 
-        if challenge_total >= 20:
-            institute_locations_list.append("Complete 20 Challenges: DY357-LX Unlock")
-            institute_locations_list.append("Complete 20 Challenges: Fortress Unlock")
+        institute_locations_list.append("Complete 20 Challenges: DY357-LX Unlock")
+        institute_locations_list.append("Complete 20 Challenges: Fortress Unlock")
 
-        if challenge_total >= 21:
-            institute_locations_list.append("Complete 21 Challenges: N-Bomb Unlock")
+        institute_locations_list.append("Complete 21 Challenges: N-Bomb Unlock")
 
-        if challenge_total >= 22:
-            institute_locations_list.append("Complete 22 Challenges: Dark Bot Difficulty Unlock")
-            institute_locations_list.append("Complete 22 Challenges: Ruins Unlock")
+        institute_locations_list.append("Complete 22 Challenges: Dark Bot Difficulty Unlock")
+        institute_locations_list.append("Complete 22 Challenges: Ruins Unlock")
 
-        if challenge_total >= 24:
-            institute_locations_list.append("Complete 24 Challenges: Pelagic II Outfits Unlock")
+        institute_locations_list.append("Complete 24 Challenges: Pelagic II Outfits Unlock")
 
         # institute_locations_list.append("Complete Challenges: Unused First Unlock")
         # institute_locations_list.append("Complete Challenges: K7 Avenger Unlock")
@@ -1943,10 +1831,9 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
     if world.options.weapon_training:
         for weapon in FIRING_RANGE_WEAPONS:
-            if weapon not in world.options.excluded_fr_weapons:
-                institute_locations_list.append(f"Firing Range: {weapon} - Bronze")
-                institute_locations_list.append(f"Firing Range: {weapon} - Silver")
-                institute_locations_list.append(f"Firing Range: {weapon} - Gold")
+            institute_locations_list.append(f"Firing Range: {weapon} - Bronze")
+            institute_locations_list.append(f"Firing Range: {weapon} - Silver")
+            institute_locations_list.append(f"Firing Range: {weapon} - Gold")
 
 
     if world.options.device_training:
@@ -1974,955 +1861,796 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
     if world.options.completion_cheats \
             and ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
-        if "dD Defection" not in world.options.excluded_missions:
-            defection_locations_list.append("Cheat Unlock: Complete dD Defection")
+        defection_locations_list.append("Cheat Unlock: Complete dD Defection")
 
-        if "dD Investigation" not in world.options.excluded_missions:
-            investigation_locations_list.append("Cheat Unlock: Complete dD Investigation")
+        investigation_locations_list.append("Cheat Unlock: Complete dD Investigation")
 
-        if "dD Extraction" not in world.options.excluded_missions:
-            extraction_locations_list.append("Cheat Unlock: Complete dD Extraction")
+        extraction_locations_list.append("Cheat Unlock: Complete dD Extraction")
 
-        if "Carrington Villa" not in world.options.excluded_missions:
-            villa_locations_list.append("Cheat Unlock: Complete Carrington Villa")
+        villa_locations_list.append("Cheat Unlock: Complete Carrington Villa")
 
-        if "Chicago" not in world.options.excluded_missions:
-            chicago_locations_list.append("Cheat Unlock: Complete Chicago")
+        chicago_locations_list.append("Cheat Unlock: Complete Chicago")
 
-        if "G5 Building" not in world.options.excluded_missions:
-            g5_locations_list.append("Cheat Unlock: Complete G5 Building")
+        g5_locations_list.append("Cheat Unlock: Complete G5 Building")
 
-        if "A51 Infiltration" not in world.options.excluded_missions:
-            infiltration_locations_list.append("Cheat Unlock: Complete A51 Infiltration")
+        infiltration_locations_list.append("Cheat Unlock: Complete A51 Infiltration")
 
-        if "A51 Rescue" not in world.options.excluded_missions:
-            rescue_locations_list.append("Cheat Unlock: Complete A51 Rescue")
+        rescue_locations_list.append("Cheat Unlock: Complete A51 Rescue")
 
-        if "A51 Escape" not in world.options.excluded_missions:
-            escape_locations_list.append("Cheat Unlock: Complete A51 Escape")
+        escape_locations_list.append("Cheat Unlock: Complete A51 Escape")
 
-        if "Air Base" not in world.options.excluded_missions:
-            airbase_locations_list.append("Cheat Unlock: Complete Air Base")
+        airbase_locations_list.append("Cheat Unlock: Complete Air Base")
 
-        if "Air Force One" not in world.options.excluded_missions:
-            afo_locations_list.append("Cheat Unlock: Complete Air Force One")
+        afo_locations_list.append("Cheat Unlock: Complete Air Force One")
 
-        if "Crash Site" not in world.options.excluded_missions:
-            crashsite_locations_list.append("Cheat Unlock: Complete Crash Site")
+        crashsite_locations_list.append("Cheat Unlock: Complete Crash Site")
 
-        if "Pelagic II" not in world.options.excluded_missions:
-            pelagic_locations_list.append("Cheat Unlock: Complete Pelagic II")
+        pelagic_locations_list.append("Cheat Unlock: Complete Pelagic II")
 
-        if "Deep Sea" not in world.options.excluded_missions:
-            deepsea_locations_list.append("Cheat Unlock: Complete Deep Sea")
+        deepsea_locations_list.append("Cheat Unlock: Complete Deep Sea")
 
-        if "CI Defense" not in world.options.excluded_missions:
-            defense_locations_list.append("Cheat Unlock: Complete CI Defense")
+        defense_locations_list.append("Cheat Unlock: Complete CI Defense")
 
-        if "Attack Ship" not in world.options.excluded_missions:
-            attackship_locations_list.append("Cheat Unlock: Complete Attack Ship")
+        attackship_locations_list.append("Cheat Unlock: Complete Attack Ship")
 
-        if "Skedar Ruins" not in world.options.excluded_missions:
-            skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins")
+        skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins")
 
-            if world.options.goal.value == Goal.option_complete_skedar_ruins:
-                PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins").progress_type = LocationProgressType.EXCLUDED
+        if world.options.goal.value == Goal.option_complete_skedar_ruins:
+            PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins").progress_type = LocationProgressType.EXCLUDED
 
 
     if world.options.timed_cheats:
         if "Agent" in world.options.difficulties:
-            if "dD Extraction" not in world.options.excluded_missions:
-                extraction_locations_list.append("Cheat Unlock: Complete dD Extraction (Agent) in under 2:03")
+            extraction_locations_list.append("Cheat Unlock: Complete dD Extraction (Agent) in under 2:03")
 
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("Cheat Unlock: Complete G5 Building (Agent) in under 1:40")
+            g5_locations_list.append("Cheat Unlock: Complete G5 Building (Agent) in under 1:40")
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_locations_list.append("Cheat Unlock: Complete A51 Escape (Agent) in under 3:50")
+            escape_locations_list.append("Cheat Unlock: Complete A51 Escape (Agent) in under 3:50")
 
-            if "Crash Site" not in world.options.excluded_missions:
-                crashsite_locations_list.append("Cheat Unlock: Complete Crash Site (Agent) in under 2:50")
+            crashsite_locations_list.append("Cheat Unlock: Complete Crash Site (Agent) in under 2:50")
 
-            if "CI Defense" not in world.options.excluded_missions:
-                defense_locations_list.append("Cheat Unlock: Complete CI Defense (Agent) in under 1:45")
+            defense_locations_list.append("Cheat Unlock: Complete CI Defense (Agent) in under 1:45")
 
         if "Special Agent" in world.options.difficulties:
-            if "dD Defection" not in world.options.excluded_missions:
-                defection_locations_list.append("Cheat Unlock: Complete dD Defection (Special Agent) in under 1:30")
+            defection_locations_list.append("Cheat Unlock: Complete dD Defection (Special Agent) in under 1:30")
 
-            if "Carrington Villa" not in world.options.excluded_missions:
-                villa_locations_list.append("Cheat Unlock: Complete Carrington Villa (Special Agent) in under 2:30")
+            villa_locations_list.append("Cheat Unlock: Complete Carrington Villa (Special Agent) in under 2:30")
 
-            if "A51 Infiltration" not in world.options.excluded_missions:
-                infiltration_locations_list.append("Cheat Unlock: Complete A51 Infiltration (Special Agent) in under 5:00")
+            infiltration_locations_list.append("Cheat Unlock: Complete A51 Infiltration (Special Agent) in under 5:00")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Cheat Unlock: Complete Air Base (Special Agent) in under 3:11")
+            airbase_locations_list.append("Cheat Unlock: Complete Air Base (Special Agent) in under 3:11")
 
-            if "Pelagic II" not in world.options.excluded_missions:
-                pelagic_locations_list.append("Cheat Unlock: Complete Pelagic II (Special Agent) in under 7:07")
+            pelagic_locations_list.append("Cheat Unlock: Complete Pelagic II (Special Agent) in under 7:07")
 
-            if "Attack Ship" not in world.options.excluded_missions:
-                attackship_locations_list.append("Cheat Unlock: Complete Attack Ship (Special Agent) in under 5:17")
+            attackship_locations_list.append("Cheat Unlock: Complete Attack Ship (Special Agent) in under 5:17")
 
         if "Perfect Agent" in world.options.difficulties:
-            if "dD Investigation" not in world.options.excluded_missions:
-                investigation_locations_list.append("Cheat Unlock: Complete dD Investigation (Perfect Agent) in under 6:30")
+            investigation_locations_list.append("Cheat Unlock: Complete dD Investigation (Perfect Agent) in under 6:30")
 
-            if "Chicago" not in world.options.excluded_missions:
-                chicago_locations_list.append("Cheat Unlock: Complete Chicago (Perfect Agent) in under 2:00")
+            chicago_locations_list.append("Cheat Unlock: Complete Chicago (Perfect Agent) in under 2:00")
 
-            if "A51 Rescue" not in world.options.excluded_missions:
-                rescue_locations_list.append("Cheat Unlock: Complete A51 Rescue (Perfect Agent) in under 7:59")
+            rescue_locations_list.append("Cheat Unlock: Complete A51 Rescue (Perfect Agent) in under 7:59")
 
-            if "Air Force One" not in world.options.excluded_missions:
-                afo_locations_list.append("Cheat Unlock: Complete Air Force One (Perfect Agent) in under 3:55")
+            afo_locations_list.append("Cheat Unlock: Complete Air Force One (Perfect Agent) in under 3:55")
 
-            if "Deep Sea" not in world.options.excluded_missions:
-                deepsea_locations_list.append("Cheat Unlock: Complete Deep Sea (Perfect Agent) in under 7:27")
+            deepsea_locations_list.append("Cheat Unlock: Complete Deep Sea (Perfect Agent) in under 7:27")
 
-            if "Skedar Ruins" not in world.options.excluded_missions:
-                skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31")
+            skedarruins_locations_list.append("Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31")
 
-                if world.options.goal.value == Goal.option_complete_skedar_ruins:
-                    PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31").progress_type = LocationProgressType.EXCLUDED
+            if world.options.goal.value == Goal.option_complete_skedar_ruins:
+                PerfectDarkLocation(world.player, "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31").progress_type = LocationProgressType.EXCLUDED
 
     if world.options.weapon_cheats:
-        if ("Falcon 2" not in world.options.excluded_fr_weapons
-                and "Falcon 2 (Silencer)" not in world.options.excluded_fr_weapons
-                and "Falcon 2 (Scope)" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on Falcon 2, Falcon 2 (Silencer), and Falcon 2 (Scope)")
-
-        if ("MagSec 4" not in world.options.excluded_fr_weapons
-                and "Mauler" not in world.options.excluded_fr_weapons
-                and "Phoenix" not in world.options.excluded_fr_weapons
-                and "DY357 Magnum" not in world.options.excluded_fr_weapons
-                and "DY357-LX" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on MagSec 4, Mauler, Phoenix, DY357 Magnum, and DY357-LX")
-
-        if ("CMP150" not in world.options.excluded_fr_weapons
-                and "Cyclone" not in world.options.excluded_fr_weapons
-                and "Callisto NTG" not in world.options.excluded_fr_weapons
-                and "RC-P120" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on CMP150, Cyclone, Callisto NTG, and RC-P120")
-
-        if ("Laptop Gun" not in world.options.excluded_fr_weapons
-                and "Dragon" not in world.options.excluded_fr_weapons
-                and "K7 Avenger" not in world.options.excluded_fr_weapons
-                and "AR34" not in world.options.excluded_fr_weapons
-                and "SuperDragon" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on Laptop Gun, Dragon, K7 Avenger, AR34, and SuperDragon")
-
-        if ("Shotgun" not in world.options.excluded_fr_weapons
-                and "Sniper Rifle" not in world.options.excluded_fr_weapons
-                and "Rocket Launcher" not in world.options.excluded_fr_weapons
-                and "Slayer" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on Shotgun, Sniper Rifle, Rocket Launcher, and Slayer")
-
-        if ("Timed Mine" not in world.options.excluded_fr_weapons
-                and "Proximity Mine" not in world.options.excluded_fr_weapons
-                and "Remote Mine" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on Timed Mine, Proximity Mine, and Remote Mine")
-
-        if ("FarSight XR-20" not in world.options.excluded_fr_weapons
-                and "Crossbow" not in world.options.excluded_fr_weapons
-                and "Combat Knife" not in world.options.excluded_fr_weapons
-                and "Grenade" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on FarSight XR-20, Crossbow, Combat Knife, and Grenade")
-
-        if ("Tranquilizer" not in world.options.excluded_fr_weapons
-                and "Reaper" not in world.options.excluded_fr_weapons
-                and "Devastator" not in world.options.excluded_fr_weapons):
-            institute_locations_list.append("Cheat Unlock: Get gold on Tranquilizer, Reaper, and Devastator")
+        institute_locations_list.append("Cheat Unlock: Get gold on Falcon 2, Falcon 2 (Silencer), and Falcon 2 (Scope)")
+        institute_locations_list.append("Cheat Unlock: Get gold on MagSec 4, Mauler, Phoenix, DY357 Magnum, and DY357-LX")
+        institute_locations_list.append("Cheat Unlock: Get gold on CMP150, Cyclone, Callisto NTG, and RC-P120")
+        institute_locations_list.append("Cheat Unlock: Get gold on Laptop Gun, Dragon, K7 Avenger, AR34, and SuperDragon")
+        institute_locations_list.append("Cheat Unlock: Get gold on Shotgun, Sniper Rifle, Rocket Launcher, and Slayer")
+        institute_locations_list.append("Cheat Unlock: Get gold on Timed Mine, Proximity Mine, and Remote Mine")
+        institute_locations_list.append("Cheat Unlock: Get gold on FarSight XR-20, Crossbow, Combat Knife, and Grenade")
+        institute_locations_list.append("Cheat Unlock: Get gold on Tranquilizer, Reaper, and Devastator")
 
 
     if world.options.pickupsanity \
             and ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
-        if "dD Defection" not in world.options.excluded_missions:
-            defection_locations_list.append("dD Defection: 2F double Falcon 2 (silencer)")
-            defection_locations_list.append("dD Defection: 3F tiny ammo box (on corner desk)")
-            defection_locations_list.append("dD Defection: 3F tiny ammo box (on table near couch)")
-            defection_locations_list.append("dD Defection: 2F tiny ammo box (on desk across the stairs)")
-            defection_locations_list.append("dD Defection: 2F tiny ammo box (on desk across the elevator)")
-            defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on desk)")
-            defection_locations_list.append("dD Defection: 2F tiny ammo box (under stairs)")
-            defection_locations_list.append("dD Defection: 1F CMP150 (on right of front desk)")
-            defection_locations_list.append("dD Defection: 1F CMP150 (on left of front desk)")
+        defection_locations_list.append("dD Defection: 2F double Falcon 2 (silencer)")
+        defection_locations_list.append("dD Defection: 3F tiny ammo box (on corner desk)")
+        defection_locations_list.append("dD Defection: 3F tiny ammo box (on table near couch)")
+        defection_locations_list.append("dD Defection: 2F tiny ammo box (on desk across the stairs)")
+        defection_locations_list.append("dD Defection: 2F tiny ammo box (on desk across the elevator)")
+        defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on desk)")
+        defection_locations_list.append("dD Defection: 2F tiny ammo box (under stairs)")
+        defection_locations_list.append("dD Defection: 1F CMP150 (on right of front desk)")
+        defection_locations_list.append("dD Defection: 1F CMP150 (on left of front desk)")
 
-        if "dD Investigation" not in world.options.excluded_missions:
-            investigation_locations_list.append("dD Investigation: ammo box (front of room above the K7 Avenger)")
-            investigation_locations_list.append("dD Investigation: ammo box (back of room above the K7 Avenger)")
-            investigation_locations_list.append("dD Investigation: ammo box (front of Night Vision room)")
-            investigation_locations_list.append("dD Investigation: ammo box (back of Night Vision room)")
-            investigation_locations_list.append("dD Investigation: CMP150 (on front of table)")
-            investigation_locations_list.append("dD Investigation: CMP150 (on back of table)")
-            investigation_locations_list.append("dD Investigation: CMP150 (left of secret weapons compartment)")
-            investigation_locations_list.append("dD Investigation: CMP150 (right of secret weapons compartment)")
-            investigation_locations_list.append("dD Investigation: Proximity Mine (in radioactive room)")
+        investigation_locations_list.append("dD Investigation: ammo box (front of room above the K7 Avenger)")
+        investigation_locations_list.append("dD Investigation: ammo box (back of room above the K7 Avenger)")
+        investigation_locations_list.append("dD Investigation: ammo box (front of Night Vision room)")
+        investigation_locations_list.append("dD Investigation: ammo box (back of Night Vision room)")
+        investigation_locations_list.append("dD Investigation: CMP150 (on front of table)")
+        investigation_locations_list.append("dD Investigation: CMP150 (on back of table)")
+        investigation_locations_list.append("dD Investigation: CMP150 (left of secret weapons compartment)")
+        investigation_locations_list.append("dD Investigation: CMP150 (right of secret weapons compartment)")
+        investigation_locations_list.append("dD Investigation: Proximity Mine (in radioactive room)")
 
-        if "dD Extraction" not in world.options.excluded_missions:
-            extraction_locations_list.append("dD Extraction: 1F DY357 Magnum (from fifth guard)")
-            extraction_locations_list.append("dD Extraction: 4F Rocket Launcher")
-            extraction_locations_list.append("dD Extraction: 4F Grenade (on Cassandra's desk)")
-            extraction_locations_list.append("dD Extraction: 4F Dragon (in hidden room in Cassandra's office)")
-            extraction_locations_list.append("dD Extraction: Rocket ammo box (on left)")
-            extraction_locations_list.append("dD Extraction: Rocket ammo box (on right)")
+        extraction_locations_list.append("dD Extraction: 1F DY357 Magnum (from fifth guard)")
+        extraction_locations_list.append("dD Extraction: 4F Rocket Launcher")
+        extraction_locations_list.append("dD Extraction: 4F Grenade (on Cassandra's desk)")
+        extraction_locations_list.append("dD Extraction: 4F Dragon (in hidden room in Cassandra's office)")
+        extraction_locations_list.append("dD Extraction: Rocket ammo box (on left)")
+        extraction_locations_list.append("dD Extraction: Rocket ammo box (on right)")
 
-        if "Carrington Villa" not in world.options.excluded_missions:
-            villa_locations_list.append("Carrington Villa: Devastator (in helipad crate)")
-            villa_locations_list.append("Carrington Villa: 1st ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 2nd ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 3rd ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 4th ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 5th ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 6th ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 7th ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 8th ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: 9th ammo box (in crate on observatory path)")
-            villa_locations_list.append("Carrington Villa: double CMP150 (from sniper near the helipad)")
+        villa_locations_list.append("Carrington Villa: Devastator (in helipad crate)")
+        villa_locations_list.append("Carrington Villa: 1st ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 2nd ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 3rd ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 4th ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 5th ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 6th ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 7th ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 8th ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: 9th ammo box (in crate on observatory path)")
+        villa_locations_list.append("Carrington Villa: double CMP150 (from sniper near the helipad)")
 
-        if "Chicago" not in world.options.excluded_missions:
-            chicago_locations_list.append("Chicago: BombSpy (in the dumpster)")
-            chicago_locations_list.append("Chicago: double Falcon 2 (scope) (in the Pond Punk)")
+        chicago_locations_list.append("Chicago: BombSpy (in the dumpster)")
+        chicago_locations_list.append("Chicago: double Falcon 2 (scope) (in the Pond Punk)")
 
-        if "G5 Building" not in world.options.excluded_missions:
-            g5_locations_list.append("G5 Building: Crossbow (after knocking out the second guard)")
+        g5_locations_list.append("G5 Building: Crossbow (after knocking out the second guard)")
 
-        if "A51 Infiltration" not in world.options.excluded_missions:
-            infiltration_locations_list.append("A51 Infiltration: Rocket Launcher (in mine field)")
+        infiltration_locations_list.append("A51 Infiltration: Rocket Launcher (in mine field)")
 
-        if ("A51 Infiltration" not in world.options.excluded_missions
-                and "A51 Rescue" not in world.options.excluded_missions):
-            rescue_locations_list.append("A51 Rescue: Phoenix (past locked hangar door)")
+        rescue_locations_list.append("A51 Rescue: Phoenix (past locked hangar door)")
 
-        if "A51 Rescue" not in world.options.excluded_missions:
-            rescue_locations_list.append("A51 Rescue: double Falcon 2 (silencer) (hidden in barrel)")
+        rescue_locations_list.append("A51 Rescue: double Falcon 2 (silencer) (hidden in barrel)")
 
-        if "A51 Escape" not in world.options.excluded_missions:
-            escape_locations_list.append("A51 Escape: double Falcon 2 (scope) (behind you at the start)")
-            escape_locations_list.append("A51 Escape: Remote Mine (in first room with guards)")
+        escape_locations_list.append("A51 Escape: double Falcon 2 (scope) (behind you at the start)")
+        escape_locations_list.append("A51 Escape: Remote Mine (in first room with guards)")
 
-        if "Air Base" not in world.options.excluded_missions:
-            airbase_locations_list.append("Air Base: double DY357 Magnum (after knocking out all NSA Lackeys)")
-            airbase_locations_list.append("Air Base: Proximity Mine (past the cave)")
+        airbase_locations_list.append("Air Base: double DY357 Magnum (after knocking out all NSA Lackeys)")
+        airbase_locations_list.append("Air Base: Proximity Mine (past the cave)")
 
-        if "Air Force One" not in world.options.excluded_missions:
-            afo_locations_list.append("Air Force One: Cyclone (in room right of stairs)")
-            afo_locations_list.append("Air Force One: Cyclone (in room left of stairs)")
+        afo_locations_list.append("Air Force One: Cyclone (in room right of stairs)")
+        afo_locations_list.append("Air Force One: Cyclone (in room left of stairs)")
 
-        if "Crash Site" not in world.options.excluded_missions:
-            crashsite_locations_list.append("Crash Site: DY357-LX (from disarming Trent)")
-            crashsite_locations_list.append("Crash Site: Proximity Mine (from Elvis before doing any objective)")
+        crashsite_locations_list.append("Crash Site: DY357-LX (from disarming Trent)")
+        crashsite_locations_list.append("Crash Site: Proximity Mine (from Elvis before doing any objective)")
 
-        if "Pelagic II" not in world.options.excluded_missions:
-            pelagic_locations_list.append("Pelagic II: double Falcon 2 (silencer) (without triggering the alarm)")
+        pelagic_locations_list.append("Pelagic II: double Falcon 2 (silencer) (without triggering the alarm)")
 
-        if "Deep Sea" not in world.options.excluded_missions:
-            deepsea_locations_list.append("Deep Sea: Proximity Mine (from guard in 2nd room with cloaked guards)")
-            # deepsea_locations_list.append("Deep Sea: Shotgun (near Shield on the left path)")
+        deepsea_locations_list.append("Deep Sea: Proximity Mine (from guard in 2nd room with cloaked guards)")
+        # deepsea_locations_list.append("Deep Sea: Shotgun (near Shield on the left path)")
 
-        if "CI Defense" not in world.options.excluded_missions:
-            defense_locations_list.append("CI Defense: Devastator (dropped after saving most of the hostages)")
+        defense_locations_list.append("CI Defense: Devastator (dropped after saving most of the hostages)")
 
-        if "Attack Ship" not in world.options.excluded_missions:
-            attackship_locations_list.append("Attack Ship: double Mauler (dropped from Skedar in final room)")
-            attackship_locations_list.append("Attack Ship: Slayer (in the room past green chambers)")
+        attackship_locations_list.append("Attack Ship: double Mauler (dropped from Skedar in final room)")
+        attackship_locations_list.append("Attack Ship: Slayer (in the room past green chambers)")
 
-        if "Skedar Ruins" not in world.options.excluded_missions:
-            skedarruins_locations_list.append("Skedar Ruins: double Phoenix (near the gap)")
+        skedarruins_locations_list.append("Skedar Ruins: double Phoenix (near the gap)")
 
-        if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-            mbr_locations_list.append("Mr. Blonde's Revenge: 1F double CMP150 (from guard near bottom elevator)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 3F tiny ammo box (on corner desk)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 3F tiny ammo box (on table near couch)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 2F tiny ammo box (on desk across the stairs)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 2F tiny ammo box (on desk across the elevator)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on desk)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 2F tiny ammo box (under stairs)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 1F CMP150 (on right of front desk)")
-            mbr_locations_list.append("Mr. Blonde's Revenge: 1F CMP150 (on left of front desk)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 1F double CMP150 (from guard near bottom elevator)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 3F tiny ammo box (on corner desk)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 3F tiny ammo box (on table near couch)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 2F tiny ammo box (on desk across the stairs)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 2F tiny ammo box (on desk across the elevator)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on desk)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 2F tiny ammo box (under stairs)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 1F CMP150 (on right of front desk)")
+        mbr_locations_list.append("Mr. Blonde's Revenge: 1F CMP150 (on left of front desk)")
 
-        if "Maian SOS" not in world.options.excluded_missions:
-            maiansos_locations_list.append("Maian SOS: double DY357-LX (from dual-wielding guard)")
-            maiansos_locations_list.append("Maian SOS: Psychosis Gun (on desk near the start)")
+        maiansos_locations_list.append("Maian SOS: double DY357-LX (from dual-wielding guard)")
+        maiansos_locations_list.append("Maian SOS: Psychosis Gun (on desk near the start)")
 
         if "Agent" in world.options.difficulties:
-            if "dD Defection" not in world.options.excluded_missions:
-                defection_locations_list.append("dD Defection (Agent): 1F Shield")
+            defection_locations_list.append("dD Defection (Agent): 1F Shield")
 
-            if "dD Investigation" not in world.options.excluded_missions:
-                investigation_locations_list.append("dD Investigation (Agent): Shield (on crate)")
+            investigation_locations_list.append("dD Investigation (Agent): Shield (on crate)")
 
-            if "dD Extraction" not in world.options.excluded_missions:
-                extraction_locations_list.append("dD Extraction (Agent): 2F Shield")
+            extraction_locations_list.append("dD Extraction (Agent): 2F Shield")
 
-            if "Carrington Villa" not in world.options.excluded_missions:
-                villa_locations_list.append("Carrington Villa (Agent): Shield (on helipad crate)")
-                villa_locations_list.append("Carrington Villa (Agent): Shield (in the bathroom)")
+            villa_locations_list.append("Carrington Villa (Agent): Shield (on helipad crate)")
+            villa_locations_list.append("Carrington Villa (Agent): Shield (in the bathroom)")
 
-            if "Chicago" not in world.options.excluded_missions:
-                chicago_locations_list.append("Chicago (Agent): Shield (near the taxi)")
+            chicago_locations_list.append("Chicago (Agent): Shield (near the taxi)")
 
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("G5 Building (Agent): Shield (in room before the laser grids)")
+            g5_locations_list.append("G5 Building (Agent): Shield (in room before the laser grids)")
 
-            if "A51 Infiltration" not in world.options.excluded_missions:
-                infiltration_locations_list.append("A51 Infiltration (Agent): Shield (near hoverbike)")
+            infiltration_locations_list.append("A51 Infiltration (Agent): Shield (near hoverbike)")
 
-            if "A51 Rescue" not in world.options.excluded_missions:
-                rescue_locations_list.append("A51 Rescue (Agent): Shield (guard past first elevator)")
+            rescue_locations_list.append("A51 Rescue (Agent): Shield (guard past first elevator)")
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_locations_list.append("A51 Escape (Agent): Shield (dropped by biotechnician)")
+            escape_locations_list.append("A51 Escape (Agent): Shield (dropped by biotechnician)")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Air Base (Agent): Shield (dropped by NSA Lackey)")
+            airbase_locations_list.append("Air Base (Agent): Shield (dropped by NSA Lackey)")
 
-            if "Air Force One" not in world.options.excluded_missions:
-                afo_locations_list.append("Air Force One (Agent): Shield (in small kitchen)")
+            afo_locations_list.append("Air Force One (Agent): Shield (in small kitchen)")
 
-            if "Crash Site" not in world.options.excluded_missions:
-                crashsite_locations_list.append("Crash Site (Agent): Shield (near the crashed UFO)")
+            crashsite_locations_list.append("Crash Site (Agent): Shield (near the crashed UFO)")
 
-            if "Pelagic II" not in world.options.excluded_missions:
-                pelagic_locations_list.append("Pelagic II (Agent): Shield (on the helipad)")
+            pelagic_locations_list.append("Pelagic II (Agent): Shield (on the helipad)")
 
-            # if "Deep Sea" not in world.options.excluded_missions:
-            #     deepsea_locations_list.append("Deep Sea (Agent): Pick up Shield dropped from Sniper guard")
+            # deepsea_locations_list.append("Deep Sea (Agent): Pick up Shield dropped from Sniper guard")
 
-            if "CI Defense" not in world.options.excluded_missions:
-                defense_locations_list.append("CI Defense (Agent): 2F Shield")
+            defense_locations_list.append("CI Defense (Agent): 2F Shield")
 
-            if "Skedar Ruins" not in world.options.excluded_missions:
-                skedarruins_locations_list.append("Skedar Ruins (Agent): Shield (behind the fallen pillar)")
+            skedarruins_locations_list.append("Skedar Ruins (Agent): Shield (behind the fallen pillar)")
 
-            if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-                mbr_locations_list.append("Mr. Blonde's Revenge (Agent): 1F Shield")
+            mbr_locations_list.append("Mr. Blonde's Revenge (Agent): 1F Shield")
 
 
         if "Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties:
-            if "dD Defection" not in world.options.excluded_missions:
-                defection_locations_list.append("dD Defection (Agent/Special): 3F Shield")
+            defection_locations_list.append("dD Defection (Agent/Special): 3F Shield")
 
-            if "dD Investigation" not in world.options.excluded_missions:
-                investigation_locations_list.append("dD Investigation (Agent/Special): Shield (behind the glass)")
+            investigation_locations_list.append("dD Investigation (Agent/Special): Shield (behind the glass)")
 
-            if "Chicago" not in world.options.excluded_missions:
-                chicago_locations_list.append("Chicago (Agent/Special): Shield (under stairs near Pond Punk)")
+            chicago_locations_list.append("Chicago (Agent/Special): Shield (under stairs near Pond Punk)")
 
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("G5 Building (Agent/Special): Shield (on stairs to the upper exit)")
+            g5_locations_list.append("G5 Building (Agent/Special): Shield (on stairs to the upper exit)")
 
-            if "A51 Infiltration" not in world.options.excluded_missions:
-                infiltration_locations_list.append("A51 Infiltration (Agent/Special): Shield (in the crawl space)")
+            infiltration_locations_list.append("A51 Infiltration (Agent/Special): Shield (in the crawl space)")
 
-            if "A51 Rescue" not in world.options.excluded_missions:
-                rescue_locations_list.append("A51 Rescue (Agent/Special): Shield (on desk near computer)")
+            rescue_locations_list.append("A51 Rescue (Agent/Special): Shield (on desk near computer)")
 
-            if "A51 Escape" not in world.options.excluded_missions:
-                escape_locations_list.append("A51 Escape (Agent/Special): Shield (behind locked medical containment doors)")
+            escape_locations_list.append("A51 Escape (Agent/Special): Shield (behind locked medical containment doors)")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Air Base (Agent/Special): Shield (in the safe)")
+            airbase_locations_list.append("Air Base (Agent/Special): Shield (in the safe)")
 
-            if "Air Force One" not in world.options.excluded_missions:
-                afo_locations_list.append("Air Force One (Agent/Special): Shield (in piano room)")
+            afo_locations_list.append("Air Force One (Agent/Special): Shield (in piano room)")
 
-            if "Crash Site" not in world.options.excluded_missions:
-                crashsite_locations_list.append("Crash Site (Agent/Special): Shield (behind President's clone)")
+            crashsite_locations_list.append("Crash Site (Agent/Special): Shield (behind President's clone)")
 
-            if "Pelagic II" not in world.options.excluded_missions:
-                pelagic_locations_list.append("Pelagic II (Agent/Special): Shield (on the sub hangar crate)")
+            pelagic_locations_list.append("Pelagic II (Agent/Special): Shield (on the sub hangar crate)")
 
-            if "Deep Sea" not in world.options.excluded_missions:
-                deepsea_locations_list.append("Deep Sea (Agent/Special): Shield (on the left path)")
+            deepsea_locations_list.append("Deep Sea (Agent/Special): Shield (on the left path)")
 
-            if "CI Defense" not in world.options.excluded_missions:
-                defense_locations_list.append("CI Defense (Agent/Special): Basement Shield")
+            defense_locations_list.append("CI Defense (Agent/Special): Basement Shield")
 
-            if "Attack Ship" not in world.options.excluded_missions:
-                attackship_locations_list.append("Attack Ship (Agent/Special): Shield (on table)")
+            attackship_locations_list.append("Attack Ship (Agent/Special): Shield (on table)")
 
-            if "Skedar Ruins" not in world.options.excluded_missions:
-                skedarruins_locations_list.append("Skedar Ruins (Agent/Special): Shield (area past the gap to the right)")
+            skedarruins_locations_list.append("Skedar Ruins (Agent/Special): Shield (area past the gap to the right)")
 
-            if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-                mbr_locations_list.append("Mr. Blonde's Revenge (Agent/Special): 3F Shield")
+            mbr_locations_list.append("Mr. Blonde's Revenge (Agent/Special): 3F Shield")
 
 
         if "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
-            if "dD Investigation" not in world.options.excluded_missions:
-                investigation_locations_list.append("dD Investigation: ammo box (front of room with one scientist)")
-                investigation_locations_list.append("dD Investigation: ammo box (back of room with one scientist)")
-                investigation_locations_list.append("dD Investigation: ammo box (front of room near two scientists)")
-                investigation_locations_list.append("dD Investigation: ammo box (back of room near two scientists)")
+            investigation_locations_list.append("dD Investigation: ammo box (front of room with one scientist)")
+            investigation_locations_list.append("dD Investigation: ammo box (back of room with one scientist)")
+            investigation_locations_list.append("dD Investigation: ammo box (front of room near two scientists)")
+            investigation_locations_list.append("dD Investigation: ammo box (back of room near two scientists)")
 
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("G5 Building: N-Bomb (near the upper exit)")
+            g5_locations_list.append("G5 Building: N-Bomb (near the upper exit)")
 
-            if "A51 Infiltration" not in world.options.excluded_missions:
-                infiltration_locations_list.append("A51 Infiltration: double MagSec 4 (after placing comms rider)")
+            infiltration_locations_list.append("A51 Infiltration: double MagSec 4 (after placing comms rider)")
 
 
         if "Perfect Agent" in world.options.difficulties:
-            if "Carrington Villa" not in world.options.excluded_missions:
-                villa_locations_list.append("Carrington Villa (Perfect Agent): Sniper Rifle (in the bathroom)")
+            villa_locations_list.append("Carrington Villa (Perfect Agent): Sniper Rifle (in the bathroom)")
 
-            if "Attack Ship" not in world.options.excluded_missions:
-                attackship_locations_list.append("Attack Ship (Perfect Agent): De Vries' Necklace")
+            attackship_locations_list.append("Attack Ship (Perfect Agent): De Vries' Necklace")
 
 
         if world.options.mission_logic.value == MissionLogic.option_perfect:
-            if "Mr. Blonde's Revenge" not in world.options.excluded_missions:
-                mbr_locations_list.append("Mr. Blonde's Revenge: 2F Laptop Gun")
-                mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on right)")
-                mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on left)")
+            mbr_locations_list.append("Mr. Blonde's Revenge: 2F Laptop Gun")
+            mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on right)")
+            mbr_locations_list.append("Mr. Blonde's Revenge: 2F Falcon 2 (on left)")
 
 
         if "Perfect Agent" in world.options.difficulties \
                 or world.options.mission_logic.value == MissionLogic.option_perfect:
-            if "dD Defection" not in world.options.excluded_missions:
-                defection_locations_list.append("dD Defection: 2F Laptop Gun")
-                defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on right)")
-                defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on left)")
+            defection_locations_list.append("dD Defection: 2F Laptop Gun")
+            defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on right)")
+            defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on left)")
 
     if world.options.glassanity:
-        if ("dD Defection" not in world.options.excluded_missions
-                or "dD Extraction" not in world.options.excluded_missions
-                or "Mr. Blonde's Revenge" not in world.options.excluded_missions):
-            dd_central_locations_list.append("dD Central: Top Glass Railing (stairs between roof and 4F)")
-            dd_central_locations_list.append("dD Central: Bottom Glass Railing (stairs between roof and 4F)")
-            dd_central_locations_list.append("dD Central: Top Window (stairs between roof and 4F)")
-            dd_central_locations_list.append("dD Central: Middle Window (stairs between roof and 4F)")
-            dd_central_locations_list.append("dD Central: Bottom Window (stairs between roof and 4F)")
-            dd_central_locations_list.append("dD Central: 4F Window 1")
-            dd_central_locations_list.append("dD Central: 4F Window 2")
-            dd_central_locations_list.append("dD Central: 4F Window 3")
-            dd_central_locations_list.append("dD Central: 4F Window 4")
-            dd_central_locations_list.append("dD Central: 4F Window 5")
-            dd_central_locations_list.append("dD Central: 4F Window 6")
-            dd_central_locations_list.append("dD Central: 4F Window 7")
-            dd_central_locations_list.append("dD Central: 4F Window 8")
-            dd_central_locations_list.append("dD Central: 4F Window 9")
-            dd_central_locations_list.append("dD Central: 4F Glass Railing 1")
-            dd_central_locations_list.append("dD Central: 4F Glass Railing 2")
-            dd_central_locations_list.append("dD Central: 4F Glass Railing 3")
-            dd_central_locations_list.append("dD Central: 4F Glass Railing 4")
-            dd_central_locations_list.append("dD Central: Cassandra's Office Window (left)")
-            dd_central_locations_list.append("dD Central: Cassandra's Office Window (middle)")
-            dd_central_locations_list.append("dD Central: Cassandra's Office Window (right)")
-            dd_central_locations_list.append("dD Central: Cassandra's Office Window (top)")
-            dd_central_locations_list.append("dD Central: Top Glass Railing (stairs between 4F and 2F)")
-            dd_central_locations_list.append("dD Central: Bottom Glass Railing (stairs between 4F and 2F)")
-            dd_central_locations_list.append("dD Central: Top Window (stairs between 4F and 2F)")
-            dd_central_locations_list.append("dD Central: Middle Window (stairs between 4F and 2F)")
-            dd_central_locations_list.append("dD Central: Bottom Window (stairs between 4F and 2F)")
-            dd_central_locations_list.append("dD Central: 3F Glass 1 (near elevator)")
-            dd_central_locations_list.append("dD Central: 3F Glass 2 (near elevator)")
-            dd_central_locations_list.append("dD Central: 3F Glass 3 (near elevator)")
-            dd_central_locations_list.append("dD Central: 3F Window 1")
-            dd_central_locations_list.append("dD Central: 3F Window 2")
-            dd_central_locations_list.append("dD Central: 3F Window 3")
-            dd_central_locations_list.append("dD Central: 3F Window 4")
-            dd_central_locations_list.append("dD Central: 3F Window 5")
-            dd_central_locations_list.append("dD Central: 3F Window 6")
-            dd_central_locations_list.append("dD Central: 3F Window 7")
-            dd_central_locations_list.append("dD Central: 3F Window 8")
-            dd_central_locations_list.append("dD Central: 3F Window 9")
-            dd_central_locations_list.append("dD Central: 3F Window 10")
-            dd_central_locations_list.append("dD Central: 3F Window 11")
-            dd_central_locations_list.append("dD Central: 3F Window 12")
-            dd_central_locations_list.append("dD Central: 3F Window 13")
-            dd_central_locations_list.append("dD Central: 3F Window 14")
-            dd_central_locations_list.append("dD Central: 3F Window 15")
-            dd_central_locations_list.append("dD Central: 3F Window 16")
-            dd_central_locations_list.append("dD Central: 3F Window 17")
-            dd_central_locations_list.append("dD Central: 3F Window 18")
-            dd_central_locations_list.append("dD Central: 2F Glass 1 (near elevator)")
-            dd_central_locations_list.append("dD Central: 2F Glass 2 (near elevator)")
-            dd_central_locations_list.append("dD Central: 2F Glass 3 (near elevator)")
-            dd_central_locations_list.append("dD Central: 2F Window 1")
-            dd_central_locations_list.append("dD Central: 2F Window 2")
-            dd_central_locations_list.append("dD Central: 2F Window 3")
-            dd_central_locations_list.append("dD Central: 2F Window 4")
-            dd_central_locations_list.append("dD Central: 2F Window 5")
-            dd_central_locations_list.append("dD Central: 2F Window 6")
-            dd_central_locations_list.append("dD Central: 2F Window 7")
-            dd_central_locations_list.append("dD Central: 2F Window 8")
-            dd_central_locations_list.append("dD Central: 2F Window 9")
-            dd_central_locations_list.append("dD Central: 2F Window 10")
-            dd_central_locations_list.append("dD Central: 2F Window 11")
-            dd_central_locations_list.append("dD Central: 2F Window 12")
-            dd_central_locations_list.append("dD Central: 2F Window 13")
-            dd_central_locations_list.append("dD Central: 2F Window 14")
-            dd_central_locations_list.append("dD Central: 2F Window 15")
-            dd_central_locations_list.append("dD Central: 2F Window 16")
-            dd_central_locations_list.append("dD Central: 2F Window 17")
-            dd_central_locations_list.append("dD Central: Left Elevator Glass 1")
-            dd_central_locations_list.append("dD Central: Left Elevator Glass 2")
-            dd_central_locations_list.append("dD Central: Right Elevator Glass 1")
-            dd_central_locations_list.append("dD Central: Right Elevator Glass 2")
-            dd_central_locations_list.append("dD Central: 1F Left Elevator Glass 1")
-            dd_central_locations_list.append("dD Central: 1F Left Elevator Glass 2")
-            dd_central_locations_list.append("dD Central: 1F Left Elevator Glass 3")
-            dd_central_locations_list.append("dD Central: 1F Right Elevator Glass 1")
-            dd_central_locations_list.append("dD Central: 1F Right Elevator Glass 2")
-            dd_central_locations_list.append("dD Central: 1F Right Elevator Glass 3")
-            dd_central_locations_list.append("dD Central: 1F Glass Railing 1")
-            dd_central_locations_list.append("dD Central: 1F Glass Railing 2")
-            dd_central_locations_list.append("dD Central: 1F Glass Railing 3")
-            dd_central_locations_list.append("dD Central: 1F Glass Railing 4")
-            dd_central_locations_list.append("dD Central: 1F Glass Railing 5")
+        dd_central_locations_list.append("dD Central: Top Glass Railing (stairs between roof and 4F)")
+        dd_central_locations_list.append("dD Central: Bottom Glass Railing (stairs between roof and 4F)")
+        dd_central_locations_list.append("dD Central: Top Window (stairs between roof and 4F)")
+        dd_central_locations_list.append("dD Central: Middle Window (stairs between roof and 4F)")
+        dd_central_locations_list.append("dD Central: Bottom Window (stairs between roof and 4F)")
+        dd_central_locations_list.append("dD Central: 4F Window 1")
+        dd_central_locations_list.append("dD Central: 4F Window 2")
+        dd_central_locations_list.append("dD Central: 4F Window 3")
+        dd_central_locations_list.append("dD Central: 4F Window 4")
+        dd_central_locations_list.append("dD Central: 4F Window 5")
+        dd_central_locations_list.append("dD Central: 4F Window 6")
+        dd_central_locations_list.append("dD Central: 4F Window 7")
+        dd_central_locations_list.append("dD Central: 4F Window 8")
+        dd_central_locations_list.append("dD Central: 4F Window 9")
+        dd_central_locations_list.append("dD Central: 4F Glass Railing 1")
+        dd_central_locations_list.append("dD Central: 4F Glass Railing 2")
+        dd_central_locations_list.append("dD Central: 4F Glass Railing 3")
+        dd_central_locations_list.append("dD Central: 4F Glass Railing 4")
+        dd_central_locations_list.append("dD Central: Cassandra's Office Window (left)")
+        dd_central_locations_list.append("dD Central: Cassandra's Office Window (middle)")
+        dd_central_locations_list.append("dD Central: Cassandra's Office Window (right)")
+        dd_central_locations_list.append("dD Central: Cassandra's Office Window (top)")
+        dd_central_locations_list.append("dD Central: Top Glass Railing (stairs between 4F and 2F)")
+        dd_central_locations_list.append("dD Central: Bottom Glass Railing (stairs between 4F and 2F)")
+        dd_central_locations_list.append("dD Central: Top Window (stairs between 4F and 2F)")
+        dd_central_locations_list.append("dD Central: Middle Window (stairs between 4F and 2F)")
+        dd_central_locations_list.append("dD Central: Bottom Window (stairs between 4F and 2F)")
+        dd_central_locations_list.append("dD Central: 3F Glass 1 (near elevator)")
+        dd_central_locations_list.append("dD Central: 3F Glass 2 (near elevator)")
+        dd_central_locations_list.append("dD Central: 3F Glass 3 (near elevator)")
+        dd_central_locations_list.append("dD Central: 3F Window 1")
+        dd_central_locations_list.append("dD Central: 3F Window 2")
+        dd_central_locations_list.append("dD Central: 3F Window 3")
+        dd_central_locations_list.append("dD Central: 3F Window 4")
+        dd_central_locations_list.append("dD Central: 3F Window 5")
+        dd_central_locations_list.append("dD Central: 3F Window 6")
+        dd_central_locations_list.append("dD Central: 3F Window 7")
+        dd_central_locations_list.append("dD Central: 3F Window 8")
+        dd_central_locations_list.append("dD Central: 3F Window 9")
+        dd_central_locations_list.append("dD Central: 3F Window 10")
+        dd_central_locations_list.append("dD Central: 3F Window 11")
+        dd_central_locations_list.append("dD Central: 3F Window 12")
+        dd_central_locations_list.append("dD Central: 3F Window 13")
+        dd_central_locations_list.append("dD Central: 3F Window 14")
+        dd_central_locations_list.append("dD Central: 3F Window 15")
+        dd_central_locations_list.append("dD Central: 3F Window 16")
+        dd_central_locations_list.append("dD Central: 3F Window 17")
+        dd_central_locations_list.append("dD Central: 3F Window 18")
+        dd_central_locations_list.append("dD Central: 2F Glass 1 (near elevator)")
+        dd_central_locations_list.append("dD Central: 2F Glass 2 (near elevator)")
+        dd_central_locations_list.append("dD Central: 2F Glass 3 (near elevator)")
+        dd_central_locations_list.append("dD Central: 2F Window 1")
+        dd_central_locations_list.append("dD Central: 2F Window 2")
+        dd_central_locations_list.append("dD Central: 2F Window 3")
+        dd_central_locations_list.append("dD Central: 2F Window 4")
+        dd_central_locations_list.append("dD Central: 2F Window 5")
+        dd_central_locations_list.append("dD Central: 2F Window 6")
+        dd_central_locations_list.append("dD Central: 2F Window 7")
+        dd_central_locations_list.append("dD Central: 2F Window 8")
+        dd_central_locations_list.append("dD Central: 2F Window 9")
+        dd_central_locations_list.append("dD Central: 2F Window 10")
+        dd_central_locations_list.append("dD Central: 2F Window 11")
+        dd_central_locations_list.append("dD Central: 2F Window 12")
+        dd_central_locations_list.append("dD Central: 2F Window 13")
+        dd_central_locations_list.append("dD Central: 2F Window 14")
+        dd_central_locations_list.append("dD Central: 2F Window 15")
+        dd_central_locations_list.append("dD Central: 2F Window 16")
+        dd_central_locations_list.append("dD Central: 2F Window 17")
+        dd_central_locations_list.append("dD Central: Left Elevator Glass 1")
+        dd_central_locations_list.append("dD Central: Left Elevator Glass 2")
+        dd_central_locations_list.append("dD Central: Right Elevator Glass 1")
+        dd_central_locations_list.append("dD Central: Right Elevator Glass 2")
+        dd_central_locations_list.append("dD Central: 1F Left Elevator Glass 1")
+        dd_central_locations_list.append("dD Central: 1F Left Elevator Glass 2")
+        dd_central_locations_list.append("dD Central: 1F Left Elevator Glass 3")
+        dd_central_locations_list.append("dD Central: 1F Right Elevator Glass 1")
+        dd_central_locations_list.append("dD Central: 1F Right Elevator Glass 2")
+        dd_central_locations_list.append("dD Central: 1F Right Elevator Glass 3")
+        dd_central_locations_list.append("dD Central: 1F Glass Railing 1")
+        dd_central_locations_list.append("dD Central: 1F Glass Railing 2")
+        dd_central_locations_list.append("dD Central: 1F Glass Railing 3")
+        dd_central_locations_list.append("dD Central: 1F Glass Railing 4")
+        dd_central_locations_list.append("dD Central: 1F Glass Railing 5")
 
-        if "dD Investigation" not in world.options.excluded_missions:
-            investigation_locations_list.append("dD Investigation: Glass Railing (near cleaning bot)")
-            investigation_locations_list.append("dD Investigation: Glass on door (near cleaning bot)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (near computer)")
-            investigation_locations_list.append("dD Investigation: Glass 2 (near computer)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 2 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 3 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 4 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 5 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 6 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 7 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 8 (room with night vision)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (room with glass enclosure)")
-            
-            investigation_locations_list.append("dD Investigation: Glass on door 1 (sector 3 door)")
-            investigation_locations_list.append("dD Investigation: Glass on door 2 (sector 3 door)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (big room near the end)")
-            investigation_locations_list.append("dD Investigation: Glass 2 (big room near the end)")
-            investigation_locations_list.append("dD Investigation: Glass 3 (big room near the end)")
-            investigation_locations_list.append("dD Investigation: Glass 4 (big room near the end)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 2 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 3 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 4 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 5 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 6 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 7 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 8 (right glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 2 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 3 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 4 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 5 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 6 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 7 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 8 (front left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 1 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 2 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 3 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 4 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 5 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 6 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 7 (back left glass pillar of big room)")
-            investigation_locations_list.append("dD Investigation: Glass 8 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass Railing (near cleaning bot)")
+        investigation_locations_list.append("dD Investigation: Glass on door (near cleaning bot)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (near computer)")
+        investigation_locations_list.append("dD Investigation: Glass 2 (near computer)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 2 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 3 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 4 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 5 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 6 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 7 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 8 (room with night vision)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (room with glass enclosure)")
+        
+        investigation_locations_list.append("dD Investigation: Glass on door 1 (sector 3 door)")
+        investigation_locations_list.append("dD Investigation: Glass on door 2 (sector 3 door)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (big room near the end)")
+        investigation_locations_list.append("dD Investigation: Glass 2 (big room near the end)")
+        investigation_locations_list.append("dD Investigation: Glass 3 (big room near the end)")
+        investigation_locations_list.append("dD Investigation: Glass 4 (big room near the end)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 2 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 3 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 4 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 5 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 6 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 7 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 8 (right glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 2 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 3 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 4 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 5 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 6 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 7 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 8 (front left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 1 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 2 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 3 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 4 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 5 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 6 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 7 (back left glass pillar of big room)")
+        investigation_locations_list.append("dD Investigation: Glass 8 (back left glass pillar of big room)")
 
-        if "Carrington Villa" not in world.options.excluded_missions:
-            villa_locations_list.append("Carrington Villa: Glass Bottle 1")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 2")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 3")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 4")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 5")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 6")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 7")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 8")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 9")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 10")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 11")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 12")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 13")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 14")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 15")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 16")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 17")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 18")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 19")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 20")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 21")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 22")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 23")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 24")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 25")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 26")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 27")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 28")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 29")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 30")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 31")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 32")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 33")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 34")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 35")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 36")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 37")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 38")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 39")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 40")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 41")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 42")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 43")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 44")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 45")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 46")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 47")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 48")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 49")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 50")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 51")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 52")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 53")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 54")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 55")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 56")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 57")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 58")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 59")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 60")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 61")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 62")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 63")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 64")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 65")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 66")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 67")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 68")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 69")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 70")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 71")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 72")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 73")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 74")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 75")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 76")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 77")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 78")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 79")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 80")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 81")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 82")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 83")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 84")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 85")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 86")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 87")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 88")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 89")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 90")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 91")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 92")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 93")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 94")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 95")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 96")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 97")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 98")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 99")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 100")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 101")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 102")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 103")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 104")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 105")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 106")
-            villa_locations_list.append("Carrington Villa: Glass Bottle 107")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 1")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 2")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 3")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 4")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 5")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 6")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 7")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 8")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 9")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 10")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 11")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 12")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 13")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 14")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 15")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 16")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 17")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 18")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 19")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 20")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 21")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 22")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 23")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 24")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 25")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 26")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 27")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 28")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 29")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 30")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 31")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 32")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 33")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 34")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 35")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 36")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 37")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 38")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 39")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 40")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 41")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 42")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 43")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 44")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 45")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 46")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 47")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 48")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 49")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 50")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 51")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 52")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 53")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 54")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 55")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 56")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 57")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 58")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 59")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 60")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 61")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 62")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 63")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 64")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 65")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 66")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 67")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 68")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 69")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 70")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 71")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 72")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 73")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 74")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 75")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 76")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 77")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 78")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 79")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 80")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 81")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 82")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 83")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 84")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 85")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 86")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 87")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 88")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 89")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 90")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 91")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 92")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 93")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 94")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 95")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 96")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 97")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 98")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 99")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 100")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 101")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 102")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 103")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 104")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 105")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 106")
+        villa_locations_list.append("Carrington Villa: Glass Bottle 107")
 
-        if "Chicago" not in world.options.excluded_missions:
-            chicago_locations_list.append("Chicago: Glass 1 (above stacked barrels)")
-            chicago_locations_list.append("Chicago: Glass 2 (above stacked barrels)")
-            chicago_locations_list.append("Chicago: Glass 3 (above stacked barrels)")
+        chicago_locations_list.append("Chicago: Glass 1 (above stacked barrels)")
+        chicago_locations_list.append("Chicago: Glass 2 (above stacked barrels)")
+        chicago_locations_list.append("Chicago: Glass 3 (above stacked barrels)")
 
-        if "G5 Building" not in world.options.excluded_missions:
-            g5_locations_list.append("G5 Building: Glass 1 (2nd cloak guards room)")
-            g5_locations_list.append("G5 Building: Glass 2 (2nd cloak guards room)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (1st door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (1st door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (2nd door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (2nd door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (3rd door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (3rd door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (4th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (4th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (5th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (5th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (6th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (6th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (7th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (7th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 1 (8th door with glass)")
-            g5_locations_list.append("G5 Building: Door Glass 2 (8th door with glass)")
+        g5_locations_list.append("G5 Building: Glass 1 (2nd cloak guards room)")
+        g5_locations_list.append("G5 Building: Glass 2 (2nd cloak guards room)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (1st door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (1st door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (2nd door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (2nd door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (3rd door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (3rd door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (4th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (4th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (5th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (5th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (6th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (6th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (7th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (7th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 1 (8th door with glass)")
+        g5_locations_list.append("G5 Building: Door Glass 2 (8th door with glass)")
 
-        if ("A51 Rescue" not in world.options.excluded_missions
-                or "A51 Escape" not in world.options.excluded_missions
-                or "Maian SOS" not in world.options.excluded_missions):
-            inner_a51_locations_list.append("Rescue/Escape/Maian SOS: Glass on door 1")
-            inner_a51_locations_list.append("Rescue/Escape/Maian SOS: Glass on door 2")
-            inner_a51_locations_list.append("Rescue/Escape/Maian SOS: Glass on medlab door")
+        inner_a51_locations_list.append("Rescue/Escape/Maian SOS: Glass on door 1")
+        inner_a51_locations_list.append("Rescue/Escape/Maian SOS: Glass on door 2")
+        inner_a51_locations_list.append("Rescue/Escape/Maian SOS: Glass on medlab door")
 
-        if ("A51 Rescue" not in world.options.excluded_missions
-                or "Maian SOS" not in world.options.excluded_missions):
-            inner_a51_locations_list.append("Rescue/Maian SOS: Glass 1 (in medlab)")
-            inner_a51_locations_list.append("Rescue/Maian SOS: Glass 2 (in medlab)")
-            inner_a51_locations_list.append("Rescue/Maian SOS: Glass 3 (in medlab)")
+        inner_a51_locations_list.append("Rescue/Maian SOS: Glass 1 (in medlab)")
+        inner_a51_locations_list.append("Rescue/Maian SOS: Glass 2 (in medlab)")
+        inner_a51_locations_list.append("Rescue/Maian SOS: Glass 3 (in medlab)")
 
-        if "A51 Escape" not in world.options.excluded_missions:
-            escape_locations_list.append("A51 Escape: Glass (near locked medical containment door)")
-            escape_locations_list.append("A51 Escape: Glass on door (locked medical containment door)")
+        escape_locations_list.append("A51 Escape: Glass (near locked medical containment door)")
+        escape_locations_list.append("A51 Escape: Glass on door (locked medical containment door)")
 
-        if "Maian SOS" not in world.options.excluded_missions:
-            maiansos_locations_list.append("Maian SOS: Glass 1 (first room)")
-            maiansos_locations_list.append("Maian SOS: Glass 2 (first room)")
-            maiansos_locations_list.append("Maian SOS: Glass 3 (first room)")
+        maiansos_locations_list.append("Maian SOS: Glass 1 (first room)")
+        maiansos_locations_list.append("Maian SOS: Glass 2 (first room)")
+        maiansos_locations_list.append("Maian SOS: Glass 3 (first room)")
 
-        if "Air Base" not in world.options.excluded_missions:
-            airbase_locations_list.append("Air Base: Window (suitcase room)")
-            airbase_locations_list.append("Air Base: Window (near security monitor)")
-            airbase_locations_list.append("Air Base: Window 1 (next to flight plans room)")
-            airbase_locations_list.append("Air Base: Window 2 (next to flight plans room)")
-            airbase_locations_list.append("Air Base: Window 1 (near flight plans)")
-            airbase_locations_list.append("Air Base: Window 2 (near flight plans)")
+        airbase_locations_list.append("Air Base: Window (suitcase room)")
+        airbase_locations_list.append("Air Base: Window (near security monitor)")
+        airbase_locations_list.append("Air Base: Window 1 (next to flight plans room)")
+        airbase_locations_list.append("Air Base: Window 2 (next to flight plans room)")
+        airbase_locations_list.append("Air Base: Window 1 (near flight plans)")
+        airbase_locations_list.append("Air Base: Window 2 (near flight plans)")
 
-        if "Pelagic II" not in world.options.excluded_missions:
-            pelagic_locations_list.append("Pelagic II: Glass on Door (1st door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (2nd door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (3rd door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (4th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (5th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (6th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (7th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (8th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (9th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (10th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (15th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (16th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (17th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (18th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (19th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (20th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (21th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (22nd door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (23rd door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (24th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (25th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (near the end)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (11th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (12th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (13th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door (14th door)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door 1 (lower floors)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door 2 (lower floors)")
-            pelagic_locations_list.append("Pelagic II: Glass on Door 3 (lower floors)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (1st door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (2nd door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (3rd door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (4th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (5th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (6th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (7th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (8th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (9th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (10th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (15th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (16th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (17th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (18th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (19th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (20th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (21th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (22nd door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (23rd door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (24th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (25th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (near the end)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (11th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (12th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (13th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door (14th door)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door 1 (lower floors)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door 2 (lower floors)")
+        pelagic_locations_list.append("Pelagic II: Glass on Door 3 (lower floors)")
 
-        if "CI Defense" not in world.options.excluded_missions:
-            defense_locations_list.append("CI Defense: 1F Glass Railing")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 1")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 2")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 3")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 4")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 5")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 6")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 7")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 8")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 9")
-            defense_locations_list.append("CI Defense: Basement Glass Railing 10")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (2nd door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (2nd door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (3rd door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (3rd door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (4th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (4th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (5th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (5th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (6th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (6th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (7th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (7th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (8th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (8th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (9th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (9th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (10th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (10th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (11th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (11th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (12th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (12th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 1 (13th door)")
-            defense_locations_list.append("CI Defense: Basement Glass on Door 2 (13th door)")
-            defense_locations_list.append("CI Defense: Firing Range Glass 1")
-            defense_locations_list.append("CI Defense: Firing Range RC-P120 Glass")
-            defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 1")
-            defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 2")
-            defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 3")
-            defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 4")
-            defense_locations_list.append("CI Defense: Device Lab Glass 1")
-            defense_locations_list.append("CI Defense: Device Lab Glass 2")
-            defense_locations_list.append("CI Defense: Info Room Glass 1")
-            defense_locations_list.append("CI Defense: Info Room Glass 2")
-            defense_locations_list.append("CI Defense: Joanna's Office Glass 1")
-            defense_locations_list.append("CI Defense: Joanna's Office Glass 2")
-            defense_locations_list.append("CI Defense: Carrington's Office Glass 1")
-            defense_locations_list.append("CI Defense: Carrington's Office Glass 2")
+        defense_locations_list.append("CI Defense: 1F Glass Railing")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 1")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 2")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 3")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 4")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 5")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 6")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 7")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 8")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 9")
+        defense_locations_list.append("CI Defense: Basement Glass Railing 10")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (2nd door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (2nd door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (3rd door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (3rd door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (4th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (4th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (5th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (5th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (6th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (6th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (7th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (7th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (8th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (8th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (9th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (9th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (10th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (10th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (11th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (11th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (12th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (12th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 1 (13th door)")
+        defense_locations_list.append("CI Defense: Basement Glass on Door 2 (13th door)")
+        defense_locations_list.append("CI Defense: Firing Range Glass 1")
+        defense_locations_list.append("CI Defense: Firing Range RC-P120 Glass")
+        defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 1")
+        defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 2")
+        defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 3")
+        defense_locations_list.append("CI Defense: Firing Range Ceiling Glass 4")
+        defense_locations_list.append("CI Defense: Device Lab Glass 1")
+        defense_locations_list.append("CI Defense: Device Lab Glass 2")
+        defense_locations_list.append("CI Defense: Info Room Glass 1")
+        defense_locations_list.append("CI Defense: Info Room Glass 2")
+        defense_locations_list.append("CI Defense: Joanna's Office Glass 1")
+        defense_locations_list.append("CI Defense: Joanna's Office Glass 2")
+        defense_locations_list.append("CI Defense: Carrington's Office Glass 1")
+        defense_locations_list.append("CI Defense: Carrington's Office Glass 2")
 
         if "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties:
-            if "dD Investigation" not in world.options.excluded_missions:
-                investigation_locations_list.append("dD Investigation: Glass 1 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 2 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 3 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 4 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 5 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 6 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 7 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 8 (room with one scientist)")
-                investigation_locations_list.append("dD Investigation: Glass 1 (room near two scientists)")
-                investigation_locations_list.append("dD Investigation: Glass 2 (room near two scientists)")
-                investigation_locations_list.append("dD Investigation: Glass 3 (room near two scientists)")
-                investigation_locations_list.append("dD Investigation: Glass 4 (room near two scientists)")
+            investigation_locations_list.append("dD Investigation: Glass 1 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 2 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 3 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 4 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 5 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 6 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 7 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 8 (room with one scientist)")
+            investigation_locations_list.append("dD Investigation: Glass 1 (room near two scientists)")
+            investigation_locations_list.append("dD Investigation: Glass 2 (room near two scientists)")
+            investigation_locations_list.append("dD Investigation: Glass 3 (room near two scientists)")
+            investigation_locations_list.append("dD Investigation: Glass 4 (room near two scientists)")
 
-            if "Pelagic II" not in world.options.excluded_missions:
-                pelagic_locations_list.append("Pelagic II: Glass on Door 4 (lower floors)")
-                pelagic_locations_list.append("Pelagic II: Glass on Door 5 (lower floors)")
-                pelagic_locations_list.append("Pelagic II: Glass on Door 6 (lower floors)")
-                pelagic_locations_list.append("Pelagic II: Glass on Door 7 (lower floors)")
+            pelagic_locations_list.append("Pelagic II: Glass on Door 4 (lower floors)")
+            pelagic_locations_list.append("Pelagic II: Glass on Door 5 (lower floors)")
+            pelagic_locations_list.append("Pelagic II: Glass on Door 6 (lower floors)")
+            pelagic_locations_list.append("Pelagic II: Glass on Door 7 (lower floors)")
 
-            if "Attack Ship" not in world.options.excluded_missions:
-                attackship_locations_list.append("Attack Ship: Engine System Glass 1")
-                attackship_locations_list.append("Attack Ship: Engine System Glass 2")
-                attackship_locations_list.append("Attack Ship: Engine System Glass 3")
-                attackship_locations_list.append("Attack Ship: Engine System Glass 4")
-                attackship_locations_list.append("Attack Ship: Engine System Glass 5")
-                attackship_locations_list.append("Attack Ship: Engine System Glass 6")
+            attackship_locations_list.append("Attack Ship: Engine System Glass 1")
+            attackship_locations_list.append("Attack Ship: Engine System Glass 2")
+            attackship_locations_list.append("Attack Ship: Engine System Glass 3")
+            attackship_locations_list.append("Attack Ship: Engine System Glass 4")
+            attackship_locations_list.append("Attack Ship: Engine System Glass 5")
+            attackship_locations_list.append("Attack Ship: Engine System Glass 6")
 
         if "Perfect Agent" in world.options.difficulties:
-            if "Pelagic II" not in world.options.excluded_missions:
-                pelagic_locations_list.append("Pelagic II: Glass on Door 1 (near research tapes)")
-                pelagic_locations_list.append("Pelagic II: Glass on Door 2 (near research tapes)")
+            pelagic_locations_list.append("Pelagic II: Glass on Door 1 (near research tapes)")
+            pelagic_locations_list.append("Pelagic II: Glass on Door 2 (near research tapes)")
 
-            if "Deep Sea" not in world.options.excluded_missions:
-                deepsea_locations_list.append("Deep Sea: Glass 1 (1st power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (1st power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (1st power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (2nd power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (2nd power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (2nd power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (3rd power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (3rd power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (3rd power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (4th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (4th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (4th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (5th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (5th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (5th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (6th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (7th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (8th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (9th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (10th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (11th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 1 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 2 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 3 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 4 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 5 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 6 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 7 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 8 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 9 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 10 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 11 (12th power node)")
-                deepsea_locations_list.append("Deep Sea: Glass 12 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (1st power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (1st power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (1st power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (2nd power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (2nd power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (2nd power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (3rd power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (3rd power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (3rd power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (4th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (4th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (4th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (5th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (5th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (5th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (6th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (7th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (8th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (9th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (10th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (11th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 1 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 2 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 3 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 4 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 5 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 6 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 7 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 8 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 9 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 10 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 11 (12th power node)")
+            deepsea_locations_list.append("Deep Sea: Glass 12 (12th power node)")
 
         if world.options.weapon_progression.value >= WeaponProgression.option_all_guns:
-            if "dD Investigation" not in world.options.excluded_missions:
-                investigation_locations_list.append("dD Investigation: Glass 2 (room with glass enclosure)")
-                investigation_locations_list.append("dD Investigation: Glass 3 (room with glass enclosure)")
+            investigation_locations_list.append("dD Investigation: Glass 2 (room with glass enclosure)")
+            investigation_locations_list.append("dD Investigation: Glass 3 (room with glass enclosure)")
 
-            if "G5 Building" not in world.options.excluded_missions:
-                g5_locations_list.append("G5 Building: Glass (first room)")
+            g5_locations_list.append("G5 Building: Glass (first room)")
 
-            if "Air Base" not in world.options.excluded_missions:
-                airbase_locations_list.append("Air Base: Window (near escalator)")
-                airbase_locations_list.append("Air Base: Window (in front of plane)")
+            airbase_locations_list.append("Air Base: Window (near escalator)")
+            airbase_locations_list.append("Air Base: Window (in front of plane)")
 
-            if "CI Defense" not in world.options.excluded_missions:
-                defense_locations_list.append("CI Defense: Firing Range Glass 2")
-                defense_locations_list.append("CI Defense: Firing Range Glass 3")
-                defense_locations_list.append("CI Defense: Firing Range Glass 4")
-                defense_locations_list.append("CI Defense: Firing Range Glass 5")
-                defense_locations_list.append("CI Defense: Firing Range Glass 6")
-                defense_locations_list.append("CI Defense: Firing Range Glass 7")
-                defense_locations_list.append("CI Defense: Firing Range Glass 8")
+            defense_locations_list.append("CI Defense: Firing Range Glass 2")
+            defense_locations_list.append("CI Defense: Firing Range Glass 3")
+            defense_locations_list.append("CI Defense: Firing Range Glass 4")
+            defense_locations_list.append("CI Defense: Firing Range Glass 5")
+            defense_locations_list.append("CI Defense: Firing Range Glass 6")
+            defense_locations_list.append("CI Defense: Firing Range Glass 7")
+            defense_locations_list.append("CI Defense: Firing Range Glass 8")
 
 
     institute_locations = get_location_names_with_ids(institute_locations_list)
