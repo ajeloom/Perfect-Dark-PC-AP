@@ -36,7 +36,7 @@ class SkedarRuinsRequirements(Choice):
     option_complete_challenges = 2
     option_complete_both = 3
     
-    default = option_complete_missions
+    default = option_item
 
 
 class CheeseTotal(Range):
@@ -48,7 +48,7 @@ class CheeseTotal(Range):
     display_name = "Total Cheese Required"
 
     range_start = 15
-    range_end = 50
+    range_end = 40
     default = 25
 
 
@@ -64,8 +64,7 @@ class RequiredCheesePercentage(Range):
 
 class MissionLogic(Choice):
     """
-    Choose how hard the logic will be for the missions. 
-    This will also affect cheats as they share the same logic.
+    Choose how hard the logic will be for mission checks.
 
     - Normal: The logic expects you to have the starting weapon in missions.
     - Veteran: The logic is the same as Normal but it expects you to use hidden items.
@@ -89,7 +88,7 @@ class Difficulties(OptionSet):
     """
     Picks which difficulties will have checks for missions and objectives.
     If no difficulty is given, then it automatically gives you Special Agent.
-    If Perfect Agent is too difficult, you can use Perfect Dark mode
+    If Perfect Agent is enabled, you can use Perfect Dark mode
     to lower enemies' health, damage, and accuracy to make it easier.
     Note: Perfect Dark mode also affects allies like Elvis.
     Valid difficulties:
@@ -144,20 +143,19 @@ class WeaponProgression(Choice):
     Choose how weapon progression will work in your game.
 
     - Normal:
-        Every weapon, except for the classic weapons, is its own item in the itempool.
+        Every weapon, except for the classic weapons, is its own item in the item pool.
         You start a mission with the weapons that you normally would once you unlock them.
         You can only pick up unlocked weapons and use them.
         Pick this for the most vanilla experience.
 
     - All Guns:
-        Every weapon in the game is its own item in the itempool.
+        Every weapon in the game is its own item in the item pool.
         Every weapon you unlocked will be in your inventory at the start of a mission.
         This allows you to use weapons in missions they normally don't appear in.
     
     - Progressive Weapon:
         You will progress through weapons from weakest to strongest. 
         Every weapon you progress through will be in your inventory at the start of a mission.
-        Some weapons required for mission objectives are in the itempool so that some locations can be done earlier.
     
     - Progressive One Gun:
         You progress through the weapons in the same order, but you will only have
@@ -189,10 +187,8 @@ class ProgressiveWeaponsInChallenges(Toggle):
     This option only works if challenges are enabled 
     and weapon progression is not set to normal.
 
-    - False: You will not have any weapons in your inventory
-             and must pick up weapons that you have unlocked.
-
-    - True: Your progressive weapons will be in your inventory.
+    - False: You will spawn with no weapons in your inventory.
+    - True: You will spawn with your progressive weapons in your inventory.
     """
 
     display_name = "Prog. Weapons In Challenges"
@@ -201,7 +197,7 @@ class ProgressiveWeaponsInChallenges(Toggle):
 class StartingItems(Toggle):
     """
     Gives you the starting weapons for the missions.
-    If device training is enabled, you are given the first device in the list.
+    If device training is enabled, you are given Data Uplink.
     """
 
     display_name = "Starting Items"
@@ -212,7 +208,6 @@ class StartingItems(Toggle):
 class MasterKey(Toggle):
     """
     Combines any key cards into one item for the mission area.
-    Any missions that only have one key card will just use that item.
     You will still need to pick up the key card in the mission to use it.
     """
 
@@ -221,8 +216,7 @@ class MasterKey(Toggle):
 
 class Challenges(Toggle):
     """
-    Adds the combat simulator challenges as checks.
-    Each challenge is an item you need to find in order to play it.
+    Adds the combat simulator challenges and multiplayer unlocks as checks.
     This automatically enables if you need to complete challenges for the goal.
     """
 
@@ -233,9 +227,6 @@ class RequiredChallengeStars(Range):
     """
     Sets the required amount of challenge stars to unlock Skedar Ruins.
     This option only matters if you are required to collect challenge stars for the goal.
-
-    If you exclude any challenges and set the required amount of challenge stars to a number
-    greater than you can earn, then it automatically sets this to the maximum you can earn.
     """
 
     display_name = "Required Challenge Stars"
@@ -250,7 +241,7 @@ class ChallengeLogic(Choice):
     Choose how hard the logic will be for the challenges. 
 
     - Strict: The logic expects you to have every weapon and device in the weapon set.
-    - Normal: The logic expects you to have some weapons in the weapon set.
+    - Normal: The logic expects you to have certain weapons in the weapon set.
     - Hard: The logic expects you to have one of the weapons in the weapon set.
     """
 
@@ -305,8 +296,8 @@ class DeviceTraining(Toggle):
 class Holotraining(Toggle):
     """
     Adds the 7 holotraining as checks.
-    Recommend enabling this so you have checks at the start.
-    This will automatically be enabled if you are playing alone.
+    Recommend enabling this so you have checks to do at the start.
+    If you are playing alone, this option is automatically enabled.
     """
 
     display_name = "Holotraining"
@@ -337,7 +328,7 @@ class WeaponCheatUnlocks(Toggle):
     """
     Adds the 8 cheat unlocks that require you to
     get gold medals in the firing range as checks.
-    This automatically enables weapon training if this option is true.
+    This option will automatically enable weapon training if it is disabled.
     """
 
     display_name = "Weapon Cheat Unlocks"
@@ -368,7 +359,6 @@ class AlternateExits(Choice):
     """
     Adds checks for the different exits you can take on
     G5 Building, A51 Escape, and Air Base in order to complete the mission.
-    You must have any of the difficulties enabled for this to work.
 
     - Disabled: There will not be a check on any exit.
     - One: One of the exits is randomly picked to have a check.
@@ -388,7 +378,6 @@ class Pickupsanity(Toggle):
     """
     Adds checks for picking up ammo crates, shields, and hidden items in missions.
     Some checks are only in certain difficulties.
-    If no difficulty is set, then every difficulty is enabled.
     """
 
     display_name = "Pickupsanity"
@@ -397,6 +386,7 @@ class Pickupsanity(Toggle):
 class Glassanity(Toggle):
     """
     Adds checks for breaking glass in the missions.
+    Some checks are only in certain difficulties.
     """
 
     display_name = "Glassanity"
