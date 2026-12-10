@@ -678,9 +678,11 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
     has_remote_mine = (Has("Remote Mine")
                       | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Remote Mine"])
-                      | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"])
-                      | has_progressive_weapon
-                      | has_progressive_one_gun)
+                      | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"]))
+
+    has_chicago_remote_mine = (has_remote_mine
+                              | has_progressive_weapon
+                              | has_progressive_one_gun)
 
 
     # G5 Building
@@ -1005,7 +1007,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago - Agent Objective 1": HAS_CHICAGO_AGENT
                                        & Has("Data Uplink")
                                        & has_chicago_weapon
-                                       & has_remote_mine,
+                                       & has_chicago_remote_mine,
 
         "Chicago - Agent Objective 2": HAS_CHICAGO_AGENT
                                        & (Has("Data Uplink")
@@ -1015,12 +1017,12 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago - Agent Objective 3": HAS_CHICAGO_AGENT
                                        & Has("Data Uplink")
                                        & complete_chicago_weapons
-                                       & has_remote_mine,
+                                       & has_chicago_remote_mine,
 
         "Complete: Chicago - Agent": HAS_CHICAGO_AGENT
                                      & Has("Data Uplink")
                                      & complete_chicago_weapons
-                                     & has_remote_mine,
+                                     & has_chicago_remote_mine,
 
 
         # Stage 6 - G5 Building
@@ -1444,11 +1446,11 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago - Special Agent Objective 1": HAS_CHICAGO_SP_AGENT
                                                & Has("Data Uplink")
                                                & has_chicago_weapon
-                                               & has_remote_mine,
+                                               & has_chicago_remote_mine,
 
         "Chicago - Special Agent Objective 2": HAS_CHICAGO_SP_AGENT
                                                & has_chicago_weapon
-                                               & has_remote_mine,
+                                               & has_chicago_remote_mine,
 
         "Chicago - Special Agent Objective 3": HAS_CHICAGO_SP_AGENT
                                                & (Has("Data Uplink")
@@ -1458,12 +1460,12 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago - Special Agent Objective 4": HAS_CHICAGO_SP_AGENT
                                                & Has("Data Uplink")
                                                & complete_chicago_weapons
-                                               & has_remote_mine,
+                                               & has_chicago_remote_mine,
 
         "Complete: Chicago - Special Agent": HAS_CHICAGO_SP_AGENT
                                              & Has("Data Uplink")
                                              & complete_chicago_weapons
-                                             & has_remote_mine,
+                                             & has_chicago_remote_mine,
 
 
         # Stage 6 - G5 Building
@@ -1990,7 +1992,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago - Perfect Agent Objective 1": HAS_CHICAGO_PF_AGENT
                                                & Has("Data Uplink")
                                                & has_chicago_weapon
-                                               & has_remote_mine,
+                                               & has_chicago_remote_mine,
 
         "Chicago - Perfect Agent Objective 2": HAS_CHICAGO_PF_AGENT
                                                & Has("Tracer Bug")
@@ -1998,7 +2000,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
         "Chicago - Perfect Agent Objective 3": HAS_CHICAGO_PF_AGENT
                                                & has_chicago_weapon
-                                               & has_remote_mine,
+                                               & has_chicago_remote_mine,
 
         "Chicago - Perfect Agent Objective 4": HAS_CHICAGO_PF_AGENT
                                                & (Has("Data Uplink")
@@ -2008,12 +2010,12 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago - Perfect Agent Objective 5": HAS_CHICAGO_PF_AGENT
                                                & HasAll("Data Uplink", "Tracer Bug")
                                                & complete_chicago_weapons
-                                               & has_remote_mine,
+                                               & has_chicago_remote_mine,
 
         "Complete: Chicago - Perfect Agent": HAS_CHICAGO_PF_AGENT
                                              & HasAll("Data Uplink", "Tracer Bug")
                                              & complete_chicago_weapons
-                                             & has_remote_mine,
+                                             & has_chicago_remote_mine,
 
 
         # Stage 6 - G5 Building
@@ -2653,7 +2655,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
     }
 
     has_g5_explosive = (((HAS_CHICAGO_SP_AGENT | HAS_CHICAGO_PF_AGENT)
-                            & has_remote_mine
+                            & has_chicago_remote_mine
                             & has_chicago_weapon)
                        | has_explosive)
 
@@ -3289,7 +3291,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                      & has_nbomb
                                                      & has_g5_weapon
                                                      & HasAny("Chicago - Special Agent", "Chicago - Perfect Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True)
-                                                     & has_remote_mine
+                                                     & has_chicago_remote_mine
                                                      & has_chicago_weapon,
 
         "A51 Infiltration: double MagSec 4 (after placing comms rider)": HasAny("A51 Infiltration - Special Agent", "A51 Infiltration - Perfect Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True)
@@ -3958,13 +3960,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Chicago: Glass 2 (above stacked barrels)": has_chicago
                                                     & has_chicago_weapon
                                                     & (Has("CamSpy", options=[veteran_and_above_logic])
-                                                    | has_remote_mine
+                                                    | has_chicago_remote_mine
                                                     | has_explosive),
 
         "Chicago: Glass 3 (above stacked barrels)": has_chicago
                                                     & has_chicago_weapon
                                                     & (Has("CamSpy", options=[veteran_and_above_logic])
-                                                    | has_remote_mine
+                                                    | has_chicago_remote_mine
                                                     | has_explosive),
     
         "G5 Building: Glass (first room)": has_g5 & has_explosive,
