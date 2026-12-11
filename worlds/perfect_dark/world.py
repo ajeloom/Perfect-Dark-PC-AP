@@ -104,6 +104,9 @@ class PerfectDarkWorld(World):
         percent = float(self.options.required_cheese_percentage.value) / 100
         required_cheese = int(round(self.options.cheese_total.value * percent, 0))
 
+        if required_cheese == 0:
+            required_cheese = 1
+
         slot_data: dict[str, Any] = {
             "goal": self.options.goal.value,
             "skedar_ruins_requirements": self.options.skedar_ruins_requirements.value,
