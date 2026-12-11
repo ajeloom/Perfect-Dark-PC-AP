@@ -1019,6 +1019,9 @@ def create_all_items(world:PerfectDarkWorld) -> None:
         if world.options.device_training:
             remove_starting_item_from_pool(world, "Data Uplink", itempool)
 
+        for item in world.multiworld.precollected_items[world.player]:
+            itempool.remove(item)
+
     # Fill with filler items if there is not enough items to locations
     number_of_items = len(itempool)
 
