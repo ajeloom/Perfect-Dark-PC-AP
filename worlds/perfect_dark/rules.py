@@ -3997,9 +3997,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                         & ((HAS_G5_FIRST_KEY & has_g5_weapon)
                                                         | has_explosive),
     
-        "G5 Building: Door Glass 1 (1st door with glass)": can_break_g5_glass,
+        "G5 Building: Door Glass 1 (1st door with glass)": (has_g5
+                                                           & HAS_G5_FIRST_KEY
+                                                           & has_g5_weapon),
 
-        "G5 Building: Door Glass 2 (1st door with glass)": can_break_g5_glass,
+        "G5 Building: Door Glass 2 (1st door with glass)": (has_g5
+                                                           & HAS_G5_FIRST_KEY
+                                                           & has_g5_weapon),
     
         "G5 Building: Door Glass 1 (2nd door with glass)": can_break_g5_glass,
 
