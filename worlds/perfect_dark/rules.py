@@ -363,6 +363,142 @@ has_maian_sos = HasAny("Maian SOS - Agent", "Maian SOS - Special Agent", "Maian 
 has_war = HasAny("WAR! - Agent", "WAR! - Special Agent", "WAR! - Perfect Agent", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
 has_duel = HasAny("The Duel - Agent", "The Duel - Special Agent", "The Duel - Perfect Agent", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
 
+has_falcon2 = (Has("Falcon 2")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"])
+              | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2"]))
+    
+has_falcon2_silencer = (Has("Falcon 2 (Silencer)")
+                       | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Silencer)"])
+                       | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Silencer)"]))
+
+has_falcon2_scope = (Has("Falcon 2 (Scope)")
+                    | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Scope)"])
+                    | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Scope)"]))
+
+has_magsec4 = (Has("MagSec 4")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["MagSec 4"])
+              | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["MagSec 4"]))
+
+has_mauler = (Has("Mauler")
+             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Mauler"])
+             | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"]))
+
+has_phoenix = (Has("Phoenix")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Phoenix"])
+              | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Phoenix"]))
+
+has_dy357 = (Has("DY357 Magnum")
+            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357 Magnum"])
+            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357 Magnum"]))
+
+has_dy357lx = (Has("DY357-LX")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357-LX"])
+              | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357-LX"]))
+
+has_cmp150 = (Has("CMP150")
+             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["CMP150"])
+             | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["CMP150"]))
+
+has_cyclone = (Has("Cyclone")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Cyclone"])
+              | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Cyclone"]))
+
+has_callisto = (Has("Callisto NTG")
+               | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Callisto NTG"])
+               | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Callisto NTG"]))
+
+has_rcp120 = (Has("RC-P120")
+             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["RC-P120"])
+             | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["RC-P120"]))
+
+has_laptop_gun = (Has("Laptop Gun")
+                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laptop Gun"])
+                 | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Laptop Gun"]))
+
+has_dragon = (Has("Dragon")
+             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Dragon"])
+             | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["Dragon"]))
+
+has_k7 = (Has("K7 Avenger")
+         | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["K7 Avenger"])
+         | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"]))
+
+has_ar34 = (Has("AR34")
+           | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["AR34"])
+           | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["AR34"]))
+
+has_superdragon = (Has("SuperDragon")
+                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["SuperDragon"])
+                  | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["SuperDragon"]))
+
+has_shotgun = (Has("Shotgun")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
+              | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Shotgun"]))
+
+has_reaper = (Has("Reaper")
+             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Reaper"])
+             | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Reaper"]))
+
+has_sniper_rifle = (Has("Sniper Rifle")
+                   | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Sniper Rifle"])
+                   | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Sniper Rifle"]))
+
+has_farsight = (Has("FarSight XR-20")
+               | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["FarSight XR-20"])
+               | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"]))
+
+has_devastator = (Has("Devastator")
+                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Devastator"])
+                 | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Devastator"]))
+
+has_rocket_launcher = (Has("Rocket Launcher")
+                      | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Rocket Launcher"])
+                      | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Rocket Launcher"]))
+
+has_slayer = (Has("Slayer")
+             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Slayer"])
+             | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Slayer"]))
+
+has_knife = (Has("Combat Knife")
+            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Combat Knife"])
+            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Combat Knife"]))
+
+has_crossbow = (Has("Crossbow")
+               | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Crossbow"])
+               | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Crossbow"]))
+
+has_tranquilizer = (Has("Tranquilizer")
+                   | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Tranquilizer"])
+                   | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Tranquilizer"]))
+
+has_laser = (Has("Laser")
+            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laser"])
+            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Laser"]))
+
+has_grenade = (Has("Grenade")
+              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Grenade"])
+              | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Grenade"]))
+
+has_nbomb = (Has("N-Bomb")
+            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["N-Bomb"])
+            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["N-Bomb"]))
+
+has_timed_mine = (Has("Timed Mine")
+                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
+                 | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]))
+
+has_proxy_mine = (Has("Proximity Mine")
+                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Proximity Mine"])
+                 | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Proximity Mine"]))
+
+has_remote_mine = (Has("Remote Mine")
+                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Remote Mine"])
+                  | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"]))
+
+has_psychosis_gun = (Has("Psychosis Gun")
+                    | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Psychosis Gun"])
+                    | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Psychosis Gun"]))
+
 def set_all_rules(world: PerfectDarkWorld) -> None:
     set_all_entrance_rules(world)
     set_all_location_rules(world)
@@ -605,11 +741,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                      | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["KL01313"])
                                      | HAS_ANY_WEAPON_TYPE)
 
-    has_k7 = (Has("K7 Avenger")
-             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["K7 Avenger"])
-             | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"])
-             | has_progressive_weapon
-             | has_progressive_one_gun)
+    has_investigation_k7 = (has_k7 | has_progressive_weapon | has_progressive_one_gun)
 
 
     # Extraction
@@ -676,13 +808,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["KL01313"])
                                | HAS_ANY_WEAPON_TYPE)
 
-    has_remote_mine = (Has("Remote Mine")
-                      | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Remote Mine"])
-                      | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"]))
-
-    has_chicago_remote_mine = (has_remote_mine
-                              | has_progressive_weapon
-                              | has_progressive_one_gun)
+    has_chicago_remote_mine = (has_remote_mine | has_progressive_weapon | has_progressive_one_gun)
 
 
     # G5 Building
@@ -763,27 +889,23 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
 
     # Air Force One
-    has_cyclone = Has("Cyclone", options=[has_normal_weapons, veteran_and_above_logic]) & (HAS_AFO_EXTRA_KEYS | perfect_logic)
+    has_afo_cyclone = Has("Cyclone", options=[has_normal_weapons, veteran_and_above_logic]) & (HAS_AFO_EXTRA_KEYS | perfect_logic)
     
     has_afo_weapon = (Has("Laptop Gun")
-                     | has_cyclone
+                     | has_afo_cyclone
                      | Has("K7 Avenger", options=[has_normal_weapons, perfect_logic])
                      | (all_guns_filter & HasFromList(*WEAPON_NAME_LIST, count=1))
                      | (Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"]))
                      | HAS_ANY_WEAPON_TYPE)
 
     complete_afo_weapons = ((Has("Laptop Gun") & Has("K7 Avenger", options=[has_normal_weapons, normal_logic], filtered_resolution=True))
-                           | (Has("Laptop Gun") & (Has("K7 Avenger", options=[has_normal_weapons, veteran_and_above_logic], filtered_resolution=True) | has_cyclone))
+                           | (Has("Laptop Gun") & (Has("K7 Avenger", options=[has_normal_weapons, veteran_and_above_logic], filtered_resolution=True) | has_afo_cyclone))
                            | HasAny("Laptop Gun", "Cyclone", "K7 Avenger", options=[has_normal_weapons, perfect_logic])
                            | (all_guns_filter & HasFromList(*WEAPON_NAME_LIST, count=2))
                            | (Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"]))
                            | HAS_ANY_WEAPON_TYPE)
 
-    has_timed_mine = (Has("Timed Mine")
-                     | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
-                     | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"])
-                     | has_progressive_weapon
-                     | has_progressive_one_gun)
+    has_afo_timed_mine = (has_timed_mine | has_progressive_weapon | has_progressive_one_gun)
 
 
     # Crash Site
@@ -804,10 +926,6 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                | (all_guns_filter & HasFromList(*EXPLOSIVE_LIST, count=1))
                                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
                                | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]))
-
-    has_dy357lx = (Has("DY357-LX")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357-LX"])
-                  | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357-LX"]))
 
 
     # Pelagic II
@@ -839,11 +957,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
                                 | HAS_WEAPON_TYPES_FOR_HARD_MISSION)
 
-    has_farsight = (Has("FarSight XR-20")
-                   | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["FarSight XR-20"])
-                   | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"])
-                   | has_progressive_weapon
-                   | has_progressive_one_gun)
+    has_deep_sea_farsight = (has_farsight | has_progressive_weapon | has_progressive_one_gun)
 
 
     # CI Defense
@@ -857,15 +971,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DMC"])
                                | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["Dragon"]))
 
-    has_rcp120 = (Has("RC-P120")
-                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["RC-P120"])
-                 | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["RC-P120"])
-                 | has_progressive_weapon
-                 | has_progressive_one_gun)
-
-    has_laser = (Has("Laser")
-                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laser"])
-                | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Laser"]))
+    has_defense_rcp120 = (has_rcp120 | has_progressive_weapon | has_progressive_one_gun)
 
     has_defense_explosive = (Has("Devastator") | has_explosive)
 
@@ -1153,13 +1259,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                              & Has("President", options=[npc_filter], filtered_resolution=True)
                                              & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                              & has_afo_weapon
-                                             & has_timed_mine,
+                                             & has_afo_timed_mine,
 
         "Complete: Air Force One - Agent": HAS_AFO_AGENT
                                            & Has("President", options=[npc_filter], filtered_resolution=True)
                                            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                            & complete_afo_weapons
-                                           & has_timed_mine,
+                                           & has_afo_timed_mine,
 
 
         # Stage 12 - Crash Site
@@ -1214,7 +1320,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                         & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
                                         & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                         & complete_deep_sea_weapons 
-                                        & (has_farsight
+                                        & (has_deep_sea_farsight
                                         | hard_logic
                                         | perfect_logic),
 
@@ -1223,7 +1329,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                         & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                         & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                         & complete_deep_sea_weapons 
-                                        & (has_farsight
+                                        & (has_deep_sea_farsight
                                         | hard_logic
                                         | perfect_logic),
 
@@ -1232,7 +1338,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                       & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                       & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                       & complete_deep_sea_weapons 
-                                      & (has_farsight
+                                      & (has_deep_sea_farsight
                                       | hard_logic
                                       | perfect_logic),
 
@@ -1245,19 +1351,19 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "CI Defense - Agent Objective 2": HAS_DEFENSE_AGENT
                                           & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                           & complete_defense_weapons
-                                          & has_rcp120,
+                                          & has_defense_rcp120,
 
         "CI Defense - Agent Objective 3": HAS_DEFENSE_AGENT
                                           & Has("Data Uplink")
                                           & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                           & complete_defense_weapons
-                                          & has_rcp120,
+                                          & has_defense_rcp120,
 
         "Complete: CI Defense - Agent": HAS_DEFENSE_AGENT
                                         & Has("Data Uplink")
                                         & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                         & complete_defense_weapons
-                                        & has_rcp120,
+                                        & has_defense_rcp120,
 
 
         # Stage 16 - Attack Ship
@@ -1631,7 +1737,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                      & Has("President", options=[npc_filter], filtered_resolution=True)
                                                      & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                      & has_afo_weapon
-                                                     & has_timed_mine,
+                                                     & has_afo_timed_mine,
 
         "Complete: Air Force One - Special Agent": HAS_AFO_SP_AGENT
                                                    & Has("Suitcase")
@@ -1639,7 +1745,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                    & Has("President", options=[npc_filter], filtered_resolution=True)
                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                    & complete_afo_weapons
-                                                   & has_timed_mine,
+                                                   & has_afo_timed_mine,
 
 
         # Stage 12 - Crash Site
@@ -1703,7 +1809,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & (has_farsight
+                                                & (has_deep_sea_farsight
                                                 | hard_logic
                                                 | perfect_logic),
 
@@ -1711,7 +1817,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & (has_farsight
+                                                & (has_deep_sea_farsight
                                                 | hard_logic
                                                 | perfect_logic),
 
@@ -1720,7 +1826,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & (has_farsight
+                                                & (has_deep_sea_farsight
                                                 | hard_logic
                                                 | perfect_logic),
 
@@ -1729,7 +1835,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                               & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                               & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                               & complete_deep_sea_weapons
-                                              & (has_farsight
+                                              & (has_deep_sea_farsight
                                               | hard_logic
                                               | perfect_logic),
 
@@ -1746,19 +1852,19 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "CI Defense - Special Agent Objective 3": HAS_DEFENSE_SP_AGENT
                                                   & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                   & complete_defense_weapons
-                                                  & has_rcp120,
+                                                  & has_defense_rcp120,
 
         "CI Defense - Special Agent Objective 4": HAS_DEFENSE_SP_AGENT
                                                   & Has("Data Uplink")
                                                   & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                   & complete_defense_weapons
-                                                  & has_rcp120,
+                                                  & has_defense_rcp120,
 
         "Complete: CI Defense - Special Agent": HAS_DEFENSE_SP_AGENT
                                                 & Has("Data Uplink")
                                                 & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                 & complete_defense_weapons
-                                                & has_rcp120,
+                                                & has_defense_rcp120,
 
 
         # Stage 16 - Attack Ship
@@ -1916,19 +2022,19 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "dD Investigation - Perfect Agent Objective 4": HAS_INVESTIGATION_PF_AGENT
                                                         & HasAll("Data Uplink", "Night Vision", "Shield Tech Item")
                                                         & complete_investigation_weapons
-                                                        & has_k7,
+                                                        & has_investigation_k7,
 
         "dD Investigation - Perfect Agent Objective 5": HAS_INVESTIGATION_PF_AGENT
                                                         & HasAll("CamSpy", "Data Uplink", "Night Vision", "Shield Tech Item")
                                                         & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                                         & complete_investigation_weapons
-                                                        & has_k7,
+                                                        & has_investigation_k7,
 
         "Complete: dD Investigation - Perfect Agent": HAS_INVESTIGATION_PF_AGENT
                                                       & HasAll("CamSpy", "Data Uplink", "Night Vision", "Shield Tech Item")
                                                       & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                                       & complete_investigation_weapons
-                                                      & has_k7,
+                                                      & has_investigation_k7,
 
 
         # Stage 3 - Extraction
@@ -2203,7 +2309,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                      & HAS_AFO_LIFT_KEY
                                                      & Has("President", options=[npc_filter], filtered_resolution=True)
                                                      & has_afo_weapon
-                                                     & has_timed_mine,
+                                                     & has_afo_timed_mine,
 
         "Air Force One - Perfect Agent Objective 5": HAS_AFO_PF_AGENT
                                                      & Has("Suitcase")
@@ -2211,7 +2317,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                      & Has("President", options=[npc_filter], filtered_resolution=True)
                                                      & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                      & has_afo_weapon
-                                                     & has_timed_mine,
+                                                     & has_afo_timed_mine,
 
         "Complete: Air Force One - Perfect Agent": HAS_AFO_PF_AGENT
                                                    & Has("Suitcase")
@@ -2219,7 +2325,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                    & Has("President", options=[npc_filter], filtered_resolution=True)
                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                    & complete_afo_weapons
-                                                   & has_timed_mine,
+                                                   & has_afo_timed_mine,
 
 
         # Stage 12 - Crash Site
@@ -2298,13 +2404,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & has_farsight,
+                                                & has_deep_sea_farsight,
 
         "Deep Sea - Perfect Agent Objective 3": HAS_DEEP_SEA_PF_AGENT
                                                 & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & has_farsight,
+                                                & has_deep_sea_farsight,
 
         "Deep Sea - Perfect Agent Objective 4": HAS_DEEP_SEA_PF_AGENT
                                                 & Has("Backup Disk")
@@ -2312,7 +2418,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & has_farsight,
+                                                & has_deep_sea_farsight,
 
         "Deep Sea - Perfect Agent Objective 5": HAS_DEEP_SEA_PF_AGENT
                                                 & Has("Backup Disk")
@@ -2320,7 +2426,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                 & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                 & complete_deep_sea_weapons
-                                                & has_farsight,
+                                                & has_deep_sea_farsight,
 
         "Complete: Deep Sea - Perfect Agent": HAS_DEEP_SEA_PF_AGENT
                                               & Has("Backup Disk")
@@ -2328,7 +2434,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                               & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
                                               & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                               & complete_deep_sea_weapons
-                                              & has_farsight,
+                                              & has_deep_sea_farsight,
 
 
         # Stage 15 - CI Defense
@@ -2343,26 +2449,26 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "CI Defense - Perfect Agent Objective 3": HAS_DEFENSE_PF_AGENT
                                                   & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                   & complete_defense_weapons
-                                                  & has_rcp120,
+                                                  & has_defense_rcp120,
 
         "CI Defense - Perfect Agent Objective 4": HAS_DEFENSE_PF_AGENT
                                                   & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                   & complete_defense_weapons
-                                                  & ((has_rcp120 & has_laser)
+                                                  & ((has_defense_rcp120 & has_laser)
                                                   | (veteran_and_above_logic & has_defense_explosive)),
 
         "CI Defense - Perfect Agent Objective 5": HAS_DEFENSE_PF_AGENT
                                                   & Has("Data Uplink")
                                                   & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                   & complete_defense_weapons
-                                                  & has_rcp120
+                                                  & has_defense_rcp120
                                                   & has_defense_destroy_weapon,
 
         "Complete: CI Defense - Perfect Agent": HAS_DEFENSE_PF_AGENT
                                                 & Has("Data Uplink")
                                                 & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                 & complete_defense_weapons
-                                                & has_rcp120
+                                                & has_defense_rcp120
                                                 & has_defense_destroy_weapon,
 
 
@@ -2685,94 +2791,6 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Complete Air Base (Perfect Agent): Shuttle Exit": perfect_agent_rules["Complete: Air Base - Perfect Agent"],
         "Complete Air Base (Perfect Agent): Ladder Exit": perfect_agent_rules["Complete: Air Base - Perfect Agent"],
     }
-
-    has_falcon2 = (Has("Falcon 2")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"])
-                  | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2"]))
-    
-    has_falcon2_silencer = (Has("Falcon 2 (Silencer)")
-                           | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Silencer)"])
-                           | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Silencer)"]))
-
-    has_falcon2_scope = (Has("Falcon 2 (Scope)")
-                        | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Scope)"])
-                        | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Scope)"]))
-
-    has_magsec4 = (Has("MagSec 4")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["MagSec 4"])
-                  | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["MagSec 4"]))
-
-    has_mauler = (Has("Mauler")
-                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Mauler"])
-                 | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"]))
-
-    has_phoenix = (Has("Phoenix")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Phoenix"])
-                  | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Phoenix"]))
-
-    has_dy357 = (Has("DY357 Magnum")
-                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357 Magnum"])
-                | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357 Magnum"]))
-
-    has_dy357lx = (Has("DY357-LX")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357-LX"])
-                  | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357-LX"]))
-
-    has_cmp150 = (Has("CMP150")
-                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["CMP150"])
-                 | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["CMP150"]))
-
-    has_cyclone = (Has("Cyclone")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Cyclone"])
-                  | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Cyclone"]))
-
-    has_laptop_gun = (Has("Laptop Gun")
-                     | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laptop Gun"])
-                     | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Laptop Gun"]))
-
-    has_dragon = (Has("Dragon")
-                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Dragon"])
-                 | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["Dragon"]))
-
-    has_shotgun = (Has("Shotgun")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-                  | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Shotgun"]))
-
-    has_sniper_rifle = (Has("Sniper Rifle")
-                       | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Sniper Rifle"])
-                       | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Sniper Rifle"]))
-
-    has_devastator = (Has("Devastator", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-                     | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Devastator"])
-                     | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Devastator"]))
-
-    has_rocket_launcher = (Has("Rocket Launcher")
-                          | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Rocket Launcher"])
-                          | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Rocket Launcher"]))
-
-    has_slayer = (Has("Slayer")
-                 | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Slayer"])
-                 | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Slayer"]))
-
-    has_crossbow = (Has("Crossbow")
-                   | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Crossbow"])
-                   | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Crossbow"]))
-
-    has_grenade = (Has("Grenade")
-                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Grenade"])
-                  | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Grenade"]))
-
-    has_proxy_mine = (Has("Proximity Mine")
-                     | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Proximity Mine"])
-                     | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Proximity Mine"]))
-
-    has_nbomb = (Has("N-Bomb")
-                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["N-Bomb"])
-                | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["N-Bomb"]))
-
-    has_psychosis_gun = (Has("Psychosis Gun")
-                        | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Psychosis Gun"])
-                        | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Psychosis Gun"]))
 
     pickupsanity_rules = {
         "dD Defection: 2F double Falcon 2 (silencer)": has_defection
@@ -4285,53 +4303,53 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
         "Deep Sea: Glass 12 (10th power node)": can_break_deep_sea_glass,
     
-        "Deep Sea: Glass 1 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 1 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 2 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 2 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 3 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 3 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 4 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 4 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 5 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 5 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 6 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 6 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 7 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 7 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 8 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 8 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 9 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 9 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 10 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 10 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 11 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 11 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 12 (11th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 12 (11th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
     
-        "Deep Sea: Glass 1 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 1 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 2 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 2 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 3 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 3 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 4 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 4 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 5 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 5 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 6 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 6 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 7 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 7 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 8 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 8 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 9 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 9 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 10 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 10 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 11 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 11 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
-        "Deep Sea: Glass 12 (12th power node)": can_break_deep_sea_glass & has_farsight,
+        "Deep Sea: Glass 12 (12th power node)": can_break_deep_sea_glass & has_deep_sea_farsight,
 
         "CI Defense: 1F Glass Railing": has_defense
                                         & Has("Carrington", options=[npc_filter], filtered_resolution=True)
@@ -4517,486 +4535,197 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
 def set_all_extra_location_rules(world: PerfectDarkWorld) -> None:
     weapon_training_rules = {
-        "Firing Range: Falcon 2 - Bronze":
-            Has("Falcon 2")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2"]),
-
-        "Firing Range: Falcon 2 - Silver":
-            Has("Falcon 2")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2"]),
-
-        "Firing Range: Falcon 2 - Gold":
-            Has("Falcon 2")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2"]),
-
-        "Firing Range: Falcon 2 (Silencer) - Bronze":
-            Has("Falcon 2 (Silencer)")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Silencer)"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Silencer)"]),
-
-        "Firing Range: Falcon 2 (Silencer) - Silver":
-            Has("Falcon 2 (Silencer)")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Silencer)"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Silencer)"]),
-
-        "Firing Range: Falcon 2 (Silencer) - Gold":
-            Has("Falcon 2 (Silencer)")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Silencer)"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Silencer)"]),
-
-        "Firing Range: Falcon 2 (Scope) - Bronze":
-            Has("Falcon 2 (Scope)")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Scope)"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Scope)"]),
-
-        "Firing Range: Falcon 2 (Scope) - Silver":
-            Has("Falcon 2 (Scope)")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Scope)"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Scope)"]),
-
-        "Firing Range: Falcon 2 (Scope) - Gold":
-            Has("Falcon 2 (Scope)")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2 (Scope)"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Falcon 2 (Scope)"]),
-
-        "Firing Range: MagSec 4 - Bronze":
-            Has("MagSec 4")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["MagSec 4"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["MagSec 4"]),
-
-        "Firing Range: MagSec 4 - Silver":
-            Has("MagSec 4")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["MagSec 4"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["MagSec 4"]),
-
-        "Firing Range: MagSec 4 - Gold":
-            Has("MagSec 4")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["MagSec 4"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["MagSec 4"]),
-
-        "Firing Range: Mauler - Bronze":
-            Has("Mauler")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Mauler"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"]),
-
-        "Firing Range: Mauler - Silver":
-            Has("Mauler")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Mauler"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"]),
-
-        "Firing Range: Mauler - Gold":
-            Has("Mauler")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Mauler"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"]),
-
-        "Firing Range: Phoenix - Bronze":
-            Has("Phoenix")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Phoenix"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Phoenix"]),
-
-        "Firing Range: Phoenix - Silver":
-            Has("Phoenix")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Phoenix"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Phoenix"]),
-
-        "Firing Range: Phoenix - Gold":
-            Has("Phoenix")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Phoenix"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Phoenix"]),
-
-        "Firing Range: DY357 Magnum - Bronze":
-            Has("DY357 Magnum")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357 Magnum"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357 Magnum"]),
-
-        "Firing Range: DY357 Magnum - Silver":
-            Has("DY357 Magnum")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357 Magnum"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357 Magnum"]),
-
-        "Firing Range: DY357 Magnum - Gold":
-            Has("DY357 Magnum")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357 Magnum"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357 Magnum"]),
-
-        "Firing Range: DY357-LX - Bronze":
-            Has("DY357-LX")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357-LX"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357-LX"]),
-
-        "Firing Range: DY357-LX - Silver":
-            Has("DY357-LX")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357-LX"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357-LX"]),
-
-        "Firing Range: DY357-LX - Gold":
-            Has("DY357-LX")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["DY357-LX"])
-            | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["DY357-LX"]),
-
-        "Firing Range: CMP150 - Bronze":
-            Has("CMP150")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["CMP150"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["CMP150"]),
-
-        "Firing Range: CMP150 - Silver":
-            Has("CMP150")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["CMP150"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["CMP150"]),
-
-        "Firing Range: CMP150 - Gold":
-            Has("CMP150")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["CMP150"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["CMP150"]),
-
-        "Firing Range: Cyclone - Bronze":
-            Has("Cyclone")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Cyclone"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Cyclone"]),
-
-        "Firing Range: Cyclone - Silver":
-            Has("Cyclone")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Cyclone"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Cyclone"]),
-
-        "Firing Range: Cyclone - Gold":
-            Has("Cyclone")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Cyclone"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Cyclone"]),
-
-        "Firing Range: Callisto NTG - Bronze":
-            Has("Callisto NTG")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Callisto NTG"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Callisto NTG"]),
-
-        "Firing Range: Callisto NTG - Silver":
-            Has("Callisto NTG")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Callisto NTG"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Callisto NTG"]),
-
-        "Firing Range: Callisto NTG - Gold":
-            Has("Callisto NTG")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Callisto NTG"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Callisto NTG"]),
-
-        "Firing Range: RC-P120 - Bronze":
-            Has("RC-P120", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["RC-P120"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["RC-P120"]),
-
-        "Firing Range: RC-P120 - Silver":
-            Has("RC-P120", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["RC-P120"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["RC-P120"]),
-
-        "Firing Range: RC-P120 - Gold":
-            Has("RC-P120", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["RC-P120"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["RC-P120"]),
-
-        "Firing Range: Laptop Gun - Bronze":
-            Has("Laptop Gun")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laptop Gun"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Laptop Gun"]),
-
-        "Firing Range: Laptop Gun - Silver":
-            Has("Laptop Gun")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laptop Gun"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Laptop Gun"]),
-
-        "Firing Range: Laptop Gun - Gold":
-            Has("Laptop Gun")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laptop Gun"])
-            | Has("Progressive SMG", count=PROGRESSIVE_SMG_NAME_TO_ID["Laptop Gun"]),
-
-
-        "Firing Range: Dragon - Bronze":
-            Has("Dragon")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Dragon"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["Dragon"]),
-
-        "Firing Range: Dragon - Silver":
-            Has("Dragon")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Dragon"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["Dragon"]),
-
-        "Firing Range: Dragon - Gold":
-            Has("Dragon")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Dragon"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["Dragon"]),
-
-        "Firing Range: K7 Avenger - Bronze":
-            Has("K7 Avenger", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["K7 Avenger"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"]),
-
-        "Firing Range: K7 Avenger - Silver":
-            Has("K7 Avenger", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["K7 Avenger"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"]),
-
-        "Firing Range: K7 Avenger - Gold":
-            Has("K7 Avenger", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["K7 Avenger"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"]),
-
-        "Firing Range: AR34 - Bronze":
-            Has("AR34")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["AR34"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["AR34"]),
-
-        "Firing Range: AR34 - Silver":
-            Has("AR34")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["AR34"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["AR34"]),
-
-        "Firing Range: AR34 - Gold":
-            Has("AR34")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["AR34"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["AR34"]),
-
-        "Firing Range: SuperDragon - Bronze":
-            Has("SuperDragon")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["SuperDragon"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["SuperDragon"]),
-
-        "Firing Range: SuperDragon - Silver":
-            Has("SuperDragon")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["SuperDragon"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["SuperDragon"]),
-
-        "Firing Range: SuperDragon - Gold":
-            Has("SuperDragon")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["SuperDragon"])
-            | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["SuperDragon"]),
-
-        "Firing Range: Shotgun - Bronze":
-            Has("Shotgun")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Shotgun"]),
-
-        "Firing Range: Shotgun - Silver":
-            Has("Shotgun")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Shotgun"]),
-
-        "Firing Range: Shotgun - Gold":
-            Has("Shotgun")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Shotgun"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Shotgun"]),
-
-        "Firing Range: Reaper - Bronze":
-            Has("Reaper")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Reaper"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Reaper"]),
-
-        "Firing Range: Reaper - Silver":
-            Has("Reaper")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Reaper"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Reaper"]),
-
-        "Firing Range: Reaper - Gold":
-            Has("Reaper")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Reaper"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Reaper"]),
-
-        "Firing Range: Sniper Rifle - Bronze":
-            Has("Sniper Rifle")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Sniper Rifle"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Sniper Rifle"]),
-
-        "Firing Range: Sniper Rifle - Silver":
-            Has("Sniper Rifle")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Sniper Rifle"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Sniper Rifle"]),
-
-        "Firing Range: Sniper Rifle - Gold":
-            Has("Sniper Rifle")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Sniper Rifle"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Sniper Rifle"]),
-
-        "Firing Range: FarSight XR-20 - Bronze":
-            Has("FarSight XR-20", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["FarSight XR-20"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"]),
-
-        "Firing Range: FarSight XR-20 - Silver":
-            Has("FarSight XR-20", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["FarSight XR-20"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"]),
-
-        "Firing Range: FarSight XR-20 - Gold":
-            Has("FarSight XR-20", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["FarSight XR-20"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"]),
-
-        "Firing Range: Devastator - Bronze":
-            Has("Devastator", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Devastator"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Devastator"]),
-
-        "Firing Range: Devastator - Silver":
-            Has("Devastator", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Devastator"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Devastator"]),
-
-        "Firing Range: Devastator - Gold":
-            Has("Devastator", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Devastator"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Devastator"]),
-
-        "Firing Range: Rocket Launcher - Bronze":
-            Has("Rocket Launcher")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Rocket Launcher"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Rocket Launcher"]),
-
-        "Firing Range: Rocket Launcher - Silver":
-            Has("Rocket Launcher")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Rocket Launcher"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Rocket Launcher"]),
-
-        "Firing Range: Rocket Launcher - Gold":
-            Has("Rocket Launcher")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Rocket Launcher"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Rocket Launcher"]),
-
-        "Firing Range: Slayer - Bronze":
-            Has("Slayer")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Slayer"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Slayer"]),
-
-        "Firing Range: Slayer - Silver":
-            Has("Slayer")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Slayer"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Slayer"]),
-
-        "Firing Range: Slayer - Gold":
-            Has("Slayer")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Slayer"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Slayer"]),
-
-        "Firing Range: Combat Knife - Bronze":
-            Has("Combat Knife")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Combat Knife"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Combat Knife"]),
-
-        "Firing Range: Combat Knife - Silver":
-            Has("Combat Knife")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Combat Knife"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Combat Knife"]),
-
-        "Firing Range: Combat Knife - Gold":
-            Has("Combat Knife")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Combat Knife"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Combat Knife"]),
-
-        "Firing Range: Crossbow - Bronze":
-            Has("Crossbow")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Crossbow"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Crossbow"]),
-
-        "Firing Range: Crossbow - Silver":
-            Has("Crossbow")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Crossbow"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Crossbow"]),
-
-        "Firing Range: Crossbow - Gold":
-            Has("Crossbow")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Crossbow"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Crossbow"]),
-
-        "Firing Range: Tranquilizer - Bronze":
-            Has("Tranquilizer")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Tranquilizer"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Tranquilizer"]),
-
-        "Firing Range: Tranquilizer - Silver":
-            Has("Tranquilizer")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Tranquilizer"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Tranquilizer"]),
-
-        "Firing Range: Tranquilizer - Gold":
-            Has("Tranquilizer")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Tranquilizer"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Tranquilizer"]),
-
-        "Firing Range: Laser - Bronze":
-            Has("Laser")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laser"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Laser"]),
-
-        "Firing Range: Laser - Silver":
-            Has("Laser")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laser"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Laser"]),
-
-        "Firing Range: Laser - Gold":
-            Has("Laser")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Laser"])
-            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["Laser"]),
-
-        "Firing Range: Grenade - Bronze":
-            Has("Grenade")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Grenade"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Grenade"]),
-
-        "Firing Range: Grenade - Silver":
-            Has("Grenade")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Grenade"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Grenade"]),
-
-        "Firing Range: Grenade - Gold":
-            Has("Grenade")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Grenade"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Grenade"]),
-
-        "Firing Range: Timed Mine - Bronze":
-            Has("Timed Mine", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]),
-
-        "Firing Range: Timed Mine - Silver":
-            Has("Timed Mine", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]),
-
-        "Firing Range: Timed Mine - Gold":
-            Has("Timed Mine", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]),
-
-        "Firing Range: Proximity Mine - Bronze":
-            Has("Proximity Mine")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Proximity Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Proximity Mine"]),
-
-        "Firing Range: Proximity Mine - Silver":
-            Has("Proximity Mine")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Proximity Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Proximity Mine"]),
-
-        "Firing Range: Proximity Mine - Gold":
-            Has("Proximity Mine")
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Proximity Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Proximity Mine"]),
-
-        "Firing Range: Remote Mine - Bronze":
-            Has("Remote Mine", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Remote Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"]),
-
-        "Firing Range: Remote Mine - Silver":
-            Has("Remote Mine", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Remote Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"]),
-
-        "Firing Range: Remote Mine - Gold":
-            Has("Remote Mine", options=[OptionFilter(WeaponProgression, WeaponProgression.option_all_guns, operator="le")])
-            | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Remote Mine"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Remote Mine"]),
+        "Firing Range: Falcon 2 - Bronze": has_falcon2,
+        
+        "Firing Range: Falcon 2 - Silver": has_falcon2,
+        
+        "Firing Range: Falcon 2 - Gold": has_falcon2,
+
+        "Firing Range: Falcon 2 (Silencer) - Bronze": has_falcon2_silencer,
+        
+        "Firing Range: Falcon 2 (Silencer) - Silver": has_falcon2_silencer,
+        
+        "Firing Range: Falcon 2 (Silencer) - Gold": has_falcon2_silencer,
+
+        "Firing Range: Falcon 2 (Scope) - Bronze": has_falcon2_scope,
+        
+        "Firing Range: Falcon 2 (Scope) - Silver": has_falcon2_scope,
+        
+        "Firing Range: Falcon 2 (Scope) - Gold": has_falcon2_scope,
+
+        "Firing Range: MagSec 4 - Bronze": has_magsec4,
+
+        "Firing Range: MagSec 4 - Silver": has_magsec4,
+
+        "Firing Range: MagSec 4 - Gold": has_magsec4,
+
+        "Firing Range: Mauler - Bronze": has_mauler,
+
+        "Firing Range: Mauler - Silver": has_mauler,
+
+        "Firing Range: Mauler - Gold": has_mauler,
+
+        "Firing Range: Phoenix - Bronze": has_phoenix,
+
+        "Firing Range: Phoenix - Silver": has_phoenix,
+
+        "Firing Range: Phoenix - Gold": has_phoenix,
+
+        "Firing Range: DY357 Magnum - Bronze": has_dy357,
+
+        "Firing Range: DY357 Magnum - Silver": has_dy357,
+
+        "Firing Range: DY357 Magnum - Gold": has_dy357,
+
+        "Firing Range: DY357-LX - Bronze": has_dy357lx,
+
+        "Firing Range: DY357-LX - Silver": has_dy357lx,
+
+        "Firing Range: DY357-LX - Gold": has_dy357lx,
+
+        "Firing Range: CMP150 - Bronze": has_cmp150,
+
+        "Firing Range: CMP150 - Silver": has_cmp150,
+
+        "Firing Range: CMP150 - Gold": has_cmp150,
+
+        "Firing Range: Cyclone - Bronze": has_cyclone,
+
+        "Firing Range: Cyclone - Silver": has_cyclone,
+
+        "Firing Range: Cyclone - Gold": has_cyclone,
+
+        "Firing Range: Callisto NTG - Bronze": has_callisto,
+
+        "Firing Range: Callisto NTG - Silver": has_callisto,
+
+        "Firing Range: Callisto NTG - Gold": has_callisto,
+
+        "Firing Range: RC-P120 - Bronze": has_rcp120,
+
+        "Firing Range: RC-P120 - Silver": has_rcp120,
+
+        "Firing Range: RC-P120 - Gold": has_rcp120,
+
+        "Firing Range: Laptop Gun - Bronze": has_laptop_gun,
+
+        "Firing Range: Laptop Gun - Silver": has_laptop_gun,
+
+        "Firing Range: Laptop Gun - Gold": has_laptop_gun,
+
+        "Firing Range: Dragon - Bronze": has_dragon,
+
+        "Firing Range: Dragon - Silver": has_dragon,
+
+        "Firing Range: Dragon - Gold": has_dragon,
+
+        "Firing Range: K7 Avenger - Bronze": has_k7,
+
+        "Firing Range: K7 Avenger - Silver": has_k7,
+
+        "Firing Range: K7 Avenger - Gold": has_k7,
+
+        "Firing Range: AR34 - Bronze": has_ar34,
+
+        "Firing Range: AR34 - Silver": has_ar34,
+
+        "Firing Range: AR34 - Gold": has_ar34,
+
+        "Firing Range: SuperDragon - Bronze": has_superdragon,
+
+        "Firing Range: SuperDragon - Silver": has_superdragon,
+
+        "Firing Range: SuperDragon - Gold": has_superdragon,
+
+        "Firing Range: Shotgun - Bronze": has_shotgun,
+
+        "Firing Range: Shotgun - Silver": has_shotgun,
+
+        "Firing Range: Shotgun - Gold": has_shotgun,
+
+        "Firing Range: Reaper - Bronze": has_reaper,
+
+        "Firing Range: Reaper - Silver": has_reaper,
+
+        "Firing Range: Reaper - Gold": has_reaper,
+
+        "Firing Range: Sniper Rifle - Bronze": has_sniper_rifle,
+
+        "Firing Range: Sniper Rifle - Silver": has_sniper_rifle,
+
+        "Firing Range: Sniper Rifle - Gold": has_sniper_rifle,
+
+        "Firing Range: FarSight XR-20 - Bronze": has_farsight,
+
+        "Firing Range: FarSight XR-20 - Silver": has_farsight,
+
+        "Firing Range: FarSight XR-20 - Gold": has_farsight,
+
+        "Firing Range: Devastator - Bronze": has_devastator,
+
+        "Firing Range: Devastator - Silver": has_devastator,
+
+        "Firing Range: Devastator - Gold": has_devastator,
+
+        "Firing Range: Rocket Launcher - Bronze": has_rocket_launcher,
+
+        "Firing Range: Rocket Launcher - Silver": has_rocket_launcher,
+
+        "Firing Range: Rocket Launcher - Gold": has_rocket_launcher,
+
+        "Firing Range: Slayer - Bronze": has_slayer,
+
+        "Firing Range: Slayer - Silver": has_slayer,
+
+        "Firing Range: Slayer - Gold": has_slayer,
+
+        "Firing Range: Combat Knife - Bronze": has_knife,
+
+        "Firing Range: Combat Knife - Silver": has_knife,
+
+        "Firing Range: Combat Knife - Gold": has_knife,
+
+        "Firing Range: Crossbow - Bronze": has_crossbow,
+        
+        "Firing Range: Crossbow - Silver": has_crossbow,
+        
+        "Firing Range: Crossbow - Gold": has_crossbow,
+
+        "Firing Range: Tranquilizer - Bronze": has_tranquilizer,
+        
+        "Firing Range: Tranquilizer - Silver": has_tranquilizer,
+        
+        "Firing Range: Tranquilizer - Gold": has_tranquilizer,
+
+        "Firing Range: Laser - Bronze": has_laser,
+        
+        "Firing Range: Laser - Silver": has_laser,
+        
+        "Firing Range: Laser - Gold": has_laser,
+
+        "Firing Range: Grenade - Bronze": has_grenade,
+        
+        "Firing Range: Grenade - Silver": has_grenade,
+        
+        "Firing Range: Grenade - Gold": has_grenade,
+
+        "Firing Range: Timed Mine - Bronze": has_timed_mine,
+        
+        "Firing Range: Timed Mine - Silver": has_timed_mine,
+        
+        "Firing Range: Timed Mine - Gold": has_timed_mine,
+
+        "Firing Range: Proximity Mine - Bronze": has_proxy_mine,
+        
+        "Firing Range: Proximity Mine - Silver": has_proxy_mine,
+        
+        "Firing Range: Proximity Mine - Gold": has_proxy_mine,
+
+        "Firing Range: Remote Mine - Bronze": has_remote_mine,
+        
+        "Firing Range: Remote Mine - Silver": has_remote_mine,
+        
+        "Firing Range: Remote Mine - Gold": has_remote_mine,
     }
 
     weapon_training_cheat_rules = {
