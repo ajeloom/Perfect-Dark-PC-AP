@@ -196,8 +196,8 @@ class ProgressiveWeaponsInChallenges(Toggle):
 
 class StartingItems(Toggle):
     """
-    Gives you the starting weapons for the missions.
-    If device training is enabled, you are given Data Uplink.
+    Gives you a random mission and random weapon.
+    If device training is enabled, you are given a random device.
     """
 
     display_name = "Starting Items"

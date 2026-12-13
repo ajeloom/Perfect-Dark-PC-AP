@@ -638,6 +638,115 @@ FIRING_RANGE_LIST = [
     "Remote Mine",
 ]
 
+DEVICE_TRAINING_LIST = [
+    "Data Uplink",
+    "ECM Mine",
+    "CamSpy",
+    "Night Vision",
+    "Door Decoder",
+    # "R-Tracker",
+    "IR Scanner",
+    "X-Ray Scanner",
+    "Stewardess Disguise",
+    # "Cloaking Device",
+]
+
+MISSION_LIST = [
+    "dD Defection",
+    "dD Investigation",
+    "dD Extraction",
+    "Carrington Villa",
+    "Chicago",
+    "G5 Building",
+    "A51 Infiltration",
+    "A51 Rescue",
+    "A51 Escape",
+    "Air Base",
+    "Air Force One",
+    "Crash Site",
+    "Pelagic II",
+    "Deep Sea",
+    "CI Defense",
+    "Attack Ship",
+    # "Skedar Ruins",
+    "Mr. Blonde's Revenge",
+    "Maian SOS",
+    "WAR!",
+    "The Duel",
+]
+
+AGENT_MISSION_LIST = [
+    "dD Defection - Agent",
+    "dD Investigation - Agent",
+    "dD Extraction - Agent",
+    "Carrington Villa - Agent",
+    "Chicago - Agent",
+    "G5 Building - Agent",
+    "A51 Infiltration - Agent",
+    "A51 Rescue - Agent",
+    "A51 Escape - Agent",
+    "Air Base - Agent",
+    "Air Force One - Agent",
+    "Crash Site - Agent",
+    "Pelagic II - Agent",
+    "Deep Sea - Agent",
+    "CI Defense - Agent",
+    "Attack Ship - Agent",
+    # "Skedar Ruins - Agent",
+    "Mr. Blonde's Revenge - Agent",
+    "Maian SOS - Agent",
+    "WAR! - Agent",
+    "The Duel - Agent",
+]
+
+SP_AGENT_MISSION_LIST = [
+    "dD Defection - Special Agent",
+    "dD Investigation - Special Agent",
+    "dD Extraction - Special Agent",
+    "Carrington Villa - Special Agent",
+    "Chicago - Special Agent",
+    "G5 Building - Special Agent",
+    "A51 Infiltration - Special Agent",
+    "A51 Rescue - Special Agent",
+    "A51 Escape - Special Agent",
+    "Air Base - Special Agent",
+    "Air Force One - Special Agent",
+    "Crash Site - Special Agent",
+    "Pelagic II - Special Agent",
+    "Deep Sea - Special Agent",
+    "CI Defense - Special Agent",
+    "Attack Ship - Special Agent",
+    # "Skedar Ruins - Special Agent",
+    "Mr. Blonde's Revenge - Special Agent",
+    "Maian SOS - Special Agent",
+    "WAR! - Special Agent",
+    "The Duel - Special Agent",
+]
+
+PF_AGENT_MISSION_LIST = [
+    "dD Defection - Perfect Agent",
+    "dD Investigation - Perfect Agent",
+    "dD Extraction - Perfect Agent",
+    "Carrington Villa - Perfect Agent",
+    "Chicago - Perfect Agent",
+    "G5 Building - Perfect Agent",
+    "A51 Infiltration - Perfect Agent",
+    "A51 Rescue - Perfect Agent",
+    "A51 Escape - Perfect Agent",
+    "Air Base - Perfect Agent",
+    "Air Force One - Perfect Agent",
+    "Crash Site - Perfect Agent",
+    "Pelagic II - Perfect Agent",
+    "Deep Sea - Perfect Agent",
+    "CI Defense - Perfect Agent",
+    "Attack Ship - Perfect Agent",
+    # "Skedar Ruins - Perfect Agent",
+    "Mr. Blonde's Revenge - Perfect Agent",
+    "Maian SOS - Perfect Agent",
+    "WAR! - Perfect Agent",
+    "The Duel - Perfect Agent",
+]
+
 
 class PerfectDarkItem(Item):
     game = "Perfect Dark"
@@ -988,33 +1097,60 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             itempool.append(world.create_item("Cheese"))
 
     if world.options.starting_items:
+        # Random mission
+        if world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled:
+            mission_name = world.random.choice(MISSION_LIST)
+            remove_starting_item_from_pool(world, mission_name, itempool)
+
+        elif world.options.mission_unlock_item.value == MissionUnlockItem.option_enabled_per_difficulty:
+            difficulties = []
+
+            if "Agent" in world.options.difficulties:
+                difficulties.append("Agent")
+            if "Special Agent" in world.options.difficulties:
+                difficulties.append("Special Agent")
+            if "Perfect Agent" in world.options.difficulties:
+                difficulties.append("Perfect Agent")
+
+            choice = world.random.choice(difficulties)
+
+            if choice == "Agent":
+                mission_name = world.random.choice(AGENT_MISSION_LIST)
+                remove_starting_item_from_pool(world, mission_name, itempool)
+            elif choice == "Special Agent":
+                mission_name = world.random.choice(SP_AGENT_MISSION_LIST)
+                remove_starting_item_from_pool(world, mission_name, itempool)
+            elif choice == "Perfect Agent":
+                mission_name = world.random.choice(PF_AGENT_MISSION_LIST)
+                remove_starting_item_from_pool(world, mission_name, itempool)
+
+        # Random weapon
         if world.options.weapon_progression.value <= WeaponProgression.option_all_guns:
-            remove_starting_item_from_pool(world, "Falcon 2", itempool)
-            remove_starting_item_from_pool(world, "Falcon 2 (Silencer)", itempool)
-            remove_starting_item_from_pool(world, "Falcon 2 (Scope)", itempool)
-            remove_starting_item_from_pool(world, "Mauler", itempool)
-            remove_starting_item_from_pool(world, "Phoenix", itempool)
-            remove_starting_item_from_pool(world, "Laptop Gun", itempool)
-            remove_starting_item_from_pool(world, "AR34", itempool)
-            remove_starting_item_from_pool(world, "Shotgun", itempool)
-            remove_starting_item_from_pool(world, "Sniper Rifle", itempool)
-            remove_starting_item_from_pool(world, "Combat Knife", itempool)
-            remove_starting_item_from_pool(world, "Crossbow", itempool)
+            weapon1, weapon2 = world.random.sample(FIRING_RANGE_LIST, 2)
+            remove_starting_item_from_pool(world, weapon1, itempool)
+            remove_starting_item_from_pool(world, weapon2, itempool)
             
         elif (world.options.weapon_progression.value == WeaponProgression.option_progressive_weapon
                     or world.options.weapon_progression.value == WeaponProgression.option_progressive_one_gun):
-            for _ in range(4):
+            for _ in range(3):
                 remove_starting_item_from_pool(world, "Progressive Weapon", itempool)
 
         elif world.options.weapon_progression.value == WeaponProgression.option_progressive_types:
-            for _ in range(4):
-                remove_starting_item_from_pool(world, "Progressive Pistol", itempool)
+            prog_types_list = [
+                "Progressive Pistol",
+                "Progressive SMG",
+                "Progressive Rifle",
+                "Progressive Explosive",
+                "Progressive Other Weapon",
+            ]
 
-            remove_starting_item_from_pool(world, "Progressive SMG", itempool)
-            remove_starting_item_from_pool(world, "Progressive Other Weapon", itempool)
+            weapon_name = world.random.choice(prog_types_list)
+            remove_starting_item_from_pool(world, weapon_name, itempool)
 
+        # Random device
         if world.options.device_training:
-            remove_starting_item_from_pool(world, "Data Uplink", itempool)
+            device_name = world.random.choice(DEVICE_TRAINING_LIST)
+            remove_starting_item_from_pool(world, device_name, itempool)
 
         for item in world.multiworld.precollected_items[world.player]:
             itempool.remove(item)
