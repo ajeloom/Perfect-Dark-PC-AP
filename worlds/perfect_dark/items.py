@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
+from Options import OptionError
 from BaseClasses import Item, ItemClassification
 
 if TYPE_CHECKING:
@@ -548,7 +549,7 @@ DEFAULT_ITEM_CLASSIFICATIONS = {
     "G5 Building Master Key": ItemClassification.progression | ItemClassification.useful,
     "Area 51 Master Key": ItemClassification.progression | ItemClassification.useful,
     "Air Force One Master Key": ItemClassification.progression | ItemClassification.useful,
-    "Cheese": ItemClassification.filler,
+    "Cheese": ItemClassification.progression | ItemClassification.useful,
     # "Trap": ItemClassification.trap,
     "Victory": ItemClassification.progression | ItemClassification.useful,
     "Progressive Pistol": ItemClassification.progression | ItemClassification.useful,
@@ -562,10 +563,10 @@ DEFAULT_ITEM_CLASSIFICATIONS = {
     "Jonathan": ItemClassification.progression | ItemClassification.useful,
     "Elvis": ItemClassification.progression | ItemClassification.useful,
     "President": ItemClassification.progression | ItemClassification.useful,
-    "Ammo Refill": ItemClassification.filler | ItemClassification.useful,
-    "Shield Refill": ItemClassification.filler | ItemClassification.useful,
-    "Health Refill": ItemClassification.filler | ItemClassification.useful,
-    "Buddy": ItemClassification.filler | ItemClassification.useful,
+    "Ammo Refill": ItemClassification.filler,
+    "Shield Refill": ItemClassification.filler,
+    "Health Refill": ItemClassification.filler,
+    "Buddy": ItemClassification.filler,
     "dD Defection": ItemClassification.progression | ItemClassification.useful,
     "dD Investigation": ItemClassification.progression | ItemClassification.useful,
     "dD Extraction": ItemClassification.progression | ItemClassification.useful,
@@ -733,10 +734,6 @@ def create_item_with_correct_classification(world: PerfectDarkWorld, name: str) 
             and world.options.mission_logic.value >= MissionLogic.option_hard \
             and name == "Cloaking Device":
         classification = ItemClassification.useful
-
-    if world.options.goal.value == Goal.option_cheese_hunt \
-            and name == "Cheese":
-        classification = ItemClassification.progression | ItemClassification.useful
 
     return PerfectDarkItem(name, classification, ITEM_NAME_TO_ID[name], world.player)
 
@@ -1026,6 +1023,9 @@ def create_all_items(world:PerfectDarkWorld) -> None:
     number_of_items = len(itempool)
 
     number_of_unfilled_locations = len(world.multiworld.get_unfilled_locations(world.player))
+
+    if number_of_items > number_of_unfilled_locations:
+        raise OptionError("Perfect Dark: The item count exceeds the location count.")
 
     needed_number_of_filler_items = number_of_unfilled_locations - number_of_items
 
