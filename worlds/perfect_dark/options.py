@@ -49,7 +49,7 @@ class CheeseTotal(Range):
 
     range_start = 15
     range_end = 40
-    default = 25
+    default = 20
 
 
 class RequiredCheesePercentage(Range):
@@ -59,7 +59,7 @@ class RequiredCheesePercentage(Range):
     display_name = "Cheese Required Percentage"
     range_start = 1
     range_end = 100
-    default = 60
+    default = 75
 
 
 class MissionLogic(Choice):
@@ -198,6 +198,7 @@ class StartingItems(Toggle):
     """
     Gives you a random mission and random weapon.
     If device training is enabled, you are given a random device.
+    If you are playing alone, this option is automatically enabled.
     """
 
     display_name = "Starting Items"
@@ -280,6 +281,7 @@ class WeaponTraining(Toggle):
     """
     Adds the 96 firing range medals as checks.
     Recommend enabling this if you are doing a solo world.
+    If you are playing alone, this option is automatically enabled when there are not enough checks.
     """
 
     display_name = "Weapon Training"
