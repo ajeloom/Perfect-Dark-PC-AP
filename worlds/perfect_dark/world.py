@@ -1,6 +1,7 @@
 from collections.abc import Mapping
 from typing import Any
 
+from Options import Accessibility
 from worlds.AutoWorld import World
 
 from . import items, locations, regions, rules, web_world
