@@ -763,7 +763,7 @@ def get_random_filler_item_name(world: PerfectDarkWorld) -> str:
     if world.options.weapon_progression.value == WeaponProgression.option_progressive_one_gun:
         filler.remove("Ammo Refill")
 
-    if world.random.randint(0, 99) < world.options.trap_chance:
+    if world.random.random() < (world.options.trap_chance.value / 100):
         traps = [
             "DK Mode Trap",
             "Small Jo Trap",
@@ -782,10 +782,7 @@ def get_random_filler_item_name(world: PerfectDarkWorld) -> str:
             if trap not in world.options.excluded_traps
         ]
 
-        if available_traps:
-            return world.random.choice(available_traps)
-        else:
-            return world.random.choice(filler)
+        return world.random.choice(available_traps)
 
     return world.random.choice(filler)
 

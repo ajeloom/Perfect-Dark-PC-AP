@@ -73,6 +73,10 @@ class PerfectDarkWorld(World):
                     and not self.options.weapon_training):
                 self.options.weapon_training.value = True
 
+        # Set trap chance to 0 if every trap is excluded
+        if len(self.options.excluded_traps.value) >= 10:
+            self.options.trap_chance.value = 0
+
         if hasattr(self.multiworld, "re_gen_passthrough"):
             if "Perfect Dark" in self.multiworld.re_gen_passthrough:
                 passthrough = self.multiworld.re_gen_passthrough["Perfect Dark"]
