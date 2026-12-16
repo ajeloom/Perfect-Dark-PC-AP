@@ -712,6 +712,10 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                     | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
                     | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]))
 
+    has_explosive_past_dragon = ((all_guns_filter & HasFromList(*EXPLOSIVE_LIST, count=1))
+                                | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
+                                | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["Timed Mine"]))
+
     # Defection
     has_defection_weapon = (Has("Falcon 2 (Silencer)")
                            | Has("CMP150", options=[has_normal_weapons, hard_and_perfect_logic])
@@ -3979,13 +3983,13 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                     & has_chicago_weapon
                                                     & (Has("CamSpy", options=[veteran_and_above_logic])
                                                     | has_chicago_remote_mine
-                                                    | has_explosive),
+                                                    | has_explosive_past_dragon),
 
         "Chicago: Glass 3 (above stacked barrels)": has_chicago
                                                     & has_chicago_weapon
                                                     & (Has("CamSpy", options=[veteran_and_above_logic])
                                                     | has_chicago_remote_mine
-                                                    | has_explosive),
+                                                    | has_explosive_past_dragon),
     
         "G5 Building: Glass (first room)": has_g5 & has_explosive,
     
