@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, List
 
 from Options import OptionError
 from BaseClasses import Item, ItemClassification
@@ -760,29 +760,13 @@ def get_random_filler_item_name(world: PerfectDarkWorld) -> str:
         "Buddy",
     ]
 
+    traps: List[str] = world.options.traps.value
+
+    if world.random.random() < (world.options.trap_chance.value / 100) and traps:
+        return world.random.choice(traps)
+
     if world.options.weapon_progression.value == WeaponProgression.option_progressive_one_gun:
         filler.remove("Ammo Refill")
-
-    if world.random.random() < (world.options.trap_chance.value / 100):
-        traps = [
-            "DK Mode Trap",
-            "Small Jo Trap",
-            "Small Characters Trap",
-            "Slow Motion Trap",
-            "Enemy Rockets Trap",
-            "Perfect Darkness Trap",
-            "Fast Animations Trap",
-            "Skedar Trap",
-            "N-Bomb Trap",
-            "Cloak Trap",
-        ]
-
-        available_traps = [
-            trap for trap in traps
-            if trap not in world.options.excluded_traps
-        ]
-
-        return world.random.choice(available_traps)
 
     return world.random.choice(filler)
 

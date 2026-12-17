@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 
-from Options import Choice, OptionGroup, PerGameCommonOptions, Range, Toggle, OptionSet
+from Options import Choice, OptionGroup, PerGameCommonOptions, Range, Toggle, OptionSet, OptionList
 
 class Goal(Choice):
     """
@@ -457,17 +457,6 @@ class DisableBlur(Toggle):
 class TrapChance(Range):
     """
     Sets the percentage of filler that is replaced by a trap.
-    Types of traps:
-        - DK Mode Trap: turns on DK Mode
-        - Small Jo Trap: turns the player small
-        - Small Characters Trap: turns everyone else small
-        - Slow Motion Trap: slows down the game
-        - Enemy Rockets Trap: gives enemies a Rocket Launcher
-        - Perfect Darkness Trap: turns the map dark
-        - Fast Animations Trap: makes enemies move fast
-        - Skedar Trap: spawns Skedars on the map
-        - N-Bomb Trap: spawns an N-Bomb on the player
-        - Cloak Trap: makes enemies cloaked
     """
 
     display_name = "Trap Chance"
@@ -477,24 +466,24 @@ class TrapChance(Range):
     default = 25
 
 
-class ExcludedTraps(OptionSet):
+class Traps(OptionList):
     """
-    Sets which traps will not appear in the item pool. 
-    Valid traps are:
-        - DK Mode Trap
-        - Small Jo Trap
-        - Small Characters Trap
-        - Slow Motion Trap
-        - Enemy Rockets Trap
-        - Perfect Darkness Trap
-        - Fast Animations Trap
-        - Skedar Trap
-        - N-Bomb Trap
-        - Cloak Trap
+    Sets which traps will appear in the item pool. 
+    
+    - DK Mode Trap: turns on DK Mode
+    - Small Jo Trap: turns the player small
+    - Small Characters Trap: turns everyone else small
+    - Slow Motion Trap: slows down the game
+    - Enemy Rockets Trap: gives enemies a Rocket Launcher
+    - Perfect Darkness Trap: turns the map dark
+    - Fast Animations Trap: makes enemies move fast
+    - Skedar Trap: spawns Skedars on the map
+    - N-Bomb Trap: spawns an N-Bomb on the player
+    - Cloak Trap: makes enemies cloaked
     Ex: ['DK Mode Trap', 'Slow Motion Trap', 'Skedar Trap']
     """
-    display_name = "Excluded Traps"
-    valid_keys = frozenset({
+    display_name = "Traps"
+    valid_keys = {
         "DK Mode Trap",
         "Small Jo Trap",
         "Small Characters Trap",
@@ -505,8 +494,19 @@ class ExcludedTraps(OptionSet):
         "Skedar Trap",
         "N-Bomb Trap",
         "Cloak Trap"
-    })
-    default = frozenset({})
+    }
+    default = [
+        "DK Mode Trap",
+        "Small Jo Trap",
+        "Small Characters Trap",
+        "Slow Motion Trap",
+        "Enemy Rockets Trap",
+        "Perfect Darkness Trap",
+        "Fast Animations Trap",
+        "Skedar Trap",
+        "N-Bomb Trap",
+        "Cloak Trap"
+    ]
 
 
 class DeathLink(Toggle):
@@ -557,7 +557,7 @@ class PerfectDarkOptions(PerGameCommonOptions):
     random_challenge_stages: RandomChallengeStages
     disable_blur: DisableBlur
     trap_chance: TrapChance
-    excluded_traps: ExcludedTraps
+    traps: Traps
     deathlink: DeathLink
 
 
@@ -601,7 +601,7 @@ option_groups = [
             RandomChallengeStages,
             DisableBlur,
             TrapChance,
-            ExcludedTraps,
+            Traps,
             DeathLink
         ],
     ),
