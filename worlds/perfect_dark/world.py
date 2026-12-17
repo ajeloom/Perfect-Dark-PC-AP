@@ -57,22 +57,7 @@ class PerfectDarkWorld(World):
         if self.multiworld.players == 1:
             self.options.starting_items.value = True
             self.options.holotraining.value = True
-
-            if not self.options.weapon_training and not self.options.pickupsanity and not self.options.glassanity:
-                if (not self.options.challenges
-                        or (self.options.challenges and self.options.challenge_logic.value == ChallengeLogic.option_strict)):
-                    self.options.weapon_training.value = True
-
-            if (self.options.goal.value == Goal.option_cheese_hunt
-                    and self.options.accessibility.value == Accessibility.option_minimal
-                    and not self.options.weapon_training):
-                self.options.weapon_training.value = True
-
-            if (self.options.mission_unlock_item.value == MissionUnlockItem.option_enabled_per_difficulty
-                    and self.options.npcs
-                    and len(self.options.difficulties.value) < 3
-                    and not self.options.weapon_training):
-                self.options.weapon_training.value = True
+            self.options.weapon_training.value = True
 
         # Set trap chance to 0 if every trap is excluded
         if len(self.options.excluded_traps.value) >= 10:
