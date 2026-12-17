@@ -281,7 +281,7 @@ class WeaponTraining(Toggle):
     """
     Adds the 96 firing range medals as checks.
     Recommend enabling this if you are doing a solo world.
-    If you are playing alone, this option is automatically enabled when there are not enough checks.
+    If you are playing alone, this option is automatically enabled.
     """
 
     display_name = "Weapon Training"
