@@ -216,48 +216,48 @@ ITEM_NAME_TO_ID = {
 	"Challenge 29": 186,
 	"Challenge 30": 187,
     "Progressive Weapon": 188,
-    "Cheat: Hurricane Fists": 189,
-    "Cheat: Cloaking Device": 190,
-    "Cheat: Invincible": 191,
-    "Cheat: All Guns in Solo": 192,
-    "Cheat: Unlimited Ammo": 193,
-    "Cheat: Unlimited Ammo, No Reloads": 194,
-    "Cheat: Slo-mo Single Player": 195,
-    "Cheat: DK Mode": 196,
-    "Cheat: Trent's Magnum": 197,
-    "Cheat: FarSight": 198,
-    "Cheat: Small Jo": 199,
-    "Cheat: Small Characters": 200,
-    "Cheat: Enemy Shields": 201,
-    "Cheat: Jo Shield": 202,
-    "Cheat: Super Shield": 203,
-    "Cheat: Classic Sight": 204,
-    "Cheat: Team Heads Only": 205,
-    "Cheat: Play as Elvis": 206,
-    "Cheat: Enemy Rockets": 207,
-    "Cheat: Unlimited Ammo - Laptop Sentry Gun": 208,
-    "Cheat: Marquis of Queensbury Rules": 209,
-    "Cheat: Perfect Darkness": 210,
-    "Cheat: Pugilist": 211,
-    "Cheat: Hotshot": 212,
-    "Cheat: Hit and Run": 213,
-    "Cheat: Alien": 214,
-    "Cheat: R-Tracker/Weapon Cache Locations": 215,
-    "Cheat: Rocket Launcher": 216,
-    "Cheat: Sniper Rifle": 217,
-    "Cheat: X-Ray Scanner": 218,
-    "Cheat: SuperDragon": 219,
-    "Cheat: Laptop Gun": 220,
-    "Cheat: Phoenix": 221,
-    "Cheat: Psychosis Gun": 222,
-    "Cheat: PP9i": 223,
-    "Cheat: CC13": 224,
-    "Cheat: KL01313": 225,
-    "Cheat: KF7 Special": 226,
-    "Cheat: ZZT (9mm)": 227,
-    "Cheat: DMC": 228,
-    "Cheat: AR53": 229,
-    "Cheat: RC-P45": 230,
+    "Hurricane Fists Cheat": 189,
+    "Cloaking Device Cheat": 190,
+    "Invincible Cheat": 191,
+    "All Guns in Solo Cheat": 192,
+    "Unlimited Ammo Cheat": 193,
+    "Unlimited Ammo, No Reloads Cheat": 194,
+    "Slo-mo Single Player Cheat": 195,
+    "DK Mode Cheat": 196,
+    "Trent's Magnum Cheat": 197,
+    "FarSight Cheat": 198,
+    "Small Jo Cheat": 199,
+    "Small Characters Cheat": 200,
+    "Enemy Shields Cheat": 201,
+    "Jo Shield Cheat": 202,
+    "Super Shield Cheat": 203,
+    "Classic Sight Cheat": 204,
+    "Team Heads Only Cheat": 205,
+    "Play as Elvis Cheat": 206,
+    "Enemy Rockets Cheat": 207,
+    "Unlimited Ammo - Laptop Sentry Gun Cheat": 208,
+    "Marquis of Queensbury Rules Cheat": 209,
+    "Perfect Darkness Cheat": 210,
+    "Pugilist Cheat": 211,
+    "Hotshot Cheat": 212,
+    "Hit and Run Cheat": 213,
+    "Alien Cheat": 214,
+    "R-Tracker/Weapon Cache Locations Cheat": 215,
+    "Rocket Launcher Cheat": 216,
+    "Sniper Rifle Cheat": 217,
+    "X-Ray Scanner Cheat": 218,
+    "SuperDragon Cheat": 219,
+    "Laptop Gun Cheat": 220,
+    "Phoenix Cheat": 221,
+    "Psychosis Gun Cheat": 222,
+    "PP9i Cheat": 223,
+    "CC13 Cheat": 224,
+    "KL01313 Cheat": 225,
+    "KF7 Special Cheat": 226,
+    "ZZT (9mm) Cheat": 227,
+    "DMC Cheat": 228,
+    "AR53 Cheat": 229,
+    "RC-P45 Cheat": 230,
     "dataDyne Master Key": 231,
     "G5 Building Master Key": 232,
     "Area 51 Master Key": 233,
@@ -503,48 +503,48 @@ DEFAULT_ITEM_CLASSIFICATIONS = {
 	"Challenge 29": ItemClassification.progression | ItemClassification.useful,
 	"Challenge 30": ItemClassification.progression | ItemClassification.useful,
     "Progressive Weapon": ItemClassification.progression,
-    "Cheat: DK Mode": ItemClassification.useful,
-    "Cheat: Small Jo": ItemClassification.filler,
-    "Cheat: Small Characters": ItemClassification.filler,
-    "Cheat: Team Heads Only": ItemClassification.filler,
-    "Cheat: Play as Elvis": ItemClassification.filler,
-    "Cheat: Slo-mo Single Player": ItemClassification.filler,
-    "Cheat: Invincible": ItemClassification.useful,
-    "Cheat: Cloaking Device": ItemClassification.useful,
-    "Cheat: Marquis of Queensbury Rules": ItemClassification.useful,
-    "Cheat: Jo Shield": ItemClassification.useful,
-    "Cheat: Super Shield": ItemClassification.useful,
-    "Cheat: Enemy Shields": ItemClassification.filler,
-    "Cheat: Enemy Rockets": ItemClassification.filler,
-    "Cheat: Perfect Darkness": ItemClassification.filler,
-    "Cheat: Rocket Launcher": ItemClassification.useful,
-    "Cheat: Sniper Rifle": ItemClassification.useful,
-    "Cheat: SuperDragon": ItemClassification.useful,
-    "Cheat: Laptop Gun": ItemClassification.useful,
-    "Cheat: Phoenix": ItemClassification.useful,
-    "Cheat: Psychosis Gun": ItemClassification.useful,
-    "Cheat: Trent's Magnum": ItemClassification.useful,
-    "Cheat: FarSight": ItemClassification.useful,
-    "Cheat: PP9i": ItemClassification.useful,
-    "Cheat: CC13": ItemClassification.useful,
-    "Cheat: KL01313": ItemClassification.useful,
-    "Cheat: KF7 Special": ItemClassification.useful,
-    "Cheat: ZZT (9mm)": ItemClassification.useful,
-    "Cheat: DMC": ItemClassification.useful,
-    "Cheat: AR53": ItemClassification.useful,
-    "Cheat: RC-P45": ItemClassification.useful,
-    "Cheat: Classic Sight": ItemClassification.filler,
-    "Cheat: Unlimited Ammo - Laptop Sentry Gun": ItemClassification.useful,
-    "Cheat: Hurricane Fists": ItemClassification.filler,
-    "Cheat: Unlimited Ammo": ItemClassification.useful,
-    "Cheat: Unlimited Ammo, No Reloads": ItemClassification.useful,
-    "Cheat: X-Ray Scanner": ItemClassification.useful,
-    "Cheat: R-Tracker/Weapon Cache Locations": ItemClassification.useful,
-    "Cheat: All Guns in Solo": ItemClassification.useful,
-    "Cheat: Pugilist": ItemClassification.filler,
-    "Cheat: Hotshot": ItemClassification.useful,
-    "Cheat: Hit and Run": ItemClassification.useful,
-    "Cheat: Alien": ItemClassification.useful,
+    "DK Mode Cheat": ItemClassification.useful,
+    "Small Jo Cheat": ItemClassification.filler,
+    "Small Characters Cheat": ItemClassification.filler,
+    "Team Heads Only Cheat": ItemClassification.filler,
+    "Play as Elvis Cheat": ItemClassification.filler,
+    "Slo-mo Single Player Cheat": ItemClassification.filler,
+    "Invincible Cheat": ItemClassification.useful,
+    "Cloaking Device Cheat": ItemClassification.useful,
+    "Marquis of Queensbury Rules Cheat": ItemClassification.useful,
+    "Jo Shield Cheat": ItemClassification.useful,
+    "Super Shield Cheat": ItemClassification.useful,
+    "Enemy Shields Cheat": ItemClassification.filler,
+    "Enemy Rockets Cheat": ItemClassification.filler,
+    "Perfect Darkness Cheat": ItemClassification.filler,
+    "Rocket Launcher Cheat": ItemClassification.useful,
+    "Sniper Rifle Cheat": ItemClassification.useful,
+    "SuperDragon Cheat": ItemClassification.useful,
+    "Laptop Gun Cheat": ItemClassification.useful,
+    "Phoenix Cheat": ItemClassification.useful,
+    "Psychosis Gun Cheat": ItemClassification.useful,
+    "Trent's Magnum Cheat": ItemClassification.useful,
+    "FarSight Cheat": ItemClassification.useful,
+    "PP9i Cheat": ItemClassification.useful,
+    "CC13 Cheat": ItemClassification.useful,
+    "KL01313 Cheat": ItemClassification.useful,
+    "KF7 Special Cheat": ItemClassification.useful,
+    "ZZT (9mm) Cheat": ItemClassification.useful,
+    "DMC Cheat": ItemClassification.useful,
+    "AR53 Cheat": ItemClassification.useful,
+    "RC-P45 Cheat": ItemClassification.useful,
+    "Classic Sight Cheat": ItemClassification.filler,
+    "Unlimited Ammo - Laptop Sentry Gun Cheat": ItemClassification.useful,
+    "Hurricane Fists Cheat": ItemClassification.filler,
+    "Unlimited Ammo Cheat": ItemClassification.useful,
+    "Unlimited Ammo, No Reloads Cheat": ItemClassification.useful,
+    "X-Ray Scanner Cheat": ItemClassification.useful,
+    "R-Tracker/Weapon Cache Locations Cheat": ItemClassification.useful,
+    "All Guns in Solo Cheat": ItemClassification.useful,
+    "Pugilist Cheat": ItemClassification.filler,
+    "Hotshot Cheat": ItemClassification.useful,
+    "Hit and Run Cheat": ItemClassification.useful,
+    "Alien Cheat": ItemClassification.useful,
     "dataDyne Master Key": ItemClassification.progression | ItemClassification.useful,
     "G5 Building Master Key": ItemClassification.progression | ItemClassification.useful,
     "Area 51 Master Key": ItemClassification.progression | ItemClassification.useful,
@@ -911,48 +911,48 @@ def create_all_items(world:PerfectDarkWorld) -> None:
 
     # Cheats
     if world.options.include_cheats_in_item_pool:
-        itempool.append(world.create_item("Cheat: DK Mode"))
-        itempool.append(world.create_item("Cheat: Small Jo"))
-        itempool.append(world.create_item("Cheat: Small Characters"))
-        itempool.append(world.create_item("Cheat: Team Heads Only"))
-        itempool.append(world.create_item("Cheat: Play as Elvis"))
-        itempool.append(world.create_item("Cheat: Slo-mo Single Player"))
-        itempool.append(world.create_item("Cheat: Invincible"))
-        itempool.append(world.create_item("Cheat: Cloaking Device"))
-        itempool.append(world.create_item("Cheat: Marquis of Queensbury Rules"))
-        itempool.append(world.create_item("Cheat: Jo Shield"))
-        itempool.append(world.create_item("Cheat: Super Shield"))
-        itempool.append(world.create_item("Cheat: Enemy Shields"))
-        itempool.append(world.create_item("Cheat: Enemy Rockets"))
-        itempool.append(world.create_item("Cheat: Perfect Darkness"))
-        itempool.append(world.create_item("Cheat: Rocket Launcher"))
-        itempool.append(world.create_item("Cheat: Sniper Rifle"))
-        itempool.append(world.create_item("Cheat: SuperDragon"))
-        itempool.append(world.create_item("Cheat: Laptop Gun"))
-        itempool.append(world.create_item("Cheat: Phoenix"))
-        itempool.append(world.create_item("Cheat: Psychosis Gun"))
-        itempool.append(world.create_item("Cheat: Trent's Magnum"))
-        itempool.append(world.create_item("Cheat: FarSight"))
-        itempool.append(world.create_item("Cheat: PP9i"))
-        itempool.append(world.create_item("Cheat: CC13"))
-        itempool.append(world.create_item("Cheat: KL01313"))
-        itempool.append(world.create_item("Cheat: KF7 Special"))
-        itempool.append(world.create_item("Cheat: ZZT (9mm)"))
-        itempool.append(world.create_item("Cheat: DMC"))
-        itempool.append(world.create_item("Cheat: AR53"))
-        itempool.append(world.create_item("Cheat: RC-P45"))
-        itempool.append(world.create_item("Cheat: Classic Sight"))
-        itempool.append(world.create_item("Cheat: Unlimited Ammo - Laptop Sentry Gun"))
-        itempool.append(world.create_item("Cheat: Hurricane Fists"))
-        itempool.append(world.create_item("Cheat: Unlimited Ammo"))
-        itempool.append(world.create_item("Cheat: Unlimited Ammo, No Reloads"))
-        itempool.append(world.create_item("Cheat: X-Ray Scanner"))
-        itempool.append(world.create_item("Cheat: R-Tracker/Weapon Cache Locations"))
-        itempool.append(world.create_item("Cheat: All Guns in Solo"))
-        itempool.append(world.create_item("Cheat: Pugilist"))
-        itempool.append(world.create_item("Cheat: Hotshot"))
-        itempool.append(world.create_item("Cheat: Hit and Run"))
-        itempool.append(world.create_item("Cheat: Alien"))
+        itempool.append(world.create_item("DK Mode Cheat"))
+        itempool.append(world.create_item("Small Jo Cheat"))
+        itempool.append(world.create_item("Small Characters Cheat"))
+        itempool.append(world.create_item("Team Heads Only Cheat"))
+        itempool.append(world.create_item("Play as Elvis Cheat"))
+        itempool.append(world.create_item("Slo-mo Single Player Cheat"))
+        itempool.append(world.create_item("Invincible Cheat"))
+        itempool.append(world.create_item("Cloaking Device Cheat"))
+        itempool.append(world.create_item("Marquis of Queensbury Rules Cheat"))
+        itempool.append(world.create_item("Jo Shield Cheat"))
+        itempool.append(world.create_item("Super Shield Cheat"))
+        itempool.append(world.create_item("Enemy Shields Cheat"))
+        itempool.append(world.create_item("Enemy Rockets Cheat"))
+        itempool.append(world.create_item("Perfect Darkness Cheat"))
+        itempool.append(world.create_item("Rocket Launcher Cheat"))
+        itempool.append(world.create_item("Sniper Rifle Cheat"))
+        itempool.append(world.create_item("SuperDragon Cheat"))
+        itempool.append(world.create_item("Laptop Gun Cheat"))
+        itempool.append(world.create_item("Phoenix Cheat"))
+        itempool.append(world.create_item("Psychosis Gun Cheat"))
+        itempool.append(world.create_item("Trent's Magnum Cheat"))
+        itempool.append(world.create_item("FarSight Cheat"))
+        itempool.append(world.create_item("PP9i Cheat"))
+        itempool.append(world.create_item("CC13 Cheat"))
+        itempool.append(world.create_item("KL01313 Cheat"))
+        itempool.append(world.create_item("KF7 Special Cheat"))
+        itempool.append(world.create_item("ZZT (9mm) Cheat"))
+        itempool.append(world.create_item("DMC Cheat"))
+        itempool.append(world.create_item("AR53 Cheat"))
+        itempool.append(world.create_item("RC-P45 Cheat"))
+        itempool.append(world.create_item("Classic Sight Cheat"))
+        itempool.append(world.create_item("Unlimited Ammo - Laptop Sentry Gun Cheat"))
+        itempool.append(world.create_item("Hurricane Fists Cheat"))
+        itempool.append(world.create_item("Unlimited Ammo Cheat"))
+        itempool.append(world.create_item("Unlimited Ammo, No Reloads Cheat"))
+        itempool.append(world.create_item("X-Ray Scanner Cheat"))
+        itempool.append(world.create_item("R-Tracker/Weapon Cache Locations Cheat"))
+        itempool.append(world.create_item("All Guns in Solo Cheat"))
+        itempool.append(world.create_item("Pugilist Cheat"))
+        itempool.append(world.create_item("Hotshot Cheat"))
+        itempool.append(world.create_item("Hit and Run Cheat"))
+        itempool.append(world.create_item("Alien Cheat"))
 
     # Missions 
     if world.options.mission_unlock_item.value >= MissionUnlockItem.option_enabled:
