@@ -3618,6 +3618,11 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
         "Attack Ship (Perfect Agent): De Vries' Necklace": HAS_ATTACK_SHIP_PF_AGENT
                                                            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
                                                            & HAS_DD_KEYS,
+
+        "Mr. Blonde's Revenge (Perfect Agent): double Falcon 2 (from dataDyne Captain)": HAS_MBR_PF_AGENT
+                                                                                         & has_falcon2
+                                                                                         & complete_mbr_weapons
+                                                                                         & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True),
     }
 
     # Glassanity Rules

@@ -724,6 +724,7 @@ LOCATION_NAME_TO_ID = {
     "Skedar Ruins (Agent): Shield (behind the fallen pillar)": 34337,
     "Mr. Blonde's Revenge (Agent/Special): 3F Shield": 36010,
     "Mr. Blonde's Revenge: 1F double CMP150 (from guard near bottom elevator)": 36015,
+    "Mr. Blonde's Revenge (Perfect Agent): double Falcon 2 (from dataDyne Captain)": 36033,
     "Mr. Blonde's Revenge: 2F Laptop Gun": 36466,
     "Mr. Blonde's Revenge: 2F Falcon 2 (on right)": 36468,
     "Mr. Blonde's Revenge: 2F Falcon 2 (on left)": 36469,
@@ -2120,6 +2121,8 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             villa_locations_list.append("Carrington Villa (Perfect Agent): Sniper Rifle (in the bathroom)")
 
             attackship_locations_list.append("Attack Ship (Perfect Agent): De Vries' Necklace")
+
+            mbr_locations_list.append("Mr. Blonde's Revenge (Perfect Agent): double Falcon 2 (from dataDyne Captain)")
 
 
         if world.options.mission_logic.value == MissionLogic.option_perfect:
