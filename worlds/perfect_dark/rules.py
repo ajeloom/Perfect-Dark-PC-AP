@@ -44,89 +44,89 @@ HAS_AFO_EXTRA_KEYS = HasAny("Air Force One Left Room Key Card", "Air Force One R
 HAS_AFO_LEFT_KEY = HasAny("Air Force One Left Room Key Card", "Air Force One Master Key")
 HAS_AFO_RIGHT_KEY = HasAny("Air Force One Right Room Key Card", "Air Force One Master Key")
 
-HAS_DEFECTION_AGENT = has_agent & HasAny("dD Defection - Agent", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DEFECTION_SP_AGENT = has_special_agent & HasAny("dD Defection - Special Agent", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DEFECTION_PF_AGENT = has_perfect_agent & HasAny("dD Defection - Perfect Agent", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEFECTION_AGENT = has_agent & HasAny("dD Defection (Agent)", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEFECTION_SP_AGENT = has_special_agent & HasAny("dD Defection (Special Agent)", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEFECTION_PF_AGENT = has_perfect_agent & HasAny("dD Defection (Perfect Agent)", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_INVESTIGATION_AGENT = has_agent & HasAny("dD Investigation - Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_INVESTIGATION_SP_AGENT = has_special_agent & HasAny("dD Investigation - Special Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_INVESTIGATION_PF_AGENT = has_perfect_agent & HasAny("dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_INVESTIGATION_AGENT = has_agent & HasAny("dD Investigation (Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_INVESTIGATION_SP_AGENT = has_special_agent & HasAny("dD Investigation (Special Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_INVESTIGATION_PF_AGENT = has_perfect_agent & HasAny("dD Investigation (Perfect Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_EXTRACTION_AGENT = has_agent & HasAny("dD Extraction - Agent", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_EXTRACTION_SP_AGENT = has_special_agent & HasAny("dD Extraction - Special Agent", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_EXTRACTION_PF_AGENT = has_perfect_agent & HasAny("dD Extraction - Perfect Agent", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_EXTRACTION_AGENT = has_agent & HasAny("dD Extraction (Agent)", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_EXTRACTION_SP_AGENT = has_special_agent & HasAny("dD Extraction (Special Agent)", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_EXTRACTION_PF_AGENT = has_perfect_agent & HasAny("dD Extraction (Perfect Agent)", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_VILLA_AGENT = has_agent & HasAny("Carrington Villa - Agent", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_VILLA_SP_AGENT = has_special_agent & HasAny("Carrington Villa - Special Agent", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_VILLA_PF_AGENT = has_perfect_agent & HasAny("Carrington Villa - Perfect Agent", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_VILLA_AGENT = has_agent & HasAny("Carrington Villa (Agent)", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_VILLA_SP_AGENT = has_special_agent & HasAny("Carrington Villa (Special Agent)", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_VILLA_PF_AGENT = has_perfect_agent & HasAny("Carrington Villa (Perfect Agent)", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_CHICAGO_AGENT = has_agent & HasAny("Chicago - Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_CHICAGO_SP_AGENT = has_special_agent & HasAny("Chicago - Special Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_CHICAGO_PF_AGENT = has_perfect_agent & HasAny("Chicago - Perfect Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_CHICAGO_AGENT = has_agent & HasAny("Chicago (Agent)", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_CHICAGO_SP_AGENT = has_special_agent & HasAny("Chicago (Special Agent)", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_CHICAGO_PF_AGENT = has_perfect_agent & HasAny("Chicago (Perfect Agent)", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_G5_AGENT = has_agent & HasAny("G5 Building - Agent", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_G5_SP_AGENT = has_special_agent & HasAny("G5 Building - Special Agent", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_G5_PF_AGENT = has_perfect_agent & HasAny("G5 Building - Perfect Agent", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_G5_AGENT = has_agent & HasAny("G5 Building (Agent)", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_G5_SP_AGENT = has_special_agent & HasAny("G5 Building (Special Agent)", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_G5_PF_AGENT = has_perfect_agent & HasAny("G5 Building (Perfect Agent)", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_INFILTRATION_AGENT = has_agent & HasAny("A51 Infiltration - Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_INFILTRATION_SP_AGENT = has_special_agent & HasAny("A51 Infiltration - Special Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_INFILTRATION_PF_AGENT = has_perfect_agent & HasAny("A51 Infiltration - Perfect Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_INFILTRATION_AGENT = has_agent & HasAny("A51 Infiltration (Agent)", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_INFILTRATION_SP_AGENT = has_special_agent & HasAny("A51 Infiltration (Special Agent)", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_INFILTRATION_PF_AGENT = has_perfect_agent & HasAny("A51 Infiltration (Perfect Agent)", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_RESCUE_AGENT = has_agent & HasAny("A51 Rescue - Agent", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_RESCUE_SP_AGENT = has_special_agent & HasAny("A51 Rescue - Special Agent", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_RESCUE_PF_AGENT = has_perfect_agent & HasAny("A51 Rescue - Perfect Agent", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_RESCUE_AGENT = has_agent & HasAny("A51 Rescue (Agent)", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_RESCUE_SP_AGENT = has_special_agent & HasAny("A51 Rescue (Special Agent)", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_RESCUE_PF_AGENT = has_perfect_agent & HasAny("A51 Rescue (Perfect Agent)", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_ESCAPE_AGENT = has_agent & HasAny("A51 Escape - Agent", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_ESCAPE_SP_AGENT = has_special_agent & HasAny("A51 Escape - Special Agent", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_ESCAPE_PF_AGENT = has_perfect_agent & HasAny("A51 Escape - Perfect Agent", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_ESCAPE_AGENT = has_agent & HasAny("A51 Escape (Agent)", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_ESCAPE_SP_AGENT = has_special_agent & HasAny("A51 Escape (Special Agent)", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_ESCAPE_PF_AGENT = has_perfect_agent & HasAny("A51 Escape (Perfect Agent)", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_AIR_BASE_AGENT = has_agent & HasAny("Air Base - Agent", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_AIR_BASE_SP_AGENT = has_special_agent & HasAny("Air Base - Special Agent", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_AIR_BASE_PF_AGENT = has_perfect_agent & HasAny("Air Base - Perfect Agent", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_AIR_BASE_AGENT = has_agent & HasAny("Air Base (Agent)", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_AIR_BASE_SP_AGENT = has_special_agent & HasAny("Air Base (Special Agent)", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_AIR_BASE_PF_AGENT = has_perfect_agent & HasAny("Air Base (Perfect Agent)", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_AFO_AGENT = has_agent & HasAny("Air Force One - Agent", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_AFO_SP_AGENT = has_special_agent & HasAny("Air Force One - Special Agent", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_AFO_PF_AGENT = has_perfect_agent & HasAny("Air Force One - Perfect Agent", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_AFO_AGENT = has_agent & HasAny("Air Force One (Agent)", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_AFO_SP_AGENT = has_special_agent & HasAny("Air Force One (Special Agent)", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_AFO_PF_AGENT = has_perfect_agent & HasAny("Air Force One (Perfect Agent)", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_CRASH_SITE_AGENT = has_agent & HasAny("Crash Site - Agent", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_CRASH_SITE_SP_AGENT = has_special_agent & HasAny("Crash Site - Special Agent", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_CRASH_SITE_PF_AGENT = has_perfect_agent & HasAny("Crash Site - Perfect Agent", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_CRASH_SITE_AGENT = has_agent & HasAny("Crash Site (Agent)", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_CRASH_SITE_SP_AGENT = has_special_agent & HasAny("Crash Site (Special Agent)", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_CRASH_SITE_PF_AGENT = has_perfect_agent & HasAny("Crash Site (Perfect Agent)", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_PELAGIC_AGENT = has_agent & HasAny("Pelagic II - Agent", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_PELAGIC_SP_AGENT = has_special_agent & HasAny("Pelagic II - Special Agent", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_PELAGIC_PF_AGENT = has_perfect_agent & HasAny("Pelagic II - Perfect Agent", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_PELAGIC_AGENT = has_agent & HasAny("Pelagic II (Agent)", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_PELAGIC_SP_AGENT = has_special_agent & HasAny("Pelagic II (Special Agent)", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_PELAGIC_PF_AGENT = has_perfect_agent & HasAny("Pelagic II (Perfect Agent)", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_DEEP_SEA_AGENT = has_agent & HasAny("Deep Sea - Agent", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DEEP_SEA_SP_AGENT = has_special_agent & HasAny("Deep Sea - Special Agent", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DEEP_SEA_PF_AGENT = has_perfect_agent & HasAny("Deep Sea - Perfect Agent", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEEP_SEA_AGENT = has_agent & HasAny("Deep Sea (Agent)", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEEP_SEA_SP_AGENT = has_special_agent & HasAny("Deep Sea (Special Agent)", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEEP_SEA_PF_AGENT = has_perfect_agent & HasAny("Deep Sea (Perfect Agent)", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_DEFENSE_AGENT = has_agent & HasAny("CI Defense - Agent", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DEFENSE_SP_AGENT = has_special_agent & HasAny("CI Defense - Special Agent", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DEFENSE_PF_AGENT = has_perfect_agent & HasAny("CI Defense - Perfect Agent", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEFENSE_AGENT = has_agent & HasAny("CI Defense (Agent)", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEFENSE_SP_AGENT = has_special_agent & HasAny("CI Defense (Special Agent)", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DEFENSE_PF_AGENT = has_perfect_agent & HasAny("CI Defense (Perfect Agent)", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_ATTACK_SHIP_AGENT = has_agent & HasAny("Attack Ship - Agent", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_ATTACK_SHIP_SP_AGENT = has_special_agent & HasAny("Attack Ship - Special Agent", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_ATTACK_SHIP_PF_AGENT = has_perfect_agent & HasAny("Attack Ship - Perfect Agent", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_ATTACK_SHIP_AGENT = has_agent & HasAny("Attack Ship (Agent)", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_ATTACK_SHIP_SP_AGENT = has_special_agent & HasAny("Attack Ship (Special Agent)", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_ATTACK_SHIP_PF_AGENT = has_perfect_agent & HasAny("Attack Ship (Perfect Agent)", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_SKEDAR_RUINS_AGENT = has_agent & HasAny("Skedar Ruins - Agent", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_SKEDAR_RUINS_SP_AGENT = has_special_agent & HasAny("Skedar Ruins - Special Agent", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_SKEDAR_RUINS_PF_AGENT = has_perfect_agent & HasAny("Skedar Ruins - Perfect Agent", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_SKEDAR_RUINS_AGENT = has_agent & HasAny("Skedar Ruins (Agent)", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_SKEDAR_RUINS_SP_AGENT = has_special_agent & HasAny("Skedar Ruins (Special Agent)", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_SKEDAR_RUINS_PF_AGENT = has_perfect_agent & HasAny("Skedar Ruins (Perfect Agent)", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_MBR_AGENT = has_agent & HasAny("Mr. Blonde's Revenge - Agent", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_MBR_SP_AGENT = has_special_agent & HasAny("Mr. Blonde's Revenge - Special Agent", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_MBR_PF_AGENT = has_perfect_agent & HasAny("Mr. Blonde's Revenge - Perfect Agent", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_MBR_AGENT = has_agent & HasAny("Mr. Blonde's Revenge (Agent)", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_MBR_SP_AGENT = has_special_agent & HasAny("Mr. Blonde's Revenge (Special Agent)", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_MBR_PF_AGENT = has_perfect_agent & HasAny("Mr. Blonde's Revenge (Perfect Agent)", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_MAIAN_SOS_AGENT = has_agent & HasAny("Maian SOS - Agent", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_MAIAN_SOS_SP_AGENT = has_special_agent & HasAny("Maian SOS - Special Agent", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_MAIAN_SOS_PF_AGENT = has_perfect_agent & HasAny("Maian SOS - Perfect Agent", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_MAIAN_SOS_AGENT = has_agent & HasAny("Maian SOS (Agent)", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_MAIAN_SOS_SP_AGENT = has_special_agent & HasAny("Maian SOS (Special Agent)", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_MAIAN_SOS_PF_AGENT = has_perfect_agent & HasAny("Maian SOS (Perfect Agent)", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_WAR_AGENT = has_agent & HasAny("WAR! - Agent", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_WAR_SP_AGENT = has_special_agent & HasAny("WAR! - Special Agent", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_WAR_PF_AGENT = has_perfect_agent & HasAny("WAR! - Perfect Agent", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_WAR_AGENT = has_agent & HasAny("WAR! (Agent)", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_WAR_SP_AGENT = has_special_agent & HasAny("WAR! (Special Agent)", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_WAR_PF_AGENT = has_perfect_agent & HasAny("WAR! (Perfect Agent)", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
 
-HAS_DUEL_AGENT = has_agent & HasAny("The Duel - Agent", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DUEL_SP_AGENT = has_special_agent & HasAny("The Duel - Special Agent", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
-HAS_DUEL_PF_AGENT = has_perfect_agent & HasAny("The Duel - Perfect Agent", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DUEL_AGENT = has_agent & HasAny("The Duel (Agent)", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DUEL_SP_AGENT = has_special_agent & HasAny("The Duel (Special Agent)", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
+HAS_DUEL_PF_AGENT = has_perfect_agent & HasAny("The Duel (Perfect Agent)", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
 
 normal_weapon_filter = OptionFilter(WeaponProgression, WeaponProgression.option_normal)
 all_guns_filter = OptionFilter(WeaponProgression, WeaponProgression.option_all_guns)
@@ -341,27 +341,27 @@ HAS_WEAPON_TYPES_FOR_HARD_MISSION = (Has("Progressive SMG", count=5)
                                     & Has("Progressive Rifle", count=3)
                                     & Has("Progressive Other Weapon", count=7))
 
-has_defection = HasAny("dD Defection - Agent", "dD Defection - Special Agent", "dD Defection - Perfect Agent", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_investigation = HasAny("dD Investigation - Agent", "dD Investigation - Special Agent", "dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_extraction = HasAny("dD Extraction - Agent", "dD Extraction - Special Agent", "dD Extraction - Perfect Agent", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_villa = HasAny("Carrington Villa - Agent", "Carrington Villa - Special Agent", "Carrington Villa - Perfect Agent", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_chicago = HasAny("Chicago - Agent", "Chicago - Special Agent", "Chicago - Perfect Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_g5 = HasAny("G5 Building - Agent", "G5 Building - Special Agent", "G5 Building - Perfect Agent", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_infiltration = HasAny("A51 Infiltration - Agent", "A51 Infiltration - Special Agent", "A51 Infiltration - Perfect Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_rescue = HasAny("A51 Rescue - Agent", "A51 Rescue - Special Agent", "A51 Rescue - Perfect Agent", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_escape = HasAny("A51 Escape - Agent", "A51 Escape - Special Agent", "A51 Escape - Perfect Agent", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_air_base = HasAny("Air Base - Agent", "Air Base - Special Agent", "Air Base - Perfect Agent", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_air_force_one = HasAny("Air Force One - Agent", "Air Force One - Special Agent", "Air Force One - Perfect Agent", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_crash_site = HasAny("Crash Site - Agent", "Crash Site - Special Agent", "Crash Site - Perfect Agent", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_pelagic = HasAny("Pelagic II - Agent", "Pelagic II - Special Agent", "Pelagic II - Perfect Agent", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_deep_sea = HasAny("Deep Sea - Agent", "Deep Sea - Special Agent", "Deep Sea - Perfect Agent", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_defense = HasAny("CI Defense - Agent", "CI Defense - Special Agent", "CI Defense - Perfect Agent", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_attack_ship = HasAny("Attack Ship - Agent", "Attack Ship - Special Agent", "Attack Ship - Perfect Agent", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_skedar_ruins = HasAny("Skedar Ruins - Agent", "Skedar Ruins - Special Agent", "Skedar Ruins - Perfect Agent", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_mbr = HasAny("Mr. Blonde's Revenge - Agent", "Mr. Blonde's Revenge - Special Agent", "Mr. Blonde's Revenge - Perfect Agent", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_maian_sos = HasAny("Maian SOS - Agent", "Maian SOS - Special Agent", "Maian SOS - Perfect Agent", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_war = HasAny("WAR! - Agent", "WAR! - Special Agent", "WAR! - Perfect Agent", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
-has_duel = HasAny("The Duel - Agent", "The Duel - Special Agent", "The Duel - Perfect Agent", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_defection = HasAny("dD Defection (Agent)", "dD Defection (Special Agent)", "dD Defection (Perfect Agent)", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_investigation = HasAny("dD Investigation (Agent)", "dD Investigation (Special Agent)", "dD Investigation (Perfect Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_extraction = HasAny("dD Extraction (Agent)", "dD Extraction (Special Agent)", "dD Extraction (Perfect Agent)", "dD Extraction", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_villa = HasAny("Carrington Villa (Agent)", "Carrington Villa (Special Agent)", "Carrington Villa (Perfect Agent)", "Carrington Villa", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_chicago = HasAny("Chicago (Agent)", "Chicago (Special Agent)", "Chicago (Perfect Agent)", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_g5 = HasAny("G5 Building (Agent)", "G5 Building (Special Agent)", "G5 Building (Perfect Agent)", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_infiltration = HasAny("A51 Infiltration (Agent)", "A51 Infiltration (Special Agent)", "A51 Infiltration (Perfect Agent)", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_rescue = HasAny("A51 Rescue (Agent)", "A51 Rescue (Special Agent)", "A51 Rescue (Perfect Agent)", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_escape = HasAny("A51 Escape (Agent)", "A51 Escape (Special Agent)", "A51 Escape (Perfect Agent)", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_air_base = HasAny("Air Base (Agent)", "Air Base (Special Agent)", "Air Base (Perfect Agent)", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_air_force_one = HasAny("Air Force One (Agent)", "Air Force One (Special Agent)", "Air Force One (Perfect Agent)", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_crash_site = HasAny("Crash Site (Agent)", "Crash Site (Special Agent)", "Crash Site (Perfect Agent)", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_pelagic = HasAny("Pelagic II (Agent)", "Pelagic II (Special Agent)", "Pelagic II (Perfect Agent)", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_deep_sea = HasAny("Deep Sea (Agent)", "Deep Sea (Special Agent)", "Deep Sea (Perfect Agent)", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_defense = HasAny("CI Defense (Agent)", "CI Defense (Special Agent)", "CI Defense (Perfect Agent)", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_attack_ship = HasAny("Attack Ship (Agent)", "Attack Ship (Special Agent)", "Attack Ship (Perfect Agent)", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_skedar_ruins = HasAny("Skedar Ruins (Agent)", "Skedar Ruins (Special Agent)", "Skedar Ruins (Perfect Agent)", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_mbr = HasAny("Mr. Blonde's Revenge (Agent)", "Mr. Blonde's Revenge (Special Agent)", "Mr. Blonde's Revenge (Perfect Agent)", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_maian_sos = HasAny("Maian SOS (Agent)", "Maian SOS (Special Agent)", "Maian SOS (Perfect Agent)", "Maian SOS", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_war = HasAny("WAR! (Agent)", "WAR! (Special Agent)", "WAR! (Perfect Agent)", "WAR!", options=[mission_item_pool_filter], filtered_resolution=True) 
+has_duel = HasAny("The Duel (Agent)", "The Duel (Special Agent)", "The Duel (Perfect Agent)", "The Duel", options=[mission_item_pool_filter], filtered_resolution=True) 
 
 has_falcon2 = (Has("Falcon 2")
               | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Falcon 2"])
@@ -507,69 +507,69 @@ def set_all_rules(world: PerfectDarkWorld) -> None:
         completable_missions = 0
 
         mission_locations = [
-            "Complete: dD Defection - Agent",
-            "Complete: dD Defection - Special Agent",
-            "Complete: dD Defection - Perfect Agent",
-            "Complete: dD Investigation - Agent",
-            "Complete: dD Investigation - Special Agent",
-            "Complete: dD Investigation - Perfect Agent",
-            "Complete: dD Extraction - Agent",
-            "Complete: dD Extraction - Special Agent",
-            "Complete: dD Extraction - Perfect Agent",
-            "Complete: Carrington Villa - Agent",
-            "Complete: Carrington Villa - Special Agent",
-            "Complete: Carrington Villa - Perfect Agent",
-            "Complete: Chicago - Agent",
-            "Complete: Chicago - Special Agent",
-            "Complete: Chicago - Perfect Agent",
-            "Complete: G5 Building - Agent",
-            "Complete: G5 Building - Special Agent",
-            "Complete: G5 Building - Perfect Agent",
-            "Complete: A51 Infiltration - Agent",
-            "Complete: A51 Infiltration - Special Agent",
-            "Complete: A51 Infiltration - Perfect Agent",
-            "Complete: A51 Rescue - Agent",
-            "Complete: A51 Rescue - Special Agent",
-            "Complete: A51 Rescue - Perfect Agent",
-            "Complete: A51 Escape - Agent",
-            "Complete: A51 Escape - Special Agent",
-            "Complete: A51 Escape - Perfect Agent",
-            "Complete: Air Base - Agent",
-            "Complete: Air Base - Special Agent",
-            "Complete: Air Base - Perfect Agent",
-            "Complete: Air Force One - Agent",
-            "Complete: Air Force One - Special Agent",
-            "Complete: Air Force One - Perfect Agent",
-            "Complete: Crash Site - Agent",
-            "Complete: Crash Site - Special Agent",
-            "Complete: Crash Site - Perfect Agent",
-            "Complete: Pelagic II - Agent",
-            "Complete: Pelagic II - Special Agent",
-            "Complete: Pelagic II - Perfect Agent",
-            "Complete: Deep Sea - Agent",
-            "Complete: Deep Sea - Special Agent",
-            "Complete: Deep Sea - Perfect Agent",
-            "Complete: CI Defense - Agent",
-            "Complete: CI Defense - Special Agent",
-            "Complete: CI Defense - Perfect Agent",
-            "Complete: Attack Ship - Agent",
-            "Complete: Attack Ship - Special Agent",
-            "Complete: Attack Ship - Perfect Agent",
-            # "Complete: Skedar Ruins - Agent",
-            # "Complete: Skedar Ruins - Special Agent",
-            # "Complete: Skedar Ruins - Perfect Agent",
-            "Complete: Mr. Blonde's Revenge - Agent",
-            "Complete: Mr. Blonde's Revenge - Special Agent",
-            "Complete: Mr. Blonde's Revenge - Perfect Agent",
-            "Complete: Maian SOS - Agent",
-            "Complete: Maian SOS - Special Agent",
-            "Complete: Maian SOS - Perfect Agent",
-            "Complete: WAR! - Agent",
-            "Complete: WAR! - Special Agent",
-            "Complete: WAR! - Perfect Agent",
-            "Complete: The Duel - Agent",
-            "Complete: The Duel - Special Agent",
-            "Complete: The Duel - Perfect Agent",
+            "Complete: dD Defection (Agent)",
+            "Complete: dD Defection (Special Agent)",
+            "Complete: dD Defection (Perfect Agent)",
+            "Complete: dD Investigation (Agent)",
+            "Complete: dD Investigation (Special Agent)",
+            "Complete: dD Investigation (Perfect Agent)",
+            "Complete: dD Extraction (Agent)",
+            "Complete: dD Extraction (Special Agent)",
+            "Complete: dD Extraction (Perfect Agent)",
+            "Complete: Carrington Villa (Agent)",
+            "Complete: Carrington Villa (Special Agent)",
+            "Complete: Carrington Villa (Perfect Agent)",
+            "Complete: Chicago (Agent)",
+            "Complete: Chicago (Special Agent)",
+            "Complete: Chicago (Perfect Agent)",
+            "Complete: G5 Building (Agent)",
+            "Complete: G5 Building (Special Agent)",
+            "Complete: G5 Building (Perfect Agent)",
+            "Complete: A51 Infiltration (Agent)",
+            "Complete: A51 Infiltration (Special Agent)",
+            "Complete: A51 Infiltration (Perfect Agent)",
+            "Complete: A51 Rescue (Agent)",
+            "Complete: A51 Rescue (Special Agent)",
+            "Complete: A51 Rescue (Perfect Agent)",
+            "Complete: A51 Escape (Agent)",
+            "Complete: A51 Escape (Special Agent)",
+            "Complete: A51 Escape (Perfect Agent)",
+            "Complete: Air Base (Agent)",
+            "Complete: Air Base (Special Agent)",
+            "Complete: Air Base (Perfect Agent)",
+            "Complete: Air Force One (Agent)",
+            "Complete: Air Force One (Special Agent)",
+            "Complete: Air Force One (Perfect Agent)",
+            "Complete: Crash Site (Agent)",
+            "Complete: Crash Site (Special Agent)",
+            "Complete: Crash Site (Perfect Agent)",
+            "Complete: Pelagic II (Agent)",
+            "Complete: Pelagic II (Special Agent)",
+            "Complete: Pelagic II (Perfect Agent)",
+            "Complete: Deep Sea (Agent)",
+            "Complete: Deep Sea (Special Agent)",
+            "Complete: Deep Sea (Perfect Agent)",
+            "Complete: CI Defense (Agent)",
+            "Complete: CI Defense (Special Agent)",
+            "Complete: CI Defense (Perfect Agent)",
+            "Complete: Attack Ship (Agent)",
+            "Complete: Attack Ship (Special Agent)",
+            "Complete: Attack Ship (Perfect Agent)",
+            # "Complete: Skedar Ruins (Agent)",
+            # "Complete: Skedar Ruins (Special Agent)",
+            # "Complete: Skedar Ruins (Perfect Agent)",
+            "Complete: Mr. Blonde's Revenge (Agent)",
+            "Complete: Mr. Blonde's Revenge (Special Agent)",
+            "Complete: Mr. Blonde's Revenge (Perfect Agent)",
+            "Complete: Maian SOS (Agent)",
+            "Complete: Maian SOS (Special Agent)",
+            "Complete: Maian SOS (Perfect Agent)",
+            "Complete: WAR! (Agent)",
+            "Complete: WAR! (Special Agent)",
+            "Complete: WAR! (Perfect Agent)",
+            "Complete: The Duel (Agent)",
+            "Complete: The Duel (Special Agent)",
+            "Complete: The Duel (Perfect Agent)",
         ]
 
         for location in world.multiworld.get_locations(world.player):
@@ -1046,1722 +1046,2010 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
     agent_rules = {
         # Stage 1 - Defection
-        "dD Defection - Agent Objective 1": HAS_DEFECTION_AGENT
-                                            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                            & (complete_defection_weapons
-                                            | perfect_logic),
+        "dD Defection (Agent): Gain entrance to laboratory": 
+            HAS_DEFECTION_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & (complete_defection_weapons
+            | perfect_logic),
 
-        "Complete: dD Defection - Agent": HAS_DEFECTION_AGENT
-                                          & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                          & (complete_defection_weapons
-                                          | perfect_logic),
+        "Complete: dD Defection (Agent)": 
+            HAS_DEFECTION_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & (complete_defection_weapons
+            | perfect_logic),
 
 
         # Stage 2 - Investigation
-        "dD Investigation - Agent Objective 1": HAS_INVESTIGATION_AGENT
-                                                & Has("CamSpy")
-                                                & has_investigation_weapon,
+        "dD Investigation (Agent): Holograph radioactive isotope": 
+            HAS_INVESTIGATION_AGENT
+            & Has("CamSpy")
+            & has_investigation_weapon,
 
-        "dD Investigation - Agent Objective 2": HAS_INVESTIGATION_AGENT
-                                                & HasAll("CamSpy", "Data Uplink")
-                                                & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                & complete_investigation_weapons,
+        "dD Investigation (Agent): Locate Dr. Caroll": 
+            HAS_INVESTIGATION_AGENT
+            & HasAll("CamSpy", "Data Uplink")
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_investigation_weapons,
 
-        "Complete: dD Investigation - Agent": HAS_INVESTIGATION_AGENT
-                                              & HasAll("CamSpy", "Data Uplink")
-                                              & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                              & complete_investigation_weapons,
+        "Complete: dD Investigation (Agent)": 
+            HAS_INVESTIGATION_AGENT
+            & HasAll("CamSpy", "Data Uplink")
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_investigation_weapons,
 
 
         # Stage 3 - Extraction
-        "dD Extraction - Agent Objective 1": HAS_EXTRACTION_AGENT
-                                             & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                             & has_extraction_weapon,
+        "dD Extraction (Agent): Access foyer elevator": 
+            HAS_EXTRACTION_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & has_extraction_weapon,
 
-        "dD Extraction - Agent Objective 2": HAS_EXTRACTION_AGENT
-                                             & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                             & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                             & complete_extraction_weapons,
+        "dD Extraction (Agent): Defeat Cassandra's bodyguards": 
+            HAS_EXTRACTION_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
-        "dD Extraction - Agent Objective 3": HAS_EXTRACTION_AGENT
-                                             & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                             & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                             & complete_extraction_weapons,
+        "dD Extraction (Agent): Rendezvous at helipad": 
+            HAS_EXTRACTION_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
-        "Complete: dD Extraction - Agent": HAS_EXTRACTION_AGENT
-                                           & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                           & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                           & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                           & complete_extraction_weapons,
+        "Complete: dD Extraction (Agent)": 
+            HAS_EXTRACTION_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
 
         # Stage 4 - Carrington Villa
-        "Carrington Villa - Agent Objective 1": HAS_VILLA_AGENT
-                                                & has_villa_weapon,
+        "Carrington Villa (Agent): Save the negotiator": 
+            HAS_VILLA_AGENT
+            & has_villa_weapon,
 
-        "Carrington Villa - Agent Objective 2": HAS_VILLA_AGENT
-                                                & complete_villa_weapons,
+        "Carrington Villa (Agent): Activate wind generator": 
+            HAS_VILLA_AGENT
+            & complete_villa_weapons,
 
-        "Carrington Villa - Agent Objective 3": HAS_VILLA_AGENT
-                                                & Has("Cellar Key Card")
-                                                & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                & complete_villa_weapons,
+        "Carrington Villa (Agent): Rescue Carrington": 
+            HAS_VILLA_AGENT
+            & Has("Cellar Key Card")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_villa_weapons,
 
-        "Complete: Carrington Villa - Agent": HAS_VILLA_AGENT
-                                              & Has("Cellar Key Card")
-                                              & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                              & complete_villa_weapons,
+        "Complete: Carrington Villa (Agent)": 
+            HAS_VILLA_AGENT
+            & Has("Cellar Key Card")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_villa_weapons,
 
 
         # Stage 5 - Chicago
-        "Chicago - Agent Objective 1": HAS_CHICAGO_AGENT
-                                       & Has("Data Uplink")
-                                       & has_chicago_weapon
-                                       & has_chicago_remote_mine,
+        "Chicago (Agent): Retrieve drop point equipment": 
+            HAS_CHICAGO_AGENT
+            & Has("Data Uplink")
+            & has_chicago_weapon
+            & has_chicago_remote_mine,
 
-        "Chicago - Agent Objective 2": HAS_CHICAGO_AGENT
-                                       & (Has("Data Uplink")
-                                       | Has("CamSpy", options=[veteran_and_above_logic]))
-                                       & has_chicago_weapon,
+        "Chicago (Agent): Create vehicular diversion": 
+            HAS_CHICAGO_AGENT
+            & (Has("Data Uplink")
+            | Has("CamSpy", options=[veteran_and_above_logic]))
+            & has_chicago_weapon,
 
-        "Chicago - Agent Objective 3": HAS_CHICAGO_AGENT
-                                       & Has("Data Uplink")
-                                       & complete_chicago_weapons
-                                       & has_chicago_remote_mine,
+        "Chicago (Agent): Gain entry to G5 Building": 
+            HAS_CHICAGO_AGENT
+            & Has("Data Uplink")
+            & complete_chicago_weapons
+            & has_chicago_remote_mine,
 
-        "Complete: Chicago - Agent": HAS_CHICAGO_AGENT
-                                     & Has("Data Uplink")
-                                     & complete_chicago_weapons
-                                     & has_chicago_remote_mine,
+        "Complete: Chicago (Agent)": 
+            HAS_CHICAGO_AGENT
+            & Has("Data Uplink")
+            & complete_chicago_weapons
+            & has_chicago_remote_mine,
 
 
         # Stage 6 - G5 Building
-        "G5 Building - Agent Objective 1": HAS_G5_AGENT
-                                           & Has("CamSpy")
-                                           & HAS_G5_KEYS
-                                           & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                           & has_g5_weapon,
+        "G5 Building (Agent): Holograph meeting conspirators": 
+            HAS_G5_AGENT
+            & Has("CamSpy")
+            & HAS_G5_KEYS
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_g5_weapon,
 
-        "G5 Building - Agent Objective 2": HAS_G5_AGENT
-                                           & HasAll("Door Decoder", "Backup Disk")
-                                           & HAS_G5_KEYS
-                                           & complete_g5_weapons,
+        "G5 Building (Agent): Retrieve Dr. Caroll backup from safe": 
+            HAS_G5_AGENT
+            & HasAll("Door Decoder", "Backup Disk")
+            & HAS_G5_KEYS
+            & complete_g5_weapons,
 
-        "G5 Building - Agent Objective 3": HAS_G5_AGENT
-                                           & (HasAll("Door Decoder", "Backup Disk")
-                                            | has_explosive)
-                                           & HAS_G5_KEYS
-                                           & complete_g5_weapons,
+        "G5 Building (Agent): Exit building": 
+            HAS_G5_AGENT
+            & (HasAll("Door Decoder", "Backup Disk")
+            | has_explosive)
+            & HAS_G5_KEYS
+            & complete_g5_weapons,
 
-        "Complete: G5 Building - Agent": HAS_G5_AGENT
-                                         & HasAll("CamSpy", "Door Decoder", "Backup Disk")
-                                         & HAS_G5_KEYS
-                                         & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                         & complete_g5_weapons,
+        "Complete: G5 Building (Agent)": 
+            HAS_G5_AGENT
+            & HasAll("CamSpy", "Door Decoder", "Backup Disk")
+            & HAS_G5_KEYS
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_g5_weapons,
 
 
         # Stage 7 - A51 Infiltration
-        "A51 Infiltration - Agent Objective 1": HAS_INFILTRATION_AGENT
-                                                & Has("Explosives")
-                                                & has_infiltration_weapon,
+        "A51 Infiltration (Agent): Shut down air intercept radar": 
+            HAS_INFILTRATION_AGENT
+            & Has("Explosives")
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Agent Objective 2": HAS_INFILTRATION_AGENT
-                                                & HAS_A51_INFIL_KEYS
-                                                & has_infiltration_weapon,
+        "A51 Infiltration (Agent): Gain access to hangar lift": 
+            HAS_INFILTRATION_AGENT
+            & HAS_A51_INFIL_KEYS
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Agent Objective 3": HAS_INFILTRATION_AGENT
-                                                & Has("Explosives")
-                                                & HAS_A51_INFIL_KEYS
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & complete_infiltration_weapons,
+        "A51 Infiltration (Agent): Make contact with CI spy": 
+            HAS_INFILTRATION_AGENT
+            & Has("Explosives")
+            & HAS_A51_INFIL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_infiltration_weapons,
 
-        "Complete: A51 Infiltration - Agent": HAS_INFILTRATION_AGENT
-                                              & Has("Explosives")
-                                              & HAS_A51_INFIL_KEYS
-                                              & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                              & complete_infiltration_weapons,
+        "Complete: A51 Infiltration (Agent)": 
+            HAS_INFILTRATION_AGENT
+            & Has("Explosives")
+            & HAS_A51_INFIL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_infiltration_weapons,
 
 
         # Stage 8 - A51 Rescue
-        "A51 Rescue - Agent Objective 1": HAS_RESCUE_AGENT
-                                          & Has("Lab Clothes")
-                                          & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                          & has_rescue_weapon,
+        "A51 Rescue (Agent): Obtain and use lab technician disguise": 
+            HAS_RESCUE_AGENT
+            & Has("Lab Clothes")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Agent Objective 2": HAS_RESCUE_AGENT
-                                          & Has("Lab Clothes")
-                                          & HAS_A51_RESCUE_FIRST_KEY
-                                          & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                          & has_rescue_weapon,
+        "A51 Rescue (Agent): Gain access to autopsy lab": 
+            HAS_RESCUE_AGENT
+            & Has("Lab Clothes")
+            & HAS_A51_RESCUE_FIRST_KEY
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Agent Objective 3": HAS_RESCUE_AGENT
-                                          & Has("Lab Clothes")
-                                          & HAS_A51_RESCUE_ALL_KEYS
-                                          & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & complete_rescue_weapons,
+        "A51 Rescue (Agent): Rescue the crash Survivor": 
+            HAS_RESCUE_AGENT
+            & Has("Lab Clothes")
+            & HAS_A51_RESCUE_ALL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
-        "Complete: A51 Rescue - Agent": HAS_RESCUE_AGENT
-                                        & Has("Lab Clothes")
-                                        & HAS_A51_RESCUE_ALL_KEYS
-                                        & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & complete_rescue_weapons,
+        "Complete: A51 Rescue (Agent)": 
+            HAS_RESCUE_AGENT
+            & Has("Lab Clothes")
+            & HAS_A51_RESCUE_ALL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
 
         # Stage 9 - A51 Escape
-        "A51 Escape - Agent Objective 1": HAS_ESCAPE_AGENT
-                                          & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & has_escape_weapon,
+        "A51 Escape (Agent): Rendezvous with CI spy": 
+            HAS_ESCAPE_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_escape_weapon,
 
-        "A51 Escape - Agent Objective 2": HAS_ESCAPE_AGENT
-                                          & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & complete_escape_weapons,
+        "A51 Escape (Agent): Locate secret hangar": 
+            HAS_ESCAPE_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "A51 Escape - Agent Objective 3": HAS_ESCAPE_AGENT
-                                          & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & complete_escape_weapons,
+        "A51 Escape (Agent): Escape from Area 51": 
+            HAS_ESCAPE_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "Complete: A51 Escape - Agent": HAS_ESCAPE_AGENT
-                                        & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & complete_escape_weapons,
+        "Complete: A51 Escape (Agent)": 
+            HAS_ESCAPE_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
 
         # Stage 10 - Air Base
-        "Air Base - Agent Objective 1": HAS_AIR_BASE_AGENT
-                                        & Has("Stewardess Disguise")
-                                        & has_sedate,
+        "Air Base (Agent): Obtain disguise and enter base": 
+            HAS_AIR_BASE_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate,
 
-        "Air Base - Agent Objective 2": HAS_AIR_BASE_AGENT
-                                        & Has("Stewardess Disguise")
-                                        & has_sedate,
+        "Air Base (Agent): Subvert security monitoring system": 
+            HAS_AIR_BASE_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate,
 
-        "Air Base - Agent Objective 3": HAS_AIR_BASE_AGENT
-                                        & Has("Stewardess Disguise")
-                                        & has_sedate
-                                        & complete_air_base_weapons,
+        "Air Base (Agent): Board Air Force One": 
+            HAS_AIR_BASE_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate
+            & complete_air_base_weapons,
 
-        "Complete: Air Base - Agent": HAS_AIR_BASE_AGENT
-                                      & Has("Stewardess Disguise")
-                                      & has_sedate
-                                      & complete_air_base_weapons,
+        "Complete: Air Base (Agent)": 
+            HAS_AIR_BASE_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate
+            & complete_air_base_weapons,
 
 
         # Stage 11 - Air Force One
-        "Air Force One - Agent Objective 1": HAS_AFO_AGENT
-                                             & Has("President", options=[npc_filter], filtered_resolution=True),
+        "Air Force One (Agent): Locate President": 
+            HAS_AFO_AGENT
+            & Has("President", options=[npc_filter], filtered_resolution=True),
 
-        "Air Force One - Agent Objective 2": HAS_AFO_AGENT
-                                             & Has("President", options=[npc_filter], filtered_resolution=True)
-                                             & complete_afo_weapons,
+        "Air Force One (Agent): Get President to escape capsule": 
+            HAS_AFO_AGENT
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & complete_afo_weapons,
 
-        "Air Force One - Agent Objective 3": HAS_AFO_AGENT
-                                             & Has("President", options=[npc_filter], filtered_resolution=True)
-                                             & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                             & has_afo_weapon
-                                             & has_afo_timed_mine,
+        "Air Force One (Agent): Detach UFO from Air Force One": 
+            HAS_AFO_AGENT
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_afo_weapon
+            & has_afo_timed_mine,
 
-        "Complete: Air Force One - Agent": HAS_AFO_AGENT
-                                           & Has("President", options=[npc_filter], filtered_resolution=True)
-                                           & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                           & complete_afo_weapons
-                                           & has_afo_timed_mine,
+        "Complete: Air Force One (Agent)": 
+            HAS_AFO_AGENT
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_afo_weapons
+            & has_afo_timed_mine,
 
 
         # Stage 12 - Crash Site
-        "Crash Site - Agent Objective 1": HAS_CRASH_SITE_AGENT
-                                          & (has_crash_site_weapon
-                                          | hard_logic
-                                          | perfect_logic),
+        "Crash Site (Agent): Activate distress beacon": 
+            HAS_CRASH_SITE_AGENT
+            & (has_crash_site_weapon
+            | hard_logic
+            | perfect_logic),
 
-        "Crash Site - Agent Objective 2": HAS_CRASH_SITE_AGENT
-                                          & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                          & has_crash_site_weapon,
+        "Crash Site (Agent): Retire Presidential clone": 
+            HAS_CRASH_SITE_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & has_crash_site_weapon,
 
-        "Crash Site - Agent Objective 3": HAS_CRASH_SITE_AGENT
-                                          & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                          & Has("President", options=[npc_filter], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & has_crash_site_weapon,
+        "Crash Site (Agent): Locate and rescue President": 
+            HAS_CRASH_SITE_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_crash_site_weapon,
 
-        "Complete: Crash Site - Agent": HAS_CRASH_SITE_AGENT
-                                        & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                        & Has("President", options=[npc_filter], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & complete_crash_site_weapons,
+        "Complete: Crash Site (Agent)": 
+            HAS_CRASH_SITE_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_crash_site_weapons,
 
 
         # Stage 13 - Pelagic II
-        "Pelagic II - Agent Objective 1": HAS_PELAGIC_AGENT
-                                          & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                          & has_pelagic_weapon,
+        "Pelagic II (Agent): Disable primary power source": 
+            HAS_PELAGIC_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & has_pelagic_weapon,
 
-        "Pelagic II - Agent Objective 2": HAS_PELAGIC_AGENT
-                                          & has_pelagic_weapon,
+        "Pelagic II (Agent): Deactivate GPS and autopilot": 
+            HAS_PELAGIC_AGENT
+            & has_pelagic_weapon,
 
-        "Pelagic II - Agent Objective 3": HAS_PELAGIC_AGENT
-                                          & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & complete_pelagic_weapons,
+        "Pelagic II (Agent): Rendezvous and escape with Elvis": 
+            HAS_PELAGIC_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_pelagic_weapons,
 
-        "Complete: Pelagic II - Agent": HAS_PELAGIC_AGENT
-                                        & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & complete_pelagic_weapons,
+        "Complete: Pelagic II (Agent)": 
+            HAS_PELAGIC_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_pelagic_weapons,
 
 
         # Stage 14 - Deep Sea
-        "Deep Sea - Agent Objective 1": HAS_DEEP_SEA_AGENT
-                                        & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & has_deep_sea_weapon,
+        "Deep Sea (Agent): Reactivate teleportals": 
+            HAS_DEEP_SEA_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_deep_sea_weapon,
 
-        "Deep Sea - Agent Objective 2": HAS_DEEP_SEA_AGENT
-                                        & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & complete_deep_sea_weapons 
-                                        & (has_deep_sea_farsight
-                                        | hard_logic
-                                        | perfect_logic),
+        "Deep Sea (Agent): Disable Cetan megaweapon": 
+            HAS_DEEP_SEA_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons 
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
-        "Deep Sea - Agent Objective 3": HAS_DEEP_SEA_AGENT
-                                        & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                        & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                        & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                        & complete_deep_sea_weapons 
-                                        & (has_deep_sea_farsight
-                                        | hard_logic
-                                        | perfect_logic),
+        "Deep Sea (Agent): Escape from Cetan ship": 
+            HAS_DEEP_SEA_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons 
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
-        "Complete: Deep Sea - Agent": HAS_DEEP_SEA_AGENT
-                                      & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                      & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                      & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                      & complete_deep_sea_weapons 
-                                      & (has_deep_sea_farsight
-                                      | hard_logic
-                                      | perfect_logic),
+        "Complete: Deep Sea (Agent)": 
+            HAS_DEEP_SEA_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons 
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
 
         # Stage 15 - CI Defense
-        "CI Defense - Agent Objective 1": HAS_DEFENSE_AGENT
-                                          & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                          & complete_defense_weapons,
+        "CI Defense (Agent): Release hostages": 
+            HAS_DEFENSE_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons,
 
-        "CI Defense - Agent Objective 2": HAS_DEFENSE_AGENT
-                                          & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                          & complete_defense_weapons
-                                          & has_defense_rcp120,
+        "CI Defense (Agent): Retrieve experimental weapon": 
+            HAS_DEFENSE_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
-        "CI Defense - Agent Objective 3": HAS_DEFENSE_AGENT
-                                          & Has("Data Uplink")
-                                          & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                          & complete_defense_weapons
-                                          & has_defense_rcp120,
+        "CI Defense (Agent): Deactivate bomb": 
+            HAS_DEFENSE_AGENT
+            & Has("Data Uplink")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
-        "Complete: CI Defense - Agent": HAS_DEFENSE_AGENT
-                                        & Has("Data Uplink")
-                                        & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                        & complete_defense_weapons
-                                        & has_defense_rcp120,
+        "Complete: CI Defense (Agent)": 
+            HAS_DEFENSE_AGENT
+            & Has("Data Uplink")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
 
         # Stage 16 - Attack Ship
-        "Attack Ship - Agent Objective 1": HAS_ATTACK_SHIP_AGENT
-                                           & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                           & has_attack_ship_weapon,
+        "Attack Ship (Agent): Disable shield system": 
+            HAS_ATTACK_SHIP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_attack_ship_weapon,
 
-        "Attack Ship - Agent Objective 2": HAS_ATTACK_SHIP_AGENT
-                                           & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                           & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                           & complete_attack_ship_weapons,
+        "Attack Ship (Agent): Access navigational systems": 
+            HAS_ATTACK_SHIP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Attack Ship - Agent Objective 3": HAS_ATTACK_SHIP_AGENT
-                                           & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                           & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                           & complete_attack_ship_weapons,
+        "Attack Ship (Agent): Gain control of bridge": 
+            HAS_ATTACK_SHIP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Complete: Attack Ship - Agent": HAS_ATTACK_SHIP_AGENT
-                                         & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                         & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                         & complete_attack_ship_weapons,
+        "Complete: Attack Ship (Agent)": 
+            HAS_ATTACK_SHIP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
 
         # Stage 17 - Skedar Ruins
-        "Skedar Ruins - Agent Objective 1": HAS_SKEDAR_RUINS_AGENT
-                                            & HasAll("R-Tracker", "Target Amplifier")
-                                            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                            & has_skedar_ruins_weapon,
+        "Skedar Ruins (Agent): Identify temple targets": 
+            HAS_SKEDAR_RUINS_AGENT
+            & HasAll("R-Tracker", "Target Amplifier")
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_skedar_ruins_weapon,
 
-        "Skedar Ruins - Agent Objective 2": HAS_SKEDAR_RUINS_AGENT
-                                            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                            & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Agent): Activate bridge": 
+            HAS_SKEDAR_RUINS_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Skedar Ruins - Agent Objective 3": HAS_SKEDAR_RUINS_AGENT
-                                            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                            & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Agent): Assassinate Skedar leader": 
+            HAS_SKEDAR_RUINS_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Complete: Skedar Ruins - Agent": HAS_SKEDAR_RUINS_AGENT
-                                          & HasAll("R-Tracker", "Target Amplifier")
-                                          & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                          & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                          & complete_skedar_ruins_weapons,
+        "Complete: Skedar Ruins (Agent)": 
+            HAS_SKEDAR_RUINS_AGENT
+            & HasAll("R-Tracker", "Target Amplifier")
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
 
         # Stage 18 - Mr. Blonde's Revenge
-        "Mr. Blonde's Revenge - Agent Objective 1": HAS_MBR_AGENT
-                                                    & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                    & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_mbr_weapons,
+        "Mr. Blonde's Revenge (Agent): Locate and escort Cassandra to helipad": 
+            HAS_MBR_AGENT
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_mbr_weapons,
 
-        "Complete: Mr. Blonde's Revenge - Agent": HAS_MBR_AGENT
-                                                  & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                  & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_mbr_weapons,
+        "Complete: Mr. Blonde's Revenge (Agent)": 
+            HAS_MBR_AGENT
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_mbr_weapons,
 
 
         # Stage 19 - Maian SOS
-        "Maian SOS - Agent Objective 1": HAS_MAIAN_SOS_AGENT
-                                         & can_leave_maian_sos_room
-                                         & complete_maian_sos_weapons,
+        "Maian SOS (Agent): Activate distress signal": 
+            HAS_MAIAN_SOS_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
-        "Complete: Maian SOS - Agent": HAS_MAIAN_SOS_AGENT
-                                       & can_leave_maian_sos_room
-                                       & complete_maian_sos_weapons,
+        "Complete: Maian SOS (Agent)": 
+            HAS_MAIAN_SOS_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
 
         # Stage 20 - WAR!
-        "WAR! - Agent Objective 1": HAS_WAR_AGENT
-                                    & complete_war_weapons,
+        "WAR! (Agent): Kill Skedar King": 
+            HAS_WAR_AGENT
+            & complete_war_weapons,
 
-        "Complete: WAR! - Agent": HAS_WAR_AGENT
-                                  & complete_war_weapons,
+        "Complete: WAR! (Agent)": 
+            HAS_WAR_AGENT
+            & complete_war_weapons,
 
 
         # Stage 21 - The Duel
-        "The Duel - Agent Objective 1": HAS_DUEL_AGENT
-                                        & complete_duel_weapons,
+        "The Duel (Agent): Defeat dataDyne guard": 
+            HAS_DUEL_AGENT
+            & complete_duel_weapons,
 
-        "Complete: The Duel - Agent": HAS_DUEL_AGENT
-                                      & complete_duel_weapons,
+        "Complete: The Duel (Agent)": 
+            HAS_DUEL_AGENT
+            & complete_duel_weapons,
     }
 
 
     special_agent_rules = {
         # Stage 1 - Defection
-        "dD Defection - Special Agent Objective 1": HAS_DEFECTION_SP_AGENT
-                                                    & Has("ECM Mine")
-                                                    & (has_defection_weapon
-                                                    | perfect_logic),
+        "dD Defection (Special Agent): Disable internal security hub": 
+            HAS_DEFECTION_SP_AGENT
+            & Has("ECM Mine")
+            & (has_defection_weapon
+            | perfect_logic),
 
-        "dD Defection - Special Agent Objective 2": HAS_DEFECTION_SP_AGENT
-                                                    & HAS_DD_KEYS
-                                                    & (has_defection_weapon
-                                                    | perfect_logic),
+        "dD Defection (Special Agent): Obtain keycode necklace": 
+            HAS_DEFECTION_SP_AGENT
+            & HAS_DD_KEYS
+            & (has_defection_weapon
+            | perfect_logic),
 
-        "dD Defection - Special Agent Objective 3": HAS_DEFECTION_SP_AGENT
-                                                    & Has("ECM Mine")
-                                                    & complete_defection_weapons,
+        "dD Defection (Special Agent): Disable external comms hub": 
+            HAS_DEFECTION_SP_AGENT
+            & Has("ECM Mine")
+            & complete_defection_weapons,
 
-        "dD Defection - Special Agent Objective 4": HAS_DEFECTION_SP_AGENT
-                                                    & HAS_DD_KEYS
-                                                    & complete_defection_weapons,
+        "dD Defection (Special Agent): Gain entrance to laboratory": 
+            HAS_DEFECTION_SP_AGENT
+            & HAS_DD_KEYS
+            & complete_defection_weapons,
 
-        "Complete: dD Defection - Special Agent": HAS_DEFECTION_SP_AGENT
-                                                  & Has("ECM Mine")
-                                                  & HAS_DD_KEYS
-                                                  & complete_defection_weapons,
+        "Complete: dD Defection (Special Agent)": 
+            HAS_DEFECTION_SP_AGENT
+            & Has("ECM Mine")
+            & HAS_DD_KEYS
+            & complete_defection_weapons,
 
 
         # Stage 2 - Investigation
-        "dD Investigation - Special Agent Objective 1": HAS_INVESTIGATION_SP_AGENT 
-                                                        & Has("CamSpy")
-                                                        & has_investigation_weapon,
+        "dD Investigation (Special Agent): Holograph radioactive isotope": 
+            HAS_INVESTIGATION_SP_AGENT 
+            & Has("CamSpy")
+            & has_investigation_weapon,
 
-        "dD Investigation - Special Agent Objective 2": HAS_INVESTIGATION_SP_AGENT
-                                                        & has_investigation_weapon,
+        "dD Investigation (Special Agent): Start security maintenance cycle": 
+            HAS_INVESTIGATION_SP_AGENT
+            & has_investigation_weapon,
 
-        "dD Investigation - Special Agent Objective 3": HAS_INVESTIGATION_SP_AGENT
-                                                        & has_investigation_weapon,
+        "dD Investigation (Special Agent): Shut down experiments": 
+            HAS_INVESTIGATION_SP_AGENT
+            & has_investigation_weapon,
 
-        "dD Investigation - Special Agent Objective 4": HAS_INVESTIGATION_SP_AGENT
-                                                        & HasAll("CamSpy", "Data Uplink")
-                                                        & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                        & complete_investigation_weapons,
+        "dD Investigation (Special Agent): Locate Dr. Caroll": 
+            HAS_INVESTIGATION_SP_AGENT
+            & HasAll("CamSpy", "Data Uplink")
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_investigation_weapons,
 
-        "Complete: dD Investigation - Special Agent": HAS_INVESTIGATION_SP_AGENT
-                                                      & HasAll("CamSpy", "Data Uplink")
-                                                      & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                      & complete_investigation_weapons,
+        "Complete: dD Investigation (Special Agent)": 
+            HAS_INVESTIGATION_SP_AGENT
+            & HasAll("CamSpy", "Data Uplink")
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_investigation_weapons,
 
 
         # Stage 3 - Extraction
-        "dD Extraction - Special Agent Objective 1": HAS_EXTRACTION_SP_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & has_extraction_weapon,
+        "dD Extraction (Special Agent): Access foyer elevator": 
+            HAS_EXTRACTION_SP_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & has_extraction_weapon,
 
-        "dD Extraction - Special Agent Objective 2": HAS_EXTRACTION_SP_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & complete_extraction_weapons
-                                                     & (has_extraction_explosive
-                                                     | perfect_logic),
+        "dD Extraction (Special Agent): Destroy dataDyne hovercopter": 
+            HAS_EXTRACTION_SP_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & complete_extraction_weapons
+            & (has_extraction_explosive
+            | perfect_logic),
 
-        "dD Extraction - Special Agent Objective 3": HAS_EXTRACTION_SP_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                     & complete_extraction_weapons,
+        "dD Extraction (Special Agent): Defeat Cassandra's bodyguards": 
+            HAS_EXTRACTION_SP_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
-        "dD Extraction - Special Agent Objective 4": HAS_EXTRACTION_SP_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                     & complete_extraction_weapons,
+        "dD Extraction (Special Agent): Rendezvous at helipad": 
+            HAS_EXTRACTION_SP_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
-        "Complete: dD Extraction - Special Agent": HAS_EXTRACTION_SP_AGENT
-                                                   & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_extraction_weapons
-                                                   & (has_extraction_explosive
-                                                   | perfect_logic),
+        "Complete: dD Extraction (Special Agent)": 
+            HAS_EXTRACTION_SP_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons
+            & (has_extraction_explosive
+            | perfect_logic),
 
 
         # Stage 4 - Carrington Villa
-        "Carrington Villa - Special Agent Objective 1": HAS_VILLA_SP_AGENT
-                                                        & has_villa_weapon,
+        "Carrington Villa (Special Agent): Save the negotiator": 
+            HAS_VILLA_SP_AGENT
+            & has_villa_weapon,
 
-        "Carrington Villa - Special Agent Objective 2": HAS_VILLA_SP_AGENT
-                                                        & has_villa_weapon,
+        "Carrington Villa (Special Agent): Eliminate rooftop snipers": 
+            HAS_VILLA_SP_AGENT
+            & has_villa_weapon,
 
-        "Carrington Villa - Special Agent Objective 3": HAS_VILLA_SP_AGENT
-                                                        & complete_villa_weapons,
+        "Carrington Villa (Special Agent): Activate wind generator": 
+            HAS_VILLA_SP_AGENT
+            & complete_villa_weapons,
 
-        "Carrington Villa - Special Agent Objective 4": HAS_VILLA_SP_AGENT 
-                                                        & Has("Cellar Key Card")
-                                                        & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                        & complete_villa_weapons,
+        "Carrington Villa (Special Agent): Rescue Carrington": 
+            HAS_VILLA_SP_AGENT 
+            & Has("Cellar Key Card")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_villa_weapons,
 
-        "Complete: Carrington Villa - Special Agent": HAS_VILLA_SP_AGENT 
-                                                      & Has("Cellar Key Card")
-                                                      & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                      & complete_villa_weapons,
+        "Complete: Carrington Villa (Special Agent)": 
+            HAS_VILLA_SP_AGENT 
+            & Has("Cellar Key Card")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_villa_weapons,
 
 
         # Stage 5 - Chicago
-        "Chicago - Special Agent Objective 1": HAS_CHICAGO_SP_AGENT
-                                               & Has("Data Uplink")
-                                               & has_chicago_weapon
-                                               & has_chicago_remote_mine,
+        "Chicago (Special Agent): Retrieve drop point equipment": 
+            HAS_CHICAGO_SP_AGENT
+            & Has("Data Uplink")
+            & has_chicago_weapon
+            & has_chicago_remote_mine,
 
-        "Chicago - Special Agent Objective 2": HAS_CHICAGO_SP_AGENT
-                                               & has_chicago_weapon
-                                               & has_chicago_remote_mine,
+        "Chicago (Special Agent): Prepare escape point": 
+            HAS_CHICAGO_SP_AGENT
+            & has_chicago_weapon
+            & has_chicago_remote_mine,
 
-        "Chicago - Special Agent Objective 3": HAS_CHICAGO_SP_AGENT
-                                               & (Has("Data Uplink")
-                                               | Has("CamSpy", options=[veteran_and_above_logic]))
-                                               & has_chicago_weapon,
+        "Chicago (Special Agent): Create vehicular diversion": 
+            HAS_CHICAGO_SP_AGENT
+            & (Has("Data Uplink")
+            | Has("CamSpy", options=[veteran_and_above_logic]))
+            & has_chicago_weapon,
 
-        "Chicago - Special Agent Objective 4": HAS_CHICAGO_SP_AGENT
-                                               & Has("Data Uplink")
-                                               & complete_chicago_weapons
-                                               & has_chicago_remote_mine,
+        "Chicago (Special Agent): Gain entry to G5 Building": 
+            HAS_CHICAGO_SP_AGENT
+            & Has("Data Uplink")
+            & complete_chicago_weapons
+            & has_chicago_remote_mine,
 
-        "Complete: Chicago - Special Agent": HAS_CHICAGO_SP_AGENT
-                                             & Has("Data Uplink")
-                                             & complete_chicago_weapons
-                                             & has_chicago_remote_mine,
+        "Complete: Chicago (Special Agent)": 
+            HAS_CHICAGO_SP_AGENT
+            & Has("Data Uplink")
+            & complete_chicago_weapons
+            & has_chicago_remote_mine,
 
 
         # Stage 6 - G5 Building
-        "G5 Building - Special Agent Objective 1": HAS_G5_SP_AGENT
-                                                   & HAS_G5_KEYS
-                                                   & has_g5_weapon,
+        "G5 Building (Special Agent): Deactivate laser grid systems": 
+            HAS_G5_SP_AGENT
+            & HAS_G5_KEYS
+            & has_g5_weapon,
 
-        "G5 Building - Special Agent Objective 2": HAS_G5_SP_AGENT
-                                                   & Has("CamSpy")
-                                                   & HAS_G5_KEYS
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & has_g5_weapon,
+        "G5 Building (Special Agent): Holograph meeting conspirators": 
+            HAS_G5_SP_AGENT
+            & Has("CamSpy")
+            & HAS_G5_KEYS
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_g5_weapon,
 
-        "G5 Building - Special Agent Objective 3": HAS_G5_SP_AGENT
-                                                   & HasAll("Door Decoder", "Backup Disk")
-                                                   & HAS_G5_KEYS
-                                                   & complete_g5_weapons,
+        "G5 Building (Special Agent): Retrieve Dr. Caroll backup from safe": 
+            HAS_G5_SP_AGENT
+            & HasAll("Door Decoder", "Backup Disk")
+            & HAS_G5_KEYS
+            & complete_g5_weapons,
 
-        "G5 Building - Special Agent Objective 4": HAS_G5_SP_AGENT
-                                                   & HAS_G5_KEYS
-                                                   & complete_g5_weapons
-                                                   & (has_remote_mine | has_explosive),
+        "G5 Building (Special Agent): Exit building": 
+            HAS_G5_SP_AGENT
+            & HAS_G5_KEYS
+            & complete_g5_weapons
+            & (has_remote_mine | has_explosive),
 
-        "Complete: G5 Building - Special Agent": HAS_G5_SP_AGENT
-                                                 & HasAll("CamSpy", "Door Decoder", "Backup Disk")
-                                                 & HAS_G5_KEYS
-                                                 & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                 & complete_g5_weapons
-                                                 & (has_remote_mine | has_explosive),
+        "Complete: G5 Building (Special Agent)": 
+            HAS_G5_SP_AGENT
+            & HasAll("CamSpy", "Door Decoder", "Backup Disk")
+            & HAS_G5_KEYS
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_g5_weapons
+            & (has_remote_mine | has_explosive),
 
 
         # Stage 7 - A51 Infiltration
-        "A51 Infiltration - Special Agent Objective 1": HAS_INFILTRATION_SP_AGENT
-                                                        & Has("Explosives")
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Special Agent): Shut down air intercept radar": 
+            HAS_INFILTRATION_SP_AGENT
+            & Has("Explosives")
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Special Agent Objective 2": HAS_INFILTRATION_SP_AGENT
-                                                        & Has("Comms Rider")
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Special Agent): Plant comms device on antenna": 
+            HAS_INFILTRATION_SP_AGENT
+            & Has("Comms Rider")
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Special Agent Objective 3": HAS_INFILTRATION_SP_AGENT
-                                                        & HAS_A51_INFIL_KEYS
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Special Agent): Gain access to hangar lift": 
+            HAS_INFILTRATION_SP_AGENT
+            & HAS_A51_INFIL_KEYS
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Special Agent Objective 4": HAS_INFILTRATION_SP_AGENT
-                                                        & HasAll("Explosives", "Comms Rider")
-                                                        & HAS_A51_INFIL_KEYS
-                                                        & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                        & complete_infiltration_weapons,
+        "A51 Infiltration (Special Agent): Make contact with CI spy": 
+            HAS_INFILTRATION_SP_AGENT
+            & HasAll("Explosives", "Comms Rider")
+            & HAS_A51_INFIL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_infiltration_weapons,
 
-        "Complete: A51 Infiltration - Special Agent": HAS_INFILTRATION_SP_AGENT
-                                                      & HasAll("Explosives", "Comms Rider")
-                                                      & HAS_A51_INFIL_KEYS
-                                                      & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                      & complete_infiltration_weapons,
+        "Complete: A51 Infiltration (Special Agent)": 
+            HAS_INFILTRATION_SP_AGENT
+            & HasAll("Explosives", "Comms Rider")
+            & HAS_A51_INFIL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_infiltration_weapons,
 
 
         # Stage 8 - A51 Rescue
-        "A51 Rescue - Special Agent Objective 1": HAS_RESCUE_SP_AGENT
-                                                  & Has("X-Ray Scanner")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & has_rescue_weapon,
+        "A51 Rescue (Special Agent): Locate conspiracy evidence": 
+            HAS_RESCUE_SP_AGENT
+            & Has("X-Ray Scanner")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Special Agent Objective 2": HAS_RESCUE_SP_AGENT
-                                                  & Has("Lab Clothes")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & has_rescue_weapon,
+        "A51 Rescue (Special Agent): Obtain and use lab technician disguise": 
+            HAS_RESCUE_SP_AGENT
+            & Has("Lab Clothes")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Special Agent Objective 3": HAS_RESCUE_SP_AGENT
-                                                  & HasAll("X-Ray Scanner", "Lab Clothes")
-                                                  & HAS_A51_RESCUE_FIRST_KEY
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_rescue_weapons,
+        "A51 Rescue (Special Agent): Gain access to autospy lab": 
+            HAS_RESCUE_SP_AGENT
+            & HasAll("X-Ray Scanner", "Lab Clothes")
+            & HAS_A51_RESCUE_FIRST_KEY
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
-        "A51 Rescue - Special Agent Objective 4": HAS_RESCUE_SP_AGENT
-                                                  & HasAll("X-Ray Scanner", "Lab Clothes")
-                                                  & HAS_A51_RESCUE_ALL_KEYS
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_rescue_weapons,
+        "A51 Rescue (Special Agent): Rescue the crash Survivor": 
+            HAS_RESCUE_SP_AGENT
+            & HasAll("X-Ray Scanner", "Lab Clothes")
+            & HAS_A51_RESCUE_ALL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
-        "Complete: A51 Rescue - Special Agent": HAS_RESCUE_SP_AGENT
-                                                & HasAll("X-Ray Scanner", "Lab Clothes")
-                                                & HAS_A51_RESCUE_ALL_KEYS
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_rescue_weapons,
+        "Complete: A51 Rescue (Special Agent)": 
+            HAS_RESCUE_SP_AGENT
+            & HasAll("X-Ray Scanner", "Lab Clothes")
+            & HAS_A51_RESCUE_ALL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
 
         # Stage 9 - A51 Escape
-        "A51 Escape - Special Agent Objective 1": HAS_ESCAPE_SP_AGENT
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & has_escape_weapon,
+        "A51 Escape (Special Agent): Rendezvous with CI spy": 
+            HAS_ESCAPE_SP_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_escape_weapon,
 
-        "A51 Escape - Special Agent Objective 2": HAS_ESCAPE_SP_AGENT
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_escape_weapons,
+        "A51 Escape (Special Agent): Locate secret hangar": 
+            HAS_ESCAPE_SP_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "A51 Escape - Special Agent Objective 3": HAS_ESCAPE_SP_AGENT
-                                                  & Has("Alien Medpack")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_escape_weapons,
+        "A51 Escape (Special Agent): Revive Maian Bodyguard": 
+            HAS_ESCAPE_SP_AGENT
+            & Has("Alien Medpack")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "A51 Escape - Special Agent Objective 4": HAS_ESCAPE_SP_AGENT
-                                                  & Has("Alien Medpack")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_escape_weapons,
+        "A51 Escape (Special Agent): Escape from Area 51": 
+            HAS_ESCAPE_SP_AGENT
+            & Has("Alien Medpack")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "Complete: A51 Escape - Special Agent": HAS_ESCAPE_SP_AGENT
-                                                & Has("Alien Medpack")
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_escape_weapons,
+        "Complete: A51 Escape (Special Agent)": 
+            HAS_ESCAPE_SP_AGENT
+            & Has("Alien Medpack")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
 
         # Stage 10 - Air Base
-        "Air Base - Special Agent Objective 1": HAS_AIR_BASE_SP_AGENT
-                                                & Has("Stewardess Disguise")
-                                                & has_sedate,
+        "Air Base (Special Agent): Obtain disguise and enter base": 
+            HAS_AIR_BASE_SP_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate,
 
-        "Air Base - Special Agent Objective 2": HAS_AIR_BASE_SP_AGENT
-                                                & HasAll("Stewardess Disguise", "Suitcase")
-                                                & has_sedate,
+        "Air Base (Special Agent): Check in equipment": 
+            HAS_AIR_BASE_SP_AGENT
+            & HasAll("Stewardess Disguise", "Suitcase")
+            & has_sedate,
 
-        "Air Base - Special Agent Objective 3": HAS_AIR_BASE_SP_AGENT
-                                                & Has("Stewardess Disguise")
-                                                & has_sedate,
+        "Air Base (Special Agent): Subvert security monitoring system": 
+            HAS_AIR_BASE_SP_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate,
 
-        "Air Base - Special Agent Objective 4": HAS_AIR_BASE_SP_AGENT
-                                                & HasAll("Stewardess Disguise", "Suitcase")
-                                                & has_sedate
-                                                & complete_air_base_weapons,
+        "Air Base (Special Agent): Board Air Force One": 
+            HAS_AIR_BASE_SP_AGENT
+            & HasAll("Stewardess Disguise", "Suitcase")
+            & has_sedate
+            & complete_air_base_weapons,
 
-        "Complete: Air Base - Special Agent": HAS_AIR_BASE_SP_AGENT
-                                              & HasAll("Stewardess Disguise", "Suitcase")
-                                              & has_sedate
-                                              & complete_air_base_weapons,
+        "Complete: Air Base (Special Agent)": 
+            HAS_AIR_BASE_SP_AGENT
+            & HasAll("Stewardess Disguise", "Suitcase")
+            & has_sedate
+            & complete_air_base_weapons,
 
 
         # Stage 11 - Air Force One
-        "Air Force One - Special Agent Objective 1": HAS_AFO_SP_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY,
+        "Air Force One (Special Agent): Locate and retrieve equipment": 
+            HAS_AFO_SP_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY,
 
-        "Air Force One - Special Agent Objective 2": HAS_AFO_SP_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True),
+        "Air Force One (Special Agent): Locate President": 
+            HAS_AFO_SP_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True),
 
-        "Air Force One - Special Agent Objective 3": HAS_AFO_SP_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                     & complete_afo_weapons,
+        "Air Force One (Special Agent): Get President to escape capsule": 
+            HAS_AFO_SP_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & complete_afo_weapons,
 
-        "Air Force One - Special Agent Objective 4": HAS_AFO_SP_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                     & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                     & has_afo_weapon
-                                                     & has_afo_timed_mine,
+        "Air Force One (Special Agent): Detach UFO from Air Force One": 
+            HAS_AFO_SP_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_afo_weapon
+            & has_afo_timed_mine,
 
-        "Complete: Air Force One - Special Agent": HAS_AFO_SP_AGENT
-                                                   & Has("Suitcase")
-                                                   & HAS_AFO_LIFT_KEY
-                                                   & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_afo_weapons
-                                                   & has_afo_timed_mine,
+        "Complete: Air Force One (Special Agent)": 
+            HAS_AFO_SP_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_afo_weapons
+            & has_afo_timed_mine,
 
 
         # Stage 12 - Crash Site
-        "Crash Site - Special Agent Objective 1": HAS_CRASH_SITE_SP_AGENT
-                                                  & Has("President Scanner")
-                                                  & (has_crash_site_weapon
-                                                  | hard_logic
-                                                  | perfect_logic),
+        "Crash Site (Special Agent): Retrieve Presidential medical scanner": 
+            HAS_CRASH_SITE_SP_AGENT
+            & Has("President Scanner")
+            & (has_crash_site_weapon
+            | hard_logic
+            | perfect_logic),
 
-        "Crash Site - Special Agent Objective 2": HAS_CRASH_SITE_SP_AGENT
-                                                  & (has_crash_site_weapon
-                                                  | hard_logic
-                                                  | perfect_logic),
+        "Crash Site (Special Agent): Activate distress beacon": 
+            HAS_CRASH_SITE_SP_AGENT
+            & (has_crash_site_weapon
+            | hard_logic
+            | perfect_logic),
 
-        "Crash Site - Special Agent Objective 3": HAS_CRASH_SITE_SP_AGENT
-                                                  & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                                  & has_crash_site_weapon,
+        "Crash Site (Special Agent): Retire Presidential clone": 
+            HAS_CRASH_SITE_SP_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & has_crash_site_weapon,
 
-        "Crash Site - Special Agent Objective 4": HAS_CRASH_SITE_SP_AGENT
-                                                  & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                                  & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & has_crash_site_weapon,
+        "Crash Site (Special Agent): Locate and rescue President": 
+            HAS_CRASH_SITE_SP_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_crash_site_weapon,
 
-        "Complete: Crash Site - Special Agent": HAS_CRASH_SITE_SP_AGENT
-                                                & Has("President Scanner")
-                                                & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_crash_site_weapons,
+        "Complete: Crash Site (Special Agent)": 
+            HAS_CRASH_SITE_SP_AGENT
+            & Has("President Scanner")
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_crash_site_weapons,
 
 
         # Stage 13 - Pelagic II
-        "Pelagic II - Special Agent Objective 1": HAS_PELAGIC_SP_AGENT
-                                                  & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Special Agent): Disable primary power source": 
+            HAS_PELAGIC_SP_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & has_pelagic_weapon,
 
-        "Pelagic II - Special Agent Objective 2": HAS_PELAGIC_SP_AGENT
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Special Agent): Deactivate GPS and autopilot": 
+            HAS_PELAGIC_SP_AGENT
+            & has_pelagic_weapon,
 
-        "Pelagic II - Special Agent Objective 3": HAS_PELAGIC_SP_AGENT
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Special Agent): Activate Moon Pool lift": 
+            HAS_PELAGIC_SP_AGENT
+            & has_pelagic_weapon,
 
-        "Pelagic II - Special Agent Objective 4": HAS_PELAGIC_SP_AGENT
-                                                  & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_pelagic_weapons,
+        "Pelagic II (Special Agent): Rendezvous and escape with Elvis": 
+            HAS_PELAGIC_SP_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_pelagic_weapons,
 
-        "Complete: Pelagic II - Special Agent": HAS_PELAGIC_SP_AGENT
-                                                & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_pelagic_weapons,
+        "Complete: Pelagic II (Special Agent)": 
+            HAS_PELAGIC_SP_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_pelagic_weapons,
 
 
         # Stage 14 - Deep Sea
-        "Deep Sea - Special Agent Objective 1": HAS_DEEP_SEA_SP_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & has_deep_sea_weapon,
+        "Deep Sea (Special Agent): Reactivate teleportals": 
+            HAS_DEEP_SEA_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_deep_sea_weapon,
 
-        "Deep Sea - Special Agent Objective 2": HAS_DEEP_SEA_SP_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & (has_deep_sea_farsight
-                                                | hard_logic
-                                                | perfect_logic),
+        "Deep Sea (Special Agent): Disable Cetan megaweapon": 
+            HAS_DEEP_SEA_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
-        "Deep Sea - Special Agent Objective 3": HAS_DEEP_SEA_SP_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & (has_deep_sea_farsight
-                                                | hard_logic
-                                                | perfect_logic),
+        "Deep Sea (Special Agent): Secure control room": 
+            HAS_DEEP_SEA_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
-        "Deep Sea - Special Agent Objective 4": HAS_DEEP_SEA_SP_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & (has_deep_sea_farsight
-                                                | hard_logic
-                                                | perfect_logic),
+        "Deep Sea (Special Agent): Escape from Cetan ship": 
+            HAS_DEEP_SEA_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
-        "Complete: Deep Sea - Special Agent": HAS_DEEP_SEA_SP_AGENT
-                                              & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                              & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                              & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                              & complete_deep_sea_weapons
-                                              & (has_deep_sea_farsight
-                                              | hard_logic
-                                              | perfect_logic),
+        "Complete: Deep Sea (Special Agent)": 
+            HAS_DEEP_SEA_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & (has_deep_sea_farsight
+            | hard_logic
+            | perfect_logic),
 
 
         # Stage 15 - CI Defense
-        "CI Defense - Special Agent Objective 1": HAS_DEFENSE_SP_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & has_defense_weapon,
+        "CI Defense (Special Agent): Reactivate automatic defenses": 
+            HAS_DEFENSE_SP_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & has_defense_weapon,
 
-        "CI Defense - Special Agent Objective 2": HAS_DEFENSE_SP_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons,
+        "CI Defense (Special Agent): Release hostages": 
+            HAS_DEFENSE_SP_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons,
 
-        "CI Defense - Special Agent Objective 3": HAS_DEFENSE_SP_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons
-                                                  & has_defense_rcp120,
+        "CI Defense (Special Agent): Retrieve experimental weapon": 
+            HAS_DEFENSE_SP_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
-        "CI Defense - Special Agent Objective 4": HAS_DEFENSE_SP_AGENT
-                                                  & Has("Data Uplink")
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons
-                                                  & has_defense_rcp120,
+        "CI Defense (Special Agent): Deactivate bomb": 
+            HAS_DEFENSE_SP_AGENT
+            & Has("Data Uplink")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
-        "Complete: CI Defense - Special Agent": HAS_DEFENSE_SP_AGENT
-                                                & Has("Data Uplink")
-                                                & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                & complete_defense_weapons
-                                                & has_defense_rcp120,
+        "Complete: CI Defense (Special Agent)": 
+            HAS_DEFENSE_SP_AGENT
+            & Has("Data Uplink")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
 
         # Stage 16 - Attack Ship
-        "Attack Ship - Special Agent Objective 1": HAS_ATTACK_SHIP_SP_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & has_attack_ship_weapon,
+        "Attack Ship (Special Agent): Disable shield system": 
+            HAS_ATTACK_SHIP_SP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_attack_ship_weapon,
 
-        "Attack Ship - Special Agent Objective 2": HAS_ATTACK_SHIP_SP_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_attack_ship_weapons,
+        "Attack Ship (Special Agent): Access navigational systems": 
+            HAS_ATTACK_SHIP_SP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Attack Ship - Special Agent Objective 3": HAS_ATTACK_SHIP_SP_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_attack_ship_weapons,
+        "Attack Ship (Special Agent): Sabotage engine systems": 
+            HAS_ATTACK_SHIP_SP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Attack Ship - Special Agent Objective 4": HAS_ATTACK_SHIP_SP_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_attack_ship_weapons,
+        "Attack Ship (Special Agent): Gain control of bridge": 
+            HAS_ATTACK_SHIP_SP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Complete: Attack Ship - Special Agent": HAS_ATTACK_SHIP_SP_AGENT
-                                                 & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                 & complete_attack_ship_weapons,
+        "Complete: Attack Ship (Special Agent)": 
+            HAS_ATTACK_SHIP_SP_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
 
         # Stage 17 - Skedar Ruins
-        "Skedar Ruins - Special Agent Objective 1": HAS_SKEDAR_RUINS_SP_AGENT
-                                                    & HasAll("R-Tracker", "Target Amplifier")
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & has_skedar_ruins_weapon,
+        "Skedar Ruins (Special Agent): Identify temple targets": 
+            HAS_SKEDAR_RUINS_SP_AGENT
+            & HasAll("R-Tracker", "Target Amplifier")
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_skedar_ruins_weapon,
 
-        "Skedar Ruins - Special Agent Objective 2": HAS_SKEDAR_RUINS_SP_AGENT
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Special Agent): Activate bridge": 
+            HAS_SKEDAR_RUINS_SP_AGENT
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Skedar Ruins - Special Agent Objective 3": HAS_SKEDAR_RUINS_SP_AGENT
-                                                    & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Special Agent): Gain access to Inner Sanctum": 
+            HAS_SKEDAR_RUINS_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Skedar Ruins - Special Agent Objective 4": HAS_SKEDAR_RUINS_SP_AGENT
-                                                    & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Special Agent): Assassinate Skedar leader": 
+            HAS_SKEDAR_RUINS_SP_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Complete: Skedar Ruins - Special Agent": HAS_SKEDAR_RUINS_SP_AGENT
-                                                  & HasAll("R-Tracker", "Target Amplifier")
-                                                  & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_skedar_ruins_weapons,
+        "Complete: Skedar Ruins (Special Agent)": 
+            HAS_SKEDAR_RUINS_SP_AGENT
+            & HasAll("R-Tracker", "Target Amplifier")
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
 
         # Stage 18 - Mr. Blonde's Revenge
-        "Mr. Blonde's Revenge - Special Agent Objective 1": HAS_MBR_SP_AGENT
-                                                            & Has("Skedar Bomb")
-                                                            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                            & (complete_mbr_weapons
-                                                            | Has("Cloaking Device")),
+        "Mr. Blonde's Revenge (Special Agent): Plant explosive device in lab lift": 
+            HAS_MBR_SP_AGENT
+            & Has("Skedar Bomb")
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & (complete_mbr_weapons
+            | Has("Cloaking Device")),
 
-        "Mr. Blonde's Revenge - Special Agent Objective 2": HAS_MBR_SP_AGENT
-                                                            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                            & complete_mbr_weapons,
+        "Mr. Blonde's Revenge (Special Agent): Locate and escort Cassandra to helipad": 
+            HAS_MBR_SP_AGENT
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_mbr_weapons,
 
-        "Complete: Mr. Blonde's Revenge - Special Agent": HAS_MBR_SP_AGENT
-                                                          & Has("Skedar Bomb")
-                                                          & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                          & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                          & complete_mbr_weapons,
+        "Complete: Mr. Blonde's Revenge (Special Agent)": 
+            HAS_MBR_SP_AGENT
+            & Has("Skedar Bomb")
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_mbr_weapons,
 
 
         # Stage 19 - Maian SOS
-        "Maian SOS - Special Agent Objective 1": HAS_MAIAN_SOS_SP_AGENT
-                                                 & can_leave_maian_sos_room
-                                                 & complete_maian_sos_weapons,
+        "Maian SOS (Special Agent): Sabotage enemy medical experiment": 
+            HAS_MAIAN_SOS_SP_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
-        "Maian SOS - Special Agent Objective 2": HAS_MAIAN_SOS_SP_AGENT
-                                                 & can_leave_maian_sos_room
-                                                 & complete_maian_sos_weapons,
+        "Maian SOS (Special Agent): Activate distress signal": 
+            HAS_MAIAN_SOS_SP_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
-        "Complete: Maian SOS - Special Agent": HAS_MAIAN_SOS_SP_AGENT
-                                               & can_leave_maian_sos_room
-                                               & complete_maian_sos_weapons,
+        "Complete: Maian SOS (Special Agent)": 
+            HAS_MAIAN_SOS_SP_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
 
         # Stage 20 - WAR!
-        "WAR! - Special Agent Objective 1": HAS_WAR_SP_AGENT
-                                            & complete_war_weapons,
+        "WAR! (Special Agent): Kill Skedar King": 
+            HAS_WAR_SP_AGENT
+            & complete_war_weapons,
 
-        "WAR! - Special Agent Objective 2": HAS_WAR_SP_AGENT
-                                            & complete_war_weapons,
+        "WAR! (Special Agent): Kill Skedar King 2": 
+            HAS_WAR_SP_AGENT
+            & complete_war_weapons,
 
-        "Complete: WAR! - Special Agent": HAS_WAR_SP_AGENT
-                                          & complete_war_weapons,
+        "Complete: WAR! (Special Agent)": 
+            HAS_WAR_SP_AGENT
+            & complete_war_weapons,
 
 
         # Stage 21 - The Duel
-        "The Duel - Special Agent Objective 1": HAS_DUEL_SP_AGENT
-                                                & complete_duel_weapons,
+        "The Duel (Special Agent): Defeat dataDyne guard": 
+            HAS_DUEL_SP_AGENT
+            & complete_duel_weapons,
 
-        "The Duel - Special Agent Objective 2": HAS_DUEL_SP_AGENT
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & complete_duel_weapons,
+        "The Duel (Special Agent): Defeat Jonathan Dark": 
+            HAS_DUEL_SP_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_duel_weapons,
 
-        "Complete: The Duel - Special Agent": HAS_DUEL_SP_AGENT
-                                              & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                              & complete_duel_weapons,
+        "Complete: The Duel (Special Agent)": 
+            HAS_DUEL_SP_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_duel_weapons,
     }
 
 
     perfect_agent_rules = {
         # Stage 1 - Defection
-        "dD Defection - Perfect Agent Objective 1": HAS_DEFECTION_PF_AGENT
-                                                    & Has("ECM Mine")
-                                                    & (has_defection_weapon
-                                                    | perfect_logic),
+        "dD Defection (Perfect Agent): Disable internal security hub": 
+            HAS_DEFECTION_PF_AGENT
+            & Has("ECM Mine")
+            & (has_defection_weapon
+            | perfect_logic),
 
-        "dD Defection - Perfect Agent Objective 2": HAS_DEFECTION_PF_AGENT
-                                                    & HAS_DD_KEYS
-                                                    & (has_defection_weapon
-                                                    | perfect_logic),
+        "dD Defection (Perfect Agent): Obtain keycode necklace": 
+            HAS_DEFECTION_PF_AGENT
+            & HAS_DD_KEYS
+            & (has_defection_weapon
+            | perfect_logic),
 
-        "dD Defection - Perfect Agent Objective 3": HAS_DEFECTION_PF_AGENT
-                                                    & Has("Data Uplink")
-                                                    & complete_defection_weapons,
+        "dD Defection (Perfect Agent): Download project files": 
+            HAS_DEFECTION_PF_AGENT
+            & Has("Data Uplink")
+            & complete_defection_weapons,
 
-        "dD Defection - Perfect Agent Objective 4": HAS_DEFECTION_PF_AGENT
-                                                    & Has("ECM Mine")
-                                                    & complete_defection_weapons,
+        "dD Defection (Perfect Agent): Disable external comms hub": 
+            HAS_DEFECTION_PF_AGENT
+            & Has("ECM Mine")
+            & complete_defection_weapons,
 
-        "dD Defection - Perfect Agent Objective 5": HAS_DEFECTION_PF_AGENT
-                                                    & HAS_DD_KEYS
-                                                    & complete_defection_weapons,
+        "dD Defection (Perfect Agent): Gain entrance to laboratory": 
+            HAS_DEFECTION_PF_AGENT
+            & HAS_DD_KEYS
+            & complete_defection_weapons,
 
-        "Complete: dD Defection - Perfect Agent": HAS_DEFECTION_PF_AGENT
-                                                  & HasAll("ECM Mine", "Data Uplink")
-                                                  & HAS_DD_KEYS
-                                                  & complete_defection_weapons,
+        "Complete: dD Defection (Perfect Agent)": 
+            HAS_DEFECTION_PF_AGENT
+            & HasAll("ECM Mine", "Data Uplink")
+            & HAS_DD_KEYS
+            & complete_defection_weapons,
 
 
         # Stage 2 - Investigation
-        "dD Investigation - Perfect Agent Objective 1": HAS_INVESTIGATION_PF_AGENT
-                                                        & Has("CamSpy")
-                                                        & has_investigation_weapon,
+        "dD Investigation (Perfect Agent): Holograph radioactive isotope": 
+            HAS_INVESTIGATION_PF_AGENT
+            & Has("CamSpy")
+            & has_investigation_weapon,
 
-        "dD Investigation - Perfect Agent Objective 2": HAS_INVESTIGATION_PF_AGENT
-                                                        & has_investigation_weapon,
+        "dD Investigation (Perfect Agent): Start security maintenance cycle": 
+            HAS_INVESTIGATION_PF_AGENT
+            & has_investigation_weapon,
 
-        "dD Investigation - Perfect Agent Objective 3": HAS_INVESTIGATION_PF_AGENT
-                                                        & has_investigation_weapon,
+        "dD Investigation (Perfect Agent): Shut down experiments": 
+            HAS_INVESTIGATION_PF_AGENT
+            & has_investigation_weapon,
 
-        "dD Investigation - Perfect Agent Objective 4": HAS_INVESTIGATION_PF_AGENT
-                                                        & HasAll("Data Uplink", "Night Vision", "Shield Tech Item")
-                                                        & complete_investigation_weapons
-                                                        & has_investigation_k7,
+        "dD Investigation (Perfect Agent): Obtain experimental technologies": 
+            HAS_INVESTIGATION_PF_AGENT
+            & HasAll("Data Uplink", "Night Vision", "Shield Tech Item")
+            & complete_investigation_weapons
+            & has_investigation_k7,
 
-        "dD Investigation - Perfect Agent Objective 5": HAS_INVESTIGATION_PF_AGENT
-                                                        & HasAll("CamSpy", "Data Uplink", "Night Vision", "Shield Tech Item")
-                                                        & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                        & complete_investigation_weapons
-                                                        & has_investigation_k7,
+        "dD Investigation (Perfect Agent): Locate Dr. Caroll": 
+            HAS_INVESTIGATION_PF_AGENT
+            & HasAll("CamSpy", "Data Uplink", "Night Vision", "Shield Tech Item")
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_investigation_weapons
+            & has_investigation_k7,
 
-        "Complete: dD Investigation - Perfect Agent": HAS_INVESTIGATION_PF_AGENT
-                                                      & HasAll("CamSpy", "Data Uplink", "Night Vision", "Shield Tech Item")
-                                                      & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                      & complete_investigation_weapons
-                                                      & has_investigation_k7,
+        "Complete: dD Investigation (Perfect Agent)": 
+            HAS_INVESTIGATION_PF_AGENT
+            & HasAll("CamSpy", "Data Uplink", "Night Vision", "Shield Tech Item")
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_investigation_weapons
+            & has_investigation_k7,
 
 
         # Stage 3 - Extraction
-        "dD Extraction - Perfect Agent Objective 1": HAS_EXTRACTION_PF_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & has_extraction_weapon,
+        "dD Extraction (Perfect Agent): Access foyer elevator": 
+            HAS_EXTRACTION_PF_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & has_extraction_weapon,
 
-        "dD Extraction - Perfect Agent Objective 2": HAS_EXTRACTION_PF_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & has_extraction_weapon,
+        "dD Extraction (Perfect Agent): Reactivate office elevator": 
+            HAS_EXTRACTION_PF_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & has_extraction_weapon,
 
-        "dD Extraction - Perfect Agent Objective 3": HAS_EXTRACTION_PF_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & complete_extraction_weapons
-                                                     & (has_extraction_explosive
-                                                     | perfect_logic),
+        "dD Extraction (Perfect Agent): Destroy dataDyne hovercopter": 
+            HAS_EXTRACTION_PF_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & complete_extraction_weapons
+            & (has_extraction_explosive
+            | perfect_logic),
 
-        "dD Extraction - Perfect Agent Objective 4": HAS_EXTRACTION_PF_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                     & complete_extraction_weapons,
+        "dD Extraction (Perfect Agent): Defeat Cassandra's bodyguards": 
+            HAS_EXTRACTION_PF_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
-        "dD Extraction - Perfect Agent Objective 5": HAS_EXTRACTION_PF_AGENT
-                                                     & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                     & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                     & complete_extraction_weapons,
+        "dD Extraction (Perfect Agent): Rendezvous at helipad": 
+            HAS_EXTRACTION_PF_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons,
 
-        "Complete: dD Extraction - Perfect Agent": HAS_EXTRACTION_PF_AGENT
-                                                   & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_extraction_weapons
-                                                   & (has_extraction_explosive
-                                                   | perfect_logic),
+        "Complete: dD Extraction (Perfect Agent)": 
+            HAS_EXTRACTION_PF_AGENT
+            & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & complete_extraction_weapons
+            & (has_extraction_explosive
+            | perfect_logic),
 
 
         # Stage 4 - Carrington Villa
-        "Carrington Villa - Perfect Agent Objective 1": HAS_VILLA_PF_AGENT
-                                                        & has_villa_weapon_perfect,
+        "Carrington Villa (Perfect Agent): Eliminate rooftop snipers": 
+            HAS_VILLA_PF_AGENT
+            & has_villa_weapon_perfect,
 
-        "Carrington Villa - Perfect Agent Objective 2": HAS_VILLA_PF_AGENT
-                                                        & has_villa_weapon_perfect,
+        "Carrington Villa (Perfect Agent): Activate wind generator": 
+            HAS_VILLA_PF_AGENT
+            & has_villa_weapon_perfect,
 
-        "Carrington Villa - Perfect Agent Objective 3": HAS_VILLA_PF_AGENT
-                                                        & complete_villa_weapons_perfect,
+        "Carrington Villa (Perfect Agent): Locate and eliminate dataDyne hackers": 
+            HAS_VILLA_PF_AGENT
+            & complete_villa_weapons_perfect,
 
-        "Carrington Villa - Perfect Agent Objective 4": HAS_VILLA_PF_AGENT,
+        "Carrington Villa (Perfect Agent): Capture dataDyne guard": 
+            HAS_VILLA_PF_AGENT,
 
-        "Carrington Villa - Perfect Agent Objective 5": HAS_VILLA_PF_AGENT
-                                                        & Has("Cellar Key Card")
-                                                        & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                        & complete_villa_weapons_perfect,
+        "Carrington Villa (Perfect Agent): Rescue Carrington": 
+            HAS_VILLA_PF_AGENT
+            & Has("Cellar Key Card")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_villa_weapons_perfect,
 
-        "Complete: Carrington Villa - Perfect Agent": HAS_VILLA_PF_AGENT
-                                                      & Has("Cellar Key Card")
-                                                      & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                      & complete_villa_weapons_perfect,
+        "Complete: Carrington Villa (Perfect Agent)": 
+            HAS_VILLA_PF_AGENT
+            & Has("Cellar Key Card")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_villa_weapons_perfect,
 
 
         # Stage 5 - Chicago
-        "Chicago - Perfect Agent Objective 1": HAS_CHICAGO_PF_AGENT
-                                               & Has("Data Uplink")
-                                               & has_chicago_weapon
-                                               & has_chicago_remote_mine,
+        "Chicago (Perfect Agent): Retrieve drop point equipment": 
+            HAS_CHICAGO_PF_AGENT
+            & Has("Data Uplink")
+            & has_chicago_weapon
+            & has_chicago_remote_mine,
 
-        "Chicago - Perfect Agent Objective 2": HAS_CHICAGO_PF_AGENT
-                                               & Has("Tracer Bug")
-                                               & has_chicago_weapon,
+        "Chicago (Perfect Agent): Attach tracer to limousine": 
+            HAS_CHICAGO_PF_AGENT
+            & Has("Tracer Bug")
+            & has_chicago_weapon,
 
-        "Chicago - Perfect Agent Objective 3": HAS_CHICAGO_PF_AGENT
-                                               & has_chicago_weapon
-                                               & has_chicago_remote_mine,
+        "Chicago (Perfect Agent): Prepare escape route": 
+            HAS_CHICAGO_PF_AGENT
+            & has_chicago_weapon
+            & has_chicago_remote_mine,
 
-        "Chicago - Perfect Agent Objective 4": HAS_CHICAGO_PF_AGENT
-                                               & (Has("Data Uplink")
-                                               | Has("CamSpy", options=[veteran_and_above_logic]))
-                                               & has_chicago_weapon,
+        "Chicago (Perfect Agent): Create vehicular diversion": 
+            HAS_CHICAGO_PF_AGENT
+            & (Has("Data Uplink")
+            | Has("CamSpy", options=[veteran_and_above_logic]))
+            & has_chicago_weapon,
 
-        "Chicago - Perfect Agent Objective 5": HAS_CHICAGO_PF_AGENT
-                                               & HasAll("Data Uplink", "Tracer Bug")
-                                               & complete_chicago_weapons
-                                               & has_chicago_remote_mine,
+        "Chicago (Perfect Agent): Gain entry to G5 Building": 
+            HAS_CHICAGO_PF_AGENT
+            & HasAll("Data Uplink", "Tracer Bug")
+            & complete_chicago_weapons
+            & has_chicago_remote_mine,
 
-        "Complete: Chicago - Perfect Agent": HAS_CHICAGO_PF_AGENT
-                                             & HasAll("Data Uplink", "Tracer Bug")
-                                             & complete_chicago_weapons
-                                             & has_chicago_remote_mine,
+        "Complete: Chicago (Perfect Agent)": 
+            HAS_CHICAGO_PF_AGENT
+            & HasAll("Data Uplink", "Tracer Bug")
+            & complete_chicago_weapons
+            & has_chicago_remote_mine,
 
 
         # Stage 6 - G5 Building
-        "G5 Building - Perfect Agent Objective 1": HAS_G5_PF_AGENT
-                                                   & HAS_G5_KEYS
-                                                   & has_g5_weapon,
+        "G5 Building (Perfect Agent): Disable damping field generator": 
+            HAS_G5_PF_AGENT
+            & HAS_G5_KEYS
+            & has_g5_weapon,
 
-        "G5 Building - Perfect Agent Objective 2": HAS_G5_PF_AGENT
-                                                   & HAS_G5_KEYS
-                                                   & has_g5_weapon,
+        "G5 Building (Perfect Agent): Deactivate laser grid systems": 
+            HAS_G5_PF_AGENT
+            & HAS_G5_KEYS
+            & has_g5_weapon,
 
-        "G5 Building - Perfect Agent Objective 3": HAS_G5_PF_AGENT
-                                                   & Has("CamSpy")
-                                                   & HAS_G5_KEYS
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & has_g5_weapon,
+        "G5 Building (Perfect Agent): Holograph meeting conspirators": 
+            HAS_G5_PF_AGENT
+            & Has("CamSpy")
+            & HAS_G5_KEYS
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_g5_weapon,
 
-        "G5 Building - Perfect Agent Objective 4": HAS_G5_PF_AGENT
-                                                   & HasAll("Door Decoder", "Backup Disk")
-                                                   & HAS_G5_KEYS
-                                                   & complete_g5_weapons,
+        "G5 Building (Perfect Agent): Retrieve Dr. Caroll backup from safe": 
+            HAS_G5_PF_AGENT
+            & HasAll("Door Decoder", "Backup Disk")
+            & HAS_G5_KEYS
+            & complete_g5_weapons,
 
-        "G5 Building - Perfect Agent Objective 5": HAS_G5_PF_AGENT
-                                                   & HAS_G5_KEYS
-                                                   & complete_g5_weapons
-                                                   & (has_remote_mine | has_explosive),
+        "G5 Building (Perfect Agent): Exit building": 
+            HAS_G5_PF_AGENT
+            & HAS_G5_KEYS
+            & complete_g5_weapons
+            & (has_remote_mine | has_explosive),
 
-        "Complete: G5 Building - Perfect Agent": HAS_G5_PF_AGENT
-                                                 & HasAll("CamSpy", "Door Decoder", "Backup Disk")
-                                                 & HAS_G5_KEYS
-                                                 & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                 & complete_g5_weapons
-                                                 & (has_remote_mine | has_explosive),
+        "Complete: G5 Building (Perfect Agent)": 
+            HAS_G5_PF_AGENT
+            & HasAll("CamSpy", "Door Decoder", "Backup Disk")
+            & HAS_G5_KEYS
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_g5_weapons
+            & (has_remote_mine | has_explosive),
 
 
         # Stage 7 - A51 Infiltration
-        "A51 Infiltration - Perfect Agent Objective 1": HAS_INFILTRATION_PF_AGENT
-                                                        & Has("Explosives")
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Perfect Agent): Shut down air intercept radar": 
+            HAS_INFILTRATION_PF_AGENT
+            & Has("Explosives")
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Perfect Agent Objective 2": HAS_INFILTRATION_PF_AGENT
-                                                        & Has("Comms Rider")
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Perfect Agent): Plant comms device on antenna": 
+            HAS_INFILTRATION_PF_AGENT
+            & Has("Comms Rider")
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Perfect Agent Objective 3": HAS_INFILTRATION_PF_AGENT
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Perfect Agent): Disable all robot interceptors": 
+            HAS_INFILTRATION_PF_AGENT
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Perfect Agent Objective 4": HAS_INFILTRATION_PF_AGENT
-                                                        & HAS_A51_INFIL_KEYS
-                                                        & has_infiltration_weapon,
+        "A51 Infiltration (Perfect Agent): Gain access to hangar lift": 
+            HAS_INFILTRATION_PF_AGENT
+            & HAS_A51_INFIL_KEYS
+            & has_infiltration_weapon,
 
-        "A51 Infiltration - Perfect Agent Objective 5": HAS_INFILTRATION_PF_AGENT
-                                                        & HasAll("Explosives", "Comms Rider")
-                                                        & HAS_A51_INFIL_KEYS
-                                                        & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                        & complete_infiltration_weapons,
+        "A51 Infiltration (Perfect Agent): Make contact with CI spy": 
+            HAS_INFILTRATION_PF_AGENT
+            & HasAll("Explosives", "Comms Rider")
+            & HAS_A51_INFIL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_infiltration_weapons,
 
-        "Complete: A51 Infiltration - Perfect Agent": HAS_INFILTRATION_PF_AGENT
-                                                      & HasAll("Explosives", "Comms Rider")
-                                                      & HAS_A51_INFIL_KEYS
-                                                      & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                      & complete_infiltration_weapons,
+        "Complete: A51 Infiltration (Perfect Agent)": 
+            HAS_INFILTRATION_PF_AGENT
+            & HasAll("Explosives", "Comms Rider")
+            & HAS_A51_INFIL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_infiltration_weapons,
 
 
         # Stage 8 - A51 Rescue
-        "A51 Rescue - Perfect Agent Objective 1": HAS_RESCUE_PF_AGENT
-                                                  & Has("Data Uplink")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & has_rescue_weapon,
+        "A51 Rescue (Perfect Agent): Destroy computer records": 
+            HAS_RESCUE_PF_AGENT
+            & Has("Data Uplink")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Perfect Agent Objective 2": HAS_RESCUE_PF_AGENT
-                                                  & Has("X-Ray Scanner")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & has_rescue_weapon,
+        "A51 Rescue (Perfect Agent): Locate conspiracy evidence": 
+            HAS_RESCUE_PF_AGENT
+            & Has("X-Ray Scanner")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Perfect Agent Objective 3": HAS_RESCUE_PF_AGENT
-                                                  & Has("Lab Clothes")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & has_rescue_weapon,
+        "A51 Rescue (Perfect Agent): Obtain and use lab technician disguise": 
+            HAS_RESCUE_PF_AGENT
+            & Has("Lab Clothes")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & has_rescue_weapon,
 
-        "A51 Rescue - Perfect Agent Objective 4": HAS_RESCUE_PF_AGENT
-                                                  & HasAll("Data Uplink", "X-Ray Scanner", "Lab Clothes")
-                                                  & HAS_A51_RESCUE_FIRST_KEY
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_rescue_weapons,
+        "A51 Rescue (Perfect Agent): Gain access to autospy lab": 
+            HAS_RESCUE_PF_AGENT
+            & HasAll("Data Uplink", "X-Ray Scanner", "Lab Clothes")
+            & HAS_A51_RESCUE_FIRST_KEY
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
-        "A51 Rescue - Perfect Agent Objective 5": HAS_RESCUE_PF_AGENT
-                                                  & HasAll("Data Uplink", "X-Ray Scanner", "Lab Clothes")
-                                                  & HAS_A51_RESCUE_ALL_KEYS
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_rescue_weapons,
+        "A51 Rescue (Perfect Agent): Rescue the crash Survivor": 
+            HAS_RESCUE_PF_AGENT
+            & HasAll("Data Uplink", "X-Ray Scanner", "Lab Clothes")
+            & HAS_A51_RESCUE_ALL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
-        "Complete: A51 Rescue - Perfect Agent": HAS_RESCUE_PF_AGENT
-                                                & HasAll("Data Uplink", "X-Ray Scanner", "Lab Clothes")
-                                                & HAS_A51_RESCUE_ALL_KEYS
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_rescue_weapons,
+        "Complete: A51 Rescue (Perfect Agent)": 
+            HAS_RESCUE_PF_AGENT
+            & HasAll("Data Uplink", "X-Ray Scanner", "Lab Clothes")
+            & HAS_A51_RESCUE_ALL_KEYS
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_rescue_weapons,
 
 
         # Stage 9 - A51 Escape
-        "A51 Escape - Perfect Agent Objective 1": HAS_ESCAPE_PF_AGENT
-                                                  & Has("Alien Medpack")
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & has_escape_weapon,
+        "A51 Escape (Perfect Agent): Locate alien tech medpack": 
+            HAS_ESCAPE_PF_AGENT
+            & Has("Alien Medpack")
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_escape_weapon,
 
-        "A51 Escape - Perfect Agent Objective 2": HAS_ESCAPE_PF_AGENT
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & has_escape_weapon,
+        "A51 Escape (Perfect Agent): Rendezvous with CI spy": 
+            HAS_ESCAPE_PF_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_escape_weapon,
 
-        "A51 Escape - Perfect Agent Objective 3": HAS_ESCAPE_PF_AGENT
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_escape_weapons,
+        "A51 Escape (Perfect Agent): Locate secret hangar": 
+            HAS_ESCAPE_PF_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "A51 Escape - Perfect Agent Objective 4": HAS_ESCAPE_PF_AGENT
-                                                  & Has("Alien Medpack")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_escape_weapons,
+        "A51 Escape (Perfect Agent): Revive Maian Bodyguard": 
+            HAS_ESCAPE_PF_AGENT
+            & Has("Alien Medpack")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "A51 Escape - Perfect Agent Objective 5": HAS_ESCAPE_PF_AGENT
-                                                  & Has("Alien Medpack")
-                                                  & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_escape_weapons,
+        "A51 Escape (Perfect Agent): Escape from Area 51": 
+            HAS_ESCAPE_PF_AGENT
+            & Has("Alien Medpack")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
-        "Complete: A51 Escape - Perfect Agent": HAS_ESCAPE_PF_AGENT
-                                                & Has("Alien Medpack")
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_escape_weapons,
+        "Complete: A51 Escape (Perfect Agent)": 
+            HAS_ESCAPE_PF_AGENT
+            & Has("Alien Medpack")
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_escape_weapons,
 
 
         # Stage 10 - Air Base
-        "Air Base - Perfect Agent Objective 1": HAS_AIR_BASE_PF_AGENT
-                                                & Has("Stewardess Disguise")
-                                                & has_sedate,
+        "Air Base (Perfect Agent): Obtain disguise and enter base": 
+            HAS_AIR_BASE_PF_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate,
 
-        "Air Base - Perfect Agent Objective 2": HAS_AIR_BASE_PF_AGENT
-                                                & HasAll("Stewardess Disguise", "Suitcase")
-                                                & has_sedate,
+        "Air Base (Perfect Agent): Check in equipment": 
+            HAS_AIR_BASE_PF_AGENT
+            & HasAll("Stewardess Disguise", "Suitcase")
+            & has_sedate,
 
-        "Air Base - Perfect Agent Objective 3": HAS_AIR_BASE_PF_AGENT
-                                                & Has("Stewardess Disguise")
-                                                & has_sedate,
+        "Air Base (Perfect Agent): Subvert security monitoring system": 
+            HAS_AIR_BASE_PF_AGENT
+            & Has("Stewardess Disguise")
+            & has_sedate,
 
-        "Air Base - Perfect Agent Objective 4": HAS_AIR_BASE_PF_AGENT
-                                                & HasAll("Stewardess Disguise", "Flight Plans")
-                                                & has_sedate
-                                                & (complete_air_base_weapons
-                                                | has_air_base_explosive),
+        "Air Base (Perfect Agent): Obtain flight plans from safe": 
+            HAS_AIR_BASE_PF_AGENT
+            & HasAll("Stewardess Disguise", "Flight Plans")
+            & has_sedate
+            & (complete_air_base_weapons
+            | has_air_base_explosive),
 
-        "Air Base - Perfect Agent Objective 5": HAS_AIR_BASE_PF_AGENT
-                                                & HasAll("Stewardess Disguise", "Suitcase", "Flight Plans")
-                                                & has_sedate
-                                                & complete_air_base_weapons,
+        "Air Base (Perfect Agent): Board Air Force One": 
+            HAS_AIR_BASE_PF_AGENT
+            & HasAll("Stewardess Disguise", "Suitcase", "Flight Plans")
+            & has_sedate
+            & complete_air_base_weapons,
 
-        "Complete: Air Base - Perfect Agent": HAS_AIR_BASE_PF_AGENT
-                                              & HasAll("Stewardess Disguise", "Suitcase", "Flight Plans")
-                                              & has_sedate
-                                              & complete_air_base_weapons,
+        "Complete: Air Base (Perfect Agent)": 
+            HAS_AIR_BASE_PF_AGENT
+            & HasAll("Stewardess Disguise", "Suitcase", "Flight Plans")
+            & has_sedate
+            & complete_air_base_weapons,
 
 
         # Stage 11 - Air Force One
-        "Air Force One - Perfect Agent Objective 1": HAS_AFO_PF_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY,
+        "Air Force One (Perfect Agent): Locate and retrieve equipment": 
+            HAS_AFO_PF_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY,
 
-        "Air Force One - Perfect Agent Objective 2": HAS_AFO_PF_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True),
+        "Air Force One (Perfect Agent): Locate President": 
+            HAS_AFO_PF_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True),
 
-        "Air Force One - Perfect Agent Objective 3": HAS_AFO_PF_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                     & complete_afo_weapons,
+        "Air Force One (Perfect Agent): Get President to escape capsule": 
+            HAS_AFO_PF_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & complete_afo_weapons,
 
-        "Air Force One - Perfect Agent Objective 4": HAS_AFO_PF_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                     & has_afo_weapon
-                                                     & has_afo_timed_mine,
+        "Air Force One (Perfect Agent): Secure Air Force One flight plan": 
+            HAS_AFO_PF_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & has_afo_weapon
+            & has_afo_timed_mine,
 
-        "Air Force One - Perfect Agent Objective 5": HAS_AFO_PF_AGENT
-                                                     & Has("Suitcase")
-                                                     & HAS_AFO_LIFT_KEY
-                                                     & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                     & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                     & has_afo_weapon
-                                                     & has_afo_timed_mine,
+        "Air Force One (Perfect Agent): Detach UFO from Air Force One": 
+            HAS_AFO_PF_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_afo_weapon
+            & has_afo_timed_mine,
 
-        "Complete: Air Force One - Perfect Agent": HAS_AFO_PF_AGENT
-                                                   & Has("Suitcase")
-                                                   & HAS_AFO_LIFT_KEY
-                                                   & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_afo_weapons
-                                                   & has_afo_timed_mine,
+        "Complete: Air Force One (Perfect Agent)": 
+            HAS_AFO_PF_AGENT
+            & Has("Suitcase")
+            & HAS_AFO_LIFT_KEY
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_afo_weapons
+            & has_afo_timed_mine,
 
 
         # Stage 12 - Crash Site
-        "Crash Site - Perfect Agent Objective 1": HAS_CRASH_SITE_PF_AGENT
-                                                  & Has("President Scanner")
-                                                  & (has_crash_site_weapon
-                                                  | hard_logic
-                                                  | perfect_logic),
+        "Crash Site (Perfect Agent): Retrieve Presidential medical scanner": 
+            HAS_CRASH_SITE_PF_AGENT
+            & Has("President Scanner")
+            & (has_crash_site_weapon
+            | hard_logic
+            | perfect_logic),
 
-        "Crash Site - Perfect Agent Objective 2": HAS_CRASH_SITE_PF_AGENT
-                                                  & (has_crash_site_weapon
-                                                  | hard_logic
-                                                  | perfect_logic),
+        "Crash Site (Perfect Agent): Activate distress beacon": 
+            HAS_CRASH_SITE_PF_AGENT
+            & (has_crash_site_weapon
+            | hard_logic
+            | perfect_logic),
 
-        "Crash Site - Perfect Agent Objective 3": HAS_CRASH_SITE_PF_AGENT
-                                                  & complete_crash_site_weapons
-                                                  & (has_crash_site_explosive
-                                                  | has_dy357lx
-                                                  | perfect_logic),
+        "Crash Site (Perfect Agent): Shut down enemy jamming device": 
+            HAS_CRASH_SITE_PF_AGENT
+            & complete_crash_site_weapons
+            & (has_crash_site_explosive
+            | has_dy357lx
+            | perfect_logic),
 
-        "Crash Site - Perfect Agent Objective 4": HAS_CRASH_SITE_PF_AGENT
-                                                  & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                                  & has_crash_site_weapon,
+        "Crash Site (Perfect Agent): Retire Presidential clone": 
+            HAS_CRASH_SITE_PF_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & has_crash_site_weapon,
 
-        "Crash Site - Perfect Agent Objective 5": HAS_CRASH_SITE_PF_AGENT
-                                                  & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
-                                                  & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & has_crash_site_weapon,
+        "Crash Site (Perfect Agent): Locate and rescue President": 
+            HAS_CRASH_SITE_PF_AGENT
+            & Has("President Scanner", options=[normal_logic], filtered_resolution=True)
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_crash_site_weapon,
 
-        "Complete: Crash Site - Perfect Agent": HAS_CRASH_SITE_PF_AGENT
-                                                & Has("President Scanner")
-                                                & Has("President", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_crash_site_weapons
-                                                & (has_crash_site_explosive
-                                                | has_dy357lx
-                                                | perfect_logic),
+        "Complete: Crash Site (Perfect Agent)": 
+            HAS_CRASH_SITE_PF_AGENT
+            & Has("President Scanner")
+            & Has("President", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_crash_site_weapons
+            & (has_crash_site_explosive
+            | has_dy357lx
+            | perfect_logic),
 
 
         # Stage 13 - Pelagic II
-        "Pelagic II - Perfect Agent Objective 1": HAS_PELAGIC_PF_AGENT
-                                                  & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Perfect Agent): Disable primary power source": 
+            HAS_PELAGIC_PF_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & has_pelagic_weapon,
 
-        "Pelagic II - Perfect Agent Objective 2": HAS_PELAGIC_PF_AGENT
-                                                  & Has("Research Tape")
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Perfect Agent): Secure laboratories and research data": 
+            HAS_PELAGIC_PF_AGENT
+            & Has("Research Tape")
+            & has_pelagic_weapon,
 
-        "Pelagic II - Perfect Agent Objective 3": HAS_PELAGIC_PF_AGENT
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Perfect Agent): Deactivate GPS and autopilot": 
+            HAS_PELAGIC_PF_AGENT
+            & has_pelagic_weapon,
 
-        "Pelagic II - Perfect Agent Objective 4": HAS_PELAGIC_PF_AGENT
-                                                  & has_pelagic_weapon,
+        "Pelagic II (Perfect Agent): Activate Moon Pool lift": 
+            HAS_PELAGIC_PF_AGENT
+            & has_pelagic_weapon,
 
-        "Pelagic II - Perfect Agent Objective 5": HAS_PELAGIC_PF_AGENT
-                                                  & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                                  & Has("Research Tape")
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_pelagic_weapons,
+        "Pelagic II (Perfect Agent): Rendezvous and escape with Elvis": 
+            HAS_PELAGIC_PF_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & Has("Research Tape")
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_pelagic_weapons,
 
-        "Complete: Pelagic II - Perfect Agent": HAS_PELAGIC_PF_AGENT
-                                                & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
-                                                & Has("Research Tape")
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_pelagic_weapons,
+        "Complete: Pelagic II (Perfect Agent)": 
+            HAS_PELAGIC_PF_AGENT
+            & Has("X-Ray Scanner", options=[hard_and_below_logic], filtered_resolution=True)
+            & Has("Research Tape")
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_pelagic_weapons,
 
 
         # Stage 14 - Deep Sea
-        "Deep Sea - Perfect Agent Objective 1": HAS_DEEP_SEA_PF_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & has_deep_sea_weapon,
+        "Deep Sea (Perfect Agent): Reactivate teleportals": 
+            HAS_DEEP_SEA_PF_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_deep_sea_weapon,
 
-        "Deep Sea - Perfect Agent Objective 2": HAS_DEEP_SEA_PF_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & has_deep_sea_farsight,
+        "Deep Sea (Perfect Agent): Disable Cetan megaweapon": 
+            HAS_DEEP_SEA_PF_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & has_deep_sea_farsight,
 
-        "Deep Sea - Perfect Agent Objective 3": HAS_DEEP_SEA_PF_AGENT
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & has_deep_sea_farsight,
+        "Deep Sea (Perfect Agent): Secure control room": 
+            HAS_DEEP_SEA_PF_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & has_deep_sea_farsight,
 
-        "Deep Sea - Perfect Agent Objective 4": HAS_DEEP_SEA_PF_AGENT
-                                                & Has("Backup Disk")
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & has_deep_sea_farsight,
+        "Deep Sea (Perfect Agent): Restore Dr. Caroll's personality": 
+            HAS_DEEP_SEA_PF_AGENT
+            & Has("Backup Disk")
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & has_deep_sea_farsight,
 
-        "Deep Sea - Perfect Agent Objective 5": HAS_DEEP_SEA_PF_AGENT
-                                                & Has("Backup Disk")
-                                                & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                                & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                & complete_deep_sea_weapons
-                                                & has_deep_sea_farsight,
+        "Deep Sea (Perfect Agent): Escape from Cetan ship": 
+            HAS_DEEP_SEA_PF_AGENT
+            & Has("Backup Disk")
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & has_deep_sea_farsight,
 
-        "Complete: Deep Sea - Perfect Agent": HAS_DEEP_SEA_PF_AGENT
-                                              & Has("Backup Disk")
-                                              & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                              & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
-                                              & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                              & complete_deep_sea_weapons
-                                              & has_deep_sea_farsight,
+        "Complete: Deep Sea (Perfect Agent)": 
+            HAS_DEEP_SEA_PF_AGENT
+            & Has("Backup Disk")
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Dr. Caroll", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_deep_sea_weapons
+            & has_deep_sea_farsight,
 
 
         # Stage 15 - CI Defense
-        "CI Defense - Perfect Agent Objective 1": HAS_DEFENSE_PF_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & has_defense_weapon,
+        "CI Defense (Perfect Agent): Reactivate automatic defenses": 
+            HAS_DEFENSE_PF_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & has_defense_weapon,
 
-        "CI Defense - Perfect Agent Objective 2": HAS_DEFENSE_PF_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons,
+        "CI Defense (Perfect Agent): Release hostages": 
+            HAS_DEFENSE_PF_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons,
 
-        "CI Defense - Perfect Agent Objective 3": HAS_DEFENSE_PF_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons
-                                                  & has_defense_rcp120,
+        "CI Defense (Perfect Agent): Retrieve experimental weapon": 
+            HAS_DEFENSE_PF_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120,
 
-        "CI Defense - Perfect Agent Objective 4": HAS_DEFENSE_PF_AGENT
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons
-                                                  & ((has_defense_rcp120 & has_laser)
-                                                  | (veteran_and_above_logic & has_defense_explosive)),
+        "CI Defense (Perfect Agent): Destroy sensitive information": 
+            HAS_DEFENSE_PF_AGENT
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & ((has_defense_rcp120 & has_laser)
+            | (veteran_and_above_logic & has_defense_explosive)),
 
-        "CI Defense - Perfect Agent Objective 5": HAS_DEFENSE_PF_AGENT
-                                                  & Has("Data Uplink")
-                                                  & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_defense_weapons
-                                                  & has_defense_rcp120
-                                                  & has_defense_destroy_weapon,
+        "CI Defense (Perfect Agent): Deactivate bomb": 
+            HAS_DEFENSE_PF_AGENT
+            & Has("Data Uplink")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120
+            & has_defense_destroy_weapon,
 
-        "Complete: CI Defense - Perfect Agent": HAS_DEFENSE_PF_AGENT
-                                                & Has("Data Uplink")
-                                                & Has("Carrington", options=[npc_filter], filtered_resolution=True)
-                                                & complete_defense_weapons
-                                                & has_defense_rcp120
-                                                & has_defense_destroy_weapon,
+        "Complete: CI Defense (Perfect Agent)": 
+            HAS_DEFENSE_PF_AGENT
+            & Has("Data Uplink")
+            & Has("Carrington", options=[npc_filter], filtered_resolution=True)
+            & complete_defense_weapons
+            & has_defense_rcp120
+            & has_defense_destroy_weapon,
 
 
         # Stage 16 - Attack Ship
-        "Attack Ship - Perfect Agent Objective 1": HAS_ATTACK_SHIP_PF_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & has_attack_ship_weapon,
+        "Attack Ship (Perfect Agent): Disable shield system": 
+            HAS_ATTACK_SHIP_PF_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_attack_ship_weapon,
 
-        "Attack Ship - Perfect Agent Objective 2": HAS_ATTACK_SHIP_PF_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & has_attack_ship_weapon,
+        "Attack Ship (Perfect Agent): Open hangar doors": 
+            HAS_ATTACK_SHIP_PF_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & has_attack_ship_weapon,
 
-        "Attack Ship - Perfect Agent Objective 3": HAS_ATTACK_SHIP_PF_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_attack_ship_weapons,
+        "Attack Ship (Perfect Agent): Access navigational systems": 
+            HAS_ATTACK_SHIP_PF_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Attack Ship - Perfect Agent Objective 4": HAS_ATTACK_SHIP_PF_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_attack_ship_weapons,
+        "Attack Ship (Perfect Agent): Sabotage engine systems": 
+            HAS_ATTACK_SHIP_PF_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Attack Ship - Perfect Agent Objective 5": HAS_ATTACK_SHIP_PF_AGENT
-                                                   & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                   & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                   & complete_attack_ship_weapons,
+        "Attack Ship (Perfect Agent): Gain control of bridge": 
+            HAS_ATTACK_SHIP_PF_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
-        "Complete: Attack Ship - Perfect Agent": HAS_ATTACK_SHIP_PF_AGENT
-                                                 & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                 & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                 & complete_attack_ship_weapons,
+        "Complete: Attack Ship (Perfect Agent)": 
+            HAS_ATTACK_SHIP_PF_AGENT
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_attack_ship_weapons,
 
 
         # Stage 17 - Skedar Ruins
-        "Skedar Ruins - Perfect Agent Objective 1": HAS_SKEDAR_RUINS_PF_AGENT
-                                                    & HasAll("R-Tracker", "Target Amplifier")
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & has_skedar_ruins_weapon,
+        "Skedar Ruins (Perfect Agent): Identify temple targets": 
+            HAS_SKEDAR_RUINS_PF_AGENT
+            & HasAll("R-Tracker", "Target Amplifier")
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & has_skedar_ruins_weapon,
 
-        "Skedar Ruins - Perfect Agent Objective 2": HAS_SKEDAR_RUINS_PF_AGENT
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Perfect Agent): Activate bridge": 
+            HAS_SKEDAR_RUINS_PF_AGENT
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Skedar Ruins - Perfect Agent Objective 3": HAS_SKEDAR_RUINS_PF_AGENT
-                                                    & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Perfect Agent): Gain access to Inner Sanctum": 
+            HAS_SKEDAR_RUINS_PF_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Skedar Ruins - Perfect Agent Objective 4": HAS_SKEDAR_RUINS_PF_AGENT
-                                                    & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Perfect Agent): Destroy secret Skedar army": 
+            HAS_SKEDAR_RUINS_PF_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Skedar Ruins - Perfect Agent Objective 5": HAS_SKEDAR_RUINS_PF_AGENT
-                                                    & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                    & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                    & complete_skedar_ruins_weapons,
+        "Skedar Ruins (Perfect Agent): Assassinate Skedar leader": 
+            HAS_SKEDAR_RUINS_PF_AGENT
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
-        "Complete: Skedar Ruins - Perfect Agent": HAS_SKEDAR_RUINS_PF_AGENT
-                                                  & HasAll("R-Tracker", "Target Amplifier")
-                                                  & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
-                                                  & complete_skedar_ruins_weapons,
+        "Complete: Skedar Ruins (Perfect Agent)": 
+            HAS_SKEDAR_RUINS_PF_AGENT
+            & HasAll("R-Tracker", "Target Amplifier")
+            & Has("IR Scanner", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Elvis", options=[npc_filter], filtered_resolution=True)
+            & complete_skedar_ruins_weapons,
 
 
         # Stage 18 - Mr. Blonde's Revenge
-        "Mr. Blonde's Revenge - Perfect Agent Objective 1": HAS_MBR_PF_AGENT
-                                                            & Has("Skedar Bomb")
-                                                            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                            & (complete_mbr_weapons
-                                                            | Has("Cloaking Device")),
+        "Mr. Blonde's Revenge (Perfect Agent): Plant explosive device in lab lift": 
+            HAS_MBR_PF_AGENT
+            & Has("Skedar Bomb")
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & (complete_mbr_weapons
+            | Has("Cloaking Device")),
 
-        "Mr. Blonde's Revenge - Perfect Agent Objective 2": HAS_MBR_PF_AGENT
-                                                            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                            & (complete_mbr_weapons
-                                                            | (hard_logic & Has("CamSpy"))
-                                                            | (perfect_logic & Has("CamSpy"))),
+        "Mr. Blonde's Revenge (Perfect Agent): Eliminate dataDyne Captain": 
+            HAS_MBR_PF_AGENT
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & (complete_mbr_weapons
+            | (hard_logic & Has("CamSpy"))
+            | (perfect_logic & Has("CamSpy"))),
 
-        "Mr. Blonde's Revenge - Perfect Agent Objective 3": HAS_MBR_PF_AGENT
-                                                            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                            & complete_mbr_weapons,
+        "Mr. Blonde's Revenge (Perfect Agent): Locate and escort Cassandra to helipad": 
+            HAS_MBR_PF_AGENT
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_mbr_weapons,
 
-        "Complete: Mr. Blonde's Revenge - Perfect Agent": HAS_MBR_PF_AGENT
-                                                          & Has("Skedar Bomb")
-                                                          & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
-                                                          & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
-                                                          & complete_mbr_weapons,
+        "Complete: Mr. Blonde's Revenge (Perfect Agent)": 
+            HAS_MBR_PF_AGENT
+            & Has("Skedar Bomb")
+            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True)
+            & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
+            & complete_mbr_weapons,
 
 
         # Stage 19 - Maian SOS
-        "Maian SOS - Perfect Agent Objective 1": HAS_MAIAN_SOS_PF_AGENT
-                                                 & can_leave_maian_sos_room
-                                                 & complete_maian_sos_weapons,
+        "Maian SOS (Perfect Agent): Sabotage enemy medical experiment": 
+            HAS_MAIAN_SOS_PF_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
-        "Maian SOS - Perfect Agent Objective 2": HAS_MAIAN_SOS_PF_AGENT
-                                                 & can_leave_maian_sos_room
-                                                 & complete_maian_sos_weapons
-                                                 & (has_dy357lx
-                                                 | perfect_logic),
+        "Maian SOS (Perfect Agent): Destroy captured Maian saucer": 
+            HAS_MAIAN_SOS_PF_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons
+            & (has_dy357lx
+            | perfect_logic),
 
-        "Maian SOS - Perfect Agent Objective 3": HAS_MAIAN_SOS_PF_AGENT
-                                                 & can_leave_maian_sos_room
-                                                 & complete_maian_sos_weapons,
+        "Maian SOS (Perfect Agent): Activate distress signal": 
+            HAS_MAIAN_SOS_PF_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons,
 
-        "Complete: Maian SOS - Perfect Agent": HAS_MAIAN_SOS_PF_AGENT
-                                               & can_leave_maian_sos_room
-                                               & complete_maian_sos_weapons
-                                               & (has_dy357lx
-                                               | perfect_logic),
+        "Complete: Maian SOS (Perfect Agent)": 
+            HAS_MAIAN_SOS_PF_AGENT
+            & can_leave_maian_sos_room
+            & complete_maian_sos_weapons
+            & (has_dy357lx
+            | perfect_logic),
 
 
         # Stage 20 - WAR!
-        "WAR! - Perfect Agent Objective 1": HAS_WAR_PF_AGENT
-                                            & complete_war_weapons,
+        "WAR! (Perfect Agent): Kill Skedar King": 
+            HAS_WAR_PF_AGENT
+            & complete_war_weapons,
 
-        "WAR! - Perfect Agent Objective 2": HAS_WAR_PF_AGENT
-                                            & complete_war_weapons,
+        "WAR! (Perfect Agent): Kill Skedar King 2": 
+            HAS_WAR_PF_AGENT
+            & complete_war_weapons,
 
-        "WAR! - Perfect Agent Objective 3": HAS_WAR_PF_AGENT
-                                            & complete_war_weapons,
+        "WAR! (Perfect Agent): Kill Skedar King 3": 
+            HAS_WAR_PF_AGENT
+            & complete_war_weapons,
 
-        "Complete: WAR! - Perfect Agent": HAS_WAR_PF_AGENT
-                                          & complete_war_weapons,
+        "Complete: WAR! (Perfect Agent)": 
+            HAS_WAR_PF_AGENT
+            & complete_war_weapons,
 
 
         # Stage 21 - The Duel
-        "The Duel - Perfect Agent Objective 1": HAS_DUEL_PF_AGENT
-                                                & complete_duel_weapons,
+        "The Duel (Perfect Agent): Defeat dataDyne guard": 
+            HAS_DUEL_PF_AGENT
+            & complete_duel_weapons,
 
-        "The Duel - Perfect Agent Objective 2": HAS_DUEL_PF_AGENT
-                                                & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                                & complete_duel_weapons,
+        "The Duel (Perfect Agent): Defeat Jonathan Dark": 
+            HAS_DUEL_PF_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_duel_weapons,
 
-        "The Duel - Perfect Agent Objective 3": HAS_DUEL_PF_AGENT
-                                                & complete_duel_weapons,
+        "The Duel (Perfect Agent): Defeat Trent Easton": 
+            HAS_DUEL_PF_AGENT
+            & complete_duel_weapons,
 
-        "Complete: The Duel - Perfect Agent": HAS_DUEL_PF_AGENT
-                                              & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
-                                              & complete_duel_weapons,
+        "Complete: The Duel (Perfect Agent)": 
+            HAS_DUEL_PF_AGENT
+            & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
+            & complete_duel_weapons,
     }
 
 
     cheat_rules = {
         # Defection
-        "Cheat Unlock: Complete dD Defection": (agent_rules["Complete: dD Defection - Agent"])
-                                               | (special_agent_rules["Complete: dD Defection - Special Agent"])
-                                               | (perfect_agent_rules["Complete: dD Defection - Perfect Agent"]),
+        "Cheat Unlock: Complete dD Defection": (agent_rules["Complete: dD Defection (Agent)"])
+                                               | (special_agent_rules["Complete: dD Defection (Special Agent)"])
+                                               | (perfect_agent_rules["Complete: dD Defection (Perfect Agent)"]),
 
         # Investigation
-        "Cheat Unlock: Complete dD Investigation": (agent_rules["Complete: dD Investigation - Agent"])
-                                                   | (special_agent_rules["Complete: dD Investigation - Special Agent"])
-                                                   | (perfect_agent_rules["Complete: dD Investigation - Perfect Agent"]),
+        "Cheat Unlock: Complete dD Investigation": (agent_rules["Complete: dD Investigation (Agent)"])
+                                                   | (special_agent_rules["Complete: dD Investigation (Special Agent)"])
+                                                   | (perfect_agent_rules["Complete: dD Investigation (Perfect Agent)"]),
 
         # Extraction
-        "Cheat Unlock: Complete dD Extraction": (agent_rules["Complete: dD Extraction - Agent"])
-                                                | (special_agent_rules["Complete: dD Extraction - Special Agent"])
-                                                | (perfect_agent_rules["Complete: dD Extraction - Perfect Agent"]),
+        "Cheat Unlock: Complete dD Extraction": (agent_rules["Complete: dD Extraction (Agent)"])
+                                                | (special_agent_rules["Complete: dD Extraction (Special Agent)"])
+                                                | (perfect_agent_rules["Complete: dD Extraction (Perfect Agent)"]),
 
         # Villa
-        "Cheat Unlock: Complete Carrington Villa": (agent_rules["Complete: Carrington Villa - Agent"])
-                                                   | (special_agent_rules["Complete: Carrington Villa - Special Agent"])
-                                                   | (perfect_agent_rules["Complete: Carrington Villa - Perfect Agent"]),
+        "Cheat Unlock: Complete Carrington Villa": (agent_rules["Complete: Carrington Villa (Agent)"])
+                                                   | (special_agent_rules["Complete: Carrington Villa (Special Agent)"])
+                                                   | (perfect_agent_rules["Complete: Carrington Villa (Perfect Agent)"]),
         
         # Chicago
-        "Cheat Unlock: Complete Chicago": (agent_rules["Complete: Chicago - Agent"])
-                                          | (special_agent_rules["Complete: Chicago - Special Agent"])
-                                          | (perfect_agent_rules["Complete: Chicago - Perfect Agent"]),
+        "Cheat Unlock: Complete Chicago": (agent_rules["Complete: Chicago (Agent)"])
+                                          | (special_agent_rules["Complete: Chicago (Special Agent)"])
+                                          | (perfect_agent_rules["Complete: Chicago (Perfect Agent)"]),
 
         # G5 Building
-        "Cheat Unlock: Complete G5 Building": (agent_rules["Complete: G5 Building - Agent"])
-                                              | (special_agent_rules["Complete: G5 Building - Special Agent"])
-                                              | (perfect_agent_rules["Complete: G5 Building - Perfect Agent"]),
+        "Cheat Unlock: Complete G5 Building": (agent_rules["Complete: G5 Building (Agent)"])
+                                              | (special_agent_rules["Complete: G5 Building (Special Agent)"])
+                                              | (perfect_agent_rules["Complete: G5 Building (Perfect Agent)"]),
 
         # A51 Infiltration
-        "Cheat Unlock: Complete A51 Infiltration": (agent_rules["Complete: A51 Infiltration - Agent"])
-                                                   | (special_agent_rules["Complete: A51 Infiltration - Special Agent"])
-                                                   | (perfect_agent_rules["Complete: A51 Infiltration - Perfect Agent"]),
+        "Cheat Unlock: Complete A51 Infiltration": (agent_rules["Complete: A51 Infiltration (Agent)"])
+                                                   | (special_agent_rules["Complete: A51 Infiltration (Special Agent)"])
+                                                   | (perfect_agent_rules["Complete: A51 Infiltration (Perfect Agent)"]),
 
         # A51 Rescue
-        "Cheat Unlock: Complete A51 Rescue": (agent_rules["Complete: A51 Rescue - Agent"])
-                                             | (special_agent_rules["Complete: A51 Rescue - Special Agent"])
-                                             | (perfect_agent_rules["Complete: A51 Rescue - Perfect Agent"]),
+        "Cheat Unlock: Complete A51 Rescue": (agent_rules["Complete: A51 Rescue (Agent)"])
+                                             | (special_agent_rules["Complete: A51 Rescue (Special Agent)"])
+                                             | (perfect_agent_rules["Complete: A51 Rescue (Perfect Agent)"]),
 
         # A51 Escape
-        "Cheat Unlock: Complete A51 Escape": (agent_rules["Complete: A51 Escape - Agent"])
-                                             | (special_agent_rules["Complete: A51 Escape - Special Agent"])
-                                             | (perfect_agent_rules["Complete: A51 Escape - Perfect Agent"]),
+        "Cheat Unlock: Complete A51 Escape": (agent_rules["Complete: A51 Escape (Agent)"])
+                                             | (special_agent_rules["Complete: A51 Escape (Special Agent)"])
+                                             | (perfect_agent_rules["Complete: A51 Escape (Perfect Agent)"]),
 
         # Air Base
-        "Cheat Unlock: Complete Air Base": (agent_rules["Complete: Air Base - Agent"])
-                                           | (special_agent_rules["Complete: Air Base - Special Agent"])
-                                           | (perfect_agent_rules["Complete: Air Base - Perfect Agent"]),
+        "Cheat Unlock: Complete Air Base": (agent_rules["Complete: Air Base (Agent)"])
+                                           | (special_agent_rules["Complete: Air Base (Special Agent)"])
+                                           | (perfect_agent_rules["Complete: Air Base (Perfect Agent)"]),
 
         # Air Force One
-        "Cheat Unlock: Complete Air Force One": (agent_rules["Complete: Air Force One - Agent"])
-                                                | (special_agent_rules["Complete: Air Force One - Special Agent"])
-                                                | (perfect_agent_rules["Complete: Air Force One - Perfect Agent"]),
+        "Cheat Unlock: Complete Air Force One": (agent_rules["Complete: Air Force One (Agent)"])
+                                                | (special_agent_rules["Complete: Air Force One (Special Agent)"])
+                                                | (perfect_agent_rules["Complete: Air Force One (Perfect Agent)"]),
 
         # Air Force One
-        "Cheat Unlock: Complete Crash Site": (agent_rules["Complete: Crash Site - Agent"])
-                                             | (special_agent_rules["Complete: Crash Site - Special Agent"])
-                                             | (perfect_agent_rules["Complete: Crash Site - Perfect Agent"]),
+        "Cheat Unlock: Complete Crash Site": (agent_rules["Complete: Crash Site (Agent)"])
+                                             | (special_agent_rules["Complete: Crash Site (Special Agent)"])
+                                             | (perfect_agent_rules["Complete: Crash Site (Perfect Agent)"]),
 
         # Pelagic II
-        "Cheat Unlock: Complete Pelagic II": (agent_rules["Complete: Pelagic II - Agent"])
-                                             | (special_agent_rules["Complete: Pelagic II - Special Agent"])
-                                             | (perfect_agent_rules["Complete: Pelagic II - Perfect Agent"]),
+        "Cheat Unlock: Complete Pelagic II": (agent_rules["Complete: Pelagic II (Agent)"])
+                                             | (special_agent_rules["Complete: Pelagic II (Special Agent)"])
+                                             | (perfect_agent_rules["Complete: Pelagic II (Perfect Agent)"]),
 
         # Deep Sea
-        "Cheat Unlock: Complete Deep Sea": (agent_rules["Complete: Deep Sea - Agent"])
-                                           | (special_agent_rules["Complete: Deep Sea - Special Agent"])
-                                           | (perfect_agent_rules["Complete: Deep Sea - Perfect Agent"]),
+        "Cheat Unlock: Complete Deep Sea": (agent_rules["Complete: Deep Sea (Agent)"])
+                                           | (special_agent_rules["Complete: Deep Sea (Special Agent)"])
+                                           | (perfect_agent_rules["Complete: Deep Sea (Perfect Agent)"]),
 
         # CI Defense
-        "Cheat Unlock: Complete CI Defense": (agent_rules["Complete: CI Defense - Agent"])
-                                             | (special_agent_rules["Complete: CI Defense - Special Agent"])
-                                             | (perfect_agent_rules["Complete: CI Defense - Perfect Agent"]),
+        "Cheat Unlock: Complete CI Defense": (agent_rules["Complete: CI Defense (Agent)"])
+                                             | (special_agent_rules["Complete: CI Defense (Special Agent)"])
+                                             | (perfect_agent_rules["Complete: CI Defense (Perfect Agent)"]),
 
         # Attack Ship
-        "Cheat Unlock: Complete Attack Ship": (agent_rules["Complete: Attack Ship - Agent"])
-                                              | (special_agent_rules["Complete: Attack Ship - Special Agent"])
-                                              | (perfect_agent_rules["Complete: Attack Ship - Perfect Agent"]),
+        "Cheat Unlock: Complete Attack Ship": (agent_rules["Complete: Attack Ship (Agent)"])
+                                              | (special_agent_rules["Complete: Attack Ship (Special Agent)"])
+                                              | (perfect_agent_rules["Complete: Attack Ship (Perfect Agent)"]),
 
         # Skedar Ruins
-        "Cheat Unlock: Complete Skedar Ruins": (agent_rules["Complete: Skedar Ruins - Agent"])
-                                               | (special_agent_rules["Complete: Skedar Ruins - Special Agent"])
-                                               | (perfect_agent_rules["Complete: Skedar Ruins - Perfect Agent"]),
+        "Cheat Unlock: Complete Skedar Ruins": (agent_rules["Complete: Skedar Ruins (Agent)"])
+                                               | (special_agent_rules["Complete: Skedar Ruins (Special Agent)"])
+                                               | (perfect_agent_rules["Complete: Skedar Ruins (Perfect Agent)"]),
     }
 
 
     cheat_agent_rules = {
         # Extraction
-        "Cheat Unlock: Complete dD Extraction (Agent) in under 2:03": agent_rules["Complete: dD Extraction - Agent"],
+        "Cheat Unlock: Complete dD Extraction (Agent) in under 2:03": agent_rules["Complete: dD Extraction (Agent)"],
 
         # G5 Building
-        "Cheat Unlock: Complete G5 Building (Agent) in under 1:40": agent_rules["Complete: G5 Building - Agent"],
+        "Cheat Unlock: Complete G5 Building (Agent) in under 1:40": agent_rules["Complete: G5 Building (Agent)"],
 
         # Escape
-        "Cheat Unlock: Complete A51 Escape (Agent) in under 3:50": agent_rules["Complete: A51 Escape - Agent"],
+        "Cheat Unlock: Complete A51 Escape (Agent) in under 3:50": agent_rules["Complete: A51 Escape (Agent)"],
 
         # Crash Site
-        "Cheat Unlock: Complete Crash Site (Agent) in under 2:50": agent_rules["Complete: Crash Site - Agent"],
+        "Cheat Unlock: Complete Crash Site (Agent) in under 2:50": agent_rules["Complete: Crash Site (Agent)"],
 
         # CI Defense
-        "Cheat Unlock: Complete CI Defense (Agent) in under 1:45": agent_rules["Complete: CI Defense - Agent"],
+        "Cheat Unlock: Complete CI Defense (Agent) in under 1:45": agent_rules["Complete: CI Defense (Agent)"],
     }
 
 
     cheat_sp_agent_rules = {
         # Defection
-        "Cheat Unlock: Complete dD Defection (Special Agent) in under 1:30": special_agent_rules["Complete: dD Defection - Special Agent"],
+        "Cheat Unlock: Complete dD Defection (Special Agent) in under 1:30": special_agent_rules["Complete: dD Defection (Special Agent)"],
 
         # Villa
-        "Cheat Unlock: Complete Carrington Villa (Special Agent) in under 2:30": special_agent_rules["Complete: Carrington Villa - Special Agent"],
+        "Cheat Unlock: Complete Carrington Villa (Special Agent) in under 2:30": special_agent_rules["Complete: Carrington Villa (Special Agent)"],
 
         # Infiltration
-        "Cheat Unlock: Complete A51 Infiltration (Special Agent) in under 5:00": special_agent_rules["Complete: A51 Infiltration - Special Agent"],
+        "Cheat Unlock: Complete A51 Infiltration (Special Agent) in under 5:00": special_agent_rules["Complete: A51 Infiltration (Special Agent)"],
 
         # Air Base
-        "Cheat Unlock: Complete Air Base (Special Agent) in under 3:11": special_agent_rules["Complete: Air Base - Special Agent"],
+        "Cheat Unlock: Complete Air Base (Special Agent) in under 3:11": special_agent_rules["Complete: Air Base (Special Agent)"],
 
         # Pelagic II
-        "Cheat Unlock: Complete Pelagic II (Special Agent) in under 7:07": special_agent_rules["Complete: Pelagic II - Special Agent"],
+        "Cheat Unlock: Complete Pelagic II (Special Agent) in under 7:07": special_agent_rules["Complete: Pelagic II (Special Agent)"],
 
         # Attack Ship
-        "Cheat Unlock: Complete Attack Ship (Special Agent) in under 5:17": special_agent_rules["Complete: Attack Ship - Special Agent"],
+        "Cheat Unlock: Complete Attack Ship (Special Agent) in under 5:17": special_agent_rules["Complete: Attack Ship (Special Agent)"],
     }
 
 
     cheat_pf_agent_rules = {
         # Investigation
-        "Cheat Unlock: Complete dD Investigation (Perfect Agent) in under 6:30": perfect_agent_rules["Complete: dD Investigation - Perfect Agent"],
+        "Cheat Unlock: Complete dD Investigation (Perfect Agent) in under 6:30": perfect_agent_rules["Complete: dD Investigation (Perfect Agent)"],
 
         # Chicago
-        "Cheat Unlock: Complete Chicago (Perfect Agent) in under 2:00": perfect_agent_rules["Complete: Chicago - Perfect Agent"]
+        "Cheat Unlock: Complete Chicago (Perfect Agent) in under 2:00": perfect_agent_rules["Complete: Chicago (Perfect Agent)"]
                                                                         & Has("CamSpy"),
 
         # Rescue
-        "Cheat Unlock: Complete A51 Rescue (Perfect Agent) in under 7:59": perfect_agent_rules["Complete: A51 Rescue - Perfect Agent"],
+        "Cheat Unlock: Complete A51 Rescue (Perfect Agent) in under 7:59": perfect_agent_rules["Complete: A51 Rescue (Perfect Agent)"],
 
         # Air Force One
-        "Cheat Unlock: Complete Air Force One (Perfect Agent) in under 3:55": perfect_agent_rules["Complete: Air Force One - Perfect Agent"],
+        "Cheat Unlock: Complete Air Force One (Perfect Agent) in under 3:55": perfect_agent_rules["Complete: Air Force One (Perfect Agent)"],
 
         # Deep Sea
-        "Cheat Unlock: Complete Deep Sea (Perfect Agent) in under 7:27": perfect_agent_rules["Complete: Deep Sea - Perfect Agent"],
+        "Cheat Unlock: Complete Deep Sea (Perfect Agent) in under 7:27": perfect_agent_rules["Complete: Deep Sea (Perfect Agent)"],
 
         # Skedar Ruins
-        "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31": perfect_agent_rules["Complete: Skedar Ruins - Perfect Agent"],
+        "Cheat Unlock: Complete Skedar Ruins (Perfect Agent) in under 5:31": perfect_agent_rules["Complete: Skedar Ruins (Perfect Agent)"],
     }
 
     has_g5_explosive = (((HAS_CHICAGO_SP_AGENT | HAS_CHICAGO_PF_AGENT)
@@ -2770,30 +3058,30 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                        | has_explosive)
 
     alternate_exits_rules = {
-        "Complete G5 Building (Agent): Bottom Exit": agent_rules["Complete: G5 Building - Agent"]
+        "Complete G5 Building (Agent): Bottom Exit": agent_rules["Complete: G5 Building (Agent)"]
                                                      & has_g5_explosive,
-        "Complete G5 Building (Agent): Upper Exit": agent_rules["Complete: G5 Building - Agent"] 
+        "Complete G5 Building (Agent): Upper Exit": agent_rules["Complete: G5 Building (Agent)"] 
                                                     & has_g5_explosive,
-        "Complete A51 Escape (Agent): UFO Escape": agent_rules["Complete: A51 Escape - Agent"],
-        "Complete A51 Escape (Agent): Alternate Escape": agent_rules["Complete: A51 Escape - Agent"],
-        "Complete Air Base (Agent): Shuttle Exit": agent_rules["Complete: Air Base - Agent"],
-        "Complete Air Base (Agent): Ladder Exit": agent_rules["Complete: Air Base - Agent"],
-        "Complete G5 Building (Special Agent): Bottom Exit": special_agent_rules["Complete: G5 Building - Special Agent"]
+        "Complete A51 Escape (Agent): UFO Escape": agent_rules["Complete: A51 Escape (Agent)"],
+        "Complete A51 Escape (Agent): Alternate Escape": agent_rules["Complete: A51 Escape (Agent)"],
+        "Complete Air Base (Agent): Shuttle Exit": agent_rules["Complete: Air Base (Agent)"],
+        "Complete Air Base (Agent): Ladder Exit": agent_rules["Complete: Air Base (Agent)"],
+        "Complete G5 Building (Special Agent): Bottom Exit": special_agent_rules["Complete: G5 Building (Special Agent)"]
                                                              & has_g5_explosive,
-        "Complete G5 Building (Special Agent): Upper Exit": special_agent_rules["Complete: G5 Building - Special Agent"] 
+        "Complete G5 Building (Special Agent): Upper Exit": special_agent_rules["Complete: G5 Building (Special Agent)"] 
                                                             & has_g5_explosive,
-        "Complete A51 Escape (Special Agent): UFO Escape": special_agent_rules["Complete: A51 Escape - Special Agent"],
-        "Complete A51 Escape (Special Agent): Alternate Escape": special_agent_rules["Complete: A51 Escape - Special Agent"],
-        "Complete Air Base (Special Agent): Shuttle Exit": special_agent_rules["Complete: Air Base - Special Agent"],
-        "Complete Air Base (Special Agent): Ladder Exit": special_agent_rules["Complete: Air Base - Special Agent"],
-        "Complete G5 Building (Perfect Agent): Bottom Exit": perfect_agent_rules["Complete: G5 Building - Perfect Agent"]
+        "Complete A51 Escape (Special Agent): UFO Escape": special_agent_rules["Complete: A51 Escape (Special Agent)"],
+        "Complete A51 Escape (Special Agent): Alternate Escape": special_agent_rules["Complete: A51 Escape (Special Agent)"],
+        "Complete Air Base (Special Agent): Shuttle Exit": special_agent_rules["Complete: Air Base (Special Agent)"],
+        "Complete Air Base (Special Agent): Ladder Exit": special_agent_rules["Complete: Air Base (Special Agent)"],
+        "Complete G5 Building (Perfect Agent): Bottom Exit": perfect_agent_rules["Complete: G5 Building (Perfect Agent)"]
                                                              & has_g5_explosive,
-        "Complete G5 Building (Perfect Agent): Upper Exit": perfect_agent_rules["Complete: G5 Building - Perfect Agent"]
+        "Complete G5 Building (Perfect Agent): Upper Exit": perfect_agent_rules["Complete: G5 Building (Perfect Agent)"]
                                                             & has_g5_explosive,
-        "Complete A51 Escape (Perfect Agent): UFO Escape": perfect_agent_rules["Complete: A51 Escape - Perfect Agent"],
-        "Complete A51 Escape (Perfect Agent): Alternate Escape": perfect_agent_rules["Complete: A51 Escape - Perfect Agent"],
-        "Complete Air Base (Perfect Agent): Shuttle Exit": perfect_agent_rules["Complete: Air Base - Perfect Agent"],
-        "Complete Air Base (Perfect Agent): Ladder Exit": perfect_agent_rules["Complete: Air Base - Perfect Agent"],
+        "Complete A51 Escape (Perfect Agent): UFO Escape": perfect_agent_rules["Complete: A51 Escape (Perfect Agent)"],
+        "Complete A51 Escape (Perfect Agent): Alternate Escape": perfect_agent_rules["Complete: A51 Escape (Perfect Agent)"],
+        "Complete Air Base (Perfect Agent): Shuttle Exit": perfect_agent_rules["Complete: Air Base (Perfect Agent)"],
+        "Complete Air Base (Perfect Agent): Ladder Exit": perfect_agent_rules["Complete: Air Base (Perfect Agent)"],
     }
 
     pickupsanity_rules = {
@@ -3212,99 +3500,99 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
     }
 
     pickupsanity_rules_agent_or_special = {
-        "dD Defection (Agent/Special): 3F Shield": HasAny("dD Defection - Agent", "dD Defection - Special Agent", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True)
+        "dD Defection (Agent/Special): 3F Shield": HasAny("dD Defection (Agent)", "dD Defection (Special Agent)", "dD Defection", options=[mission_item_pool_filter], filtered_resolution=True)
                                                    & Has("Shield")
                                                    & (has_defection_weapon
                                                    | (perfect_logic & complete_defection_weapons)),
 
-        "dD Investigation (Agent/Special): Shield (behind the glass)": HasAny("dD Investigation - Agent", "dD Investigation - Special Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
+        "dD Investigation (Agent/Special): Shield (behind the glass)": HasAny("dD Investigation (Agent)", "dD Investigation (Special Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                        & Has("Shield")
                                                                        & has_investigation_weapon,
 
-        "Chicago (Agent/Special): Shield (under stairs near Pond Punk)": HasAny("Chicago - Agent", "Chicago - Special Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Chicago (Agent/Special): Shield (under stairs near Pond Punk)": HasAny("Chicago (Agent)", "Chicago (Special Agent)", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                          & Has("Shield")
                                                                          & (has_chicago_weapon
                                                                          | perfect_logic),
 
-        "G5 Building (Agent/Special): Shield (on stairs to the upper exit)": HasAny("G5 Building - Agent", "G5 Building - Special Agent", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True)
+        "G5 Building (Agent/Special): Shield (on stairs to the upper exit)": HasAny("G5 Building (Agent)", "G5 Building (Special Agent)", "G5 Building", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                              & Has("Shield")
                                                                              & HAS_G5_KEYS
                                                                              & has_g5_weapon,
 
-        "A51 Infiltration (Agent/Special): Shield (in the crawl space)": HasAny("A51 Infiltration - Agent", "A51 Infiltration - Special Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True)
+        "A51 Infiltration (Agent/Special): Shield (in the crawl space)": HasAny("A51 Infiltration (Agent)", "A51 Infiltration (Special Agent)", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                          & Has("Shield")
                                                                          & has_infiltration_weapon,
 
-        "A51 Rescue (Agent/Special): Shield (on desk near computer)": HasAny("A51 Rescue - Agent", "A51 Rescue - Special Agent", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True)
+        "A51 Rescue (Agent/Special): Shield (on desk near computer)": HasAny("A51 Rescue (Agent)", "A51 Rescue (Special Agent)", "A51 Rescue", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                       & Has("Jonathan", options=[npc_filter], filtered_resolution=True)
                                                                       & Has("Shield")
                                                                       & has_rescue_weapon,
 
-        "A51 Escape (Agent/Special): Shield (behind locked medical containment doors)": HasAny("A51 Escape - Agent", "A51 Escape - Special Agent", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True)
+        "A51 Escape (Agent/Special): Shield (behind locked medical containment doors)": HasAny("A51 Escape (Agent)", "A51 Escape (Special Agent)", "A51 Escape", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                                         & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                                                         & Has("Shield")
                                                                                         & has_escape_weapon,
 
-        "Air Base (Agent/Special): Shield (in the safe)": HasAny("Air Base - Agent", "Air Base - Special Agent", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Air Base (Agent/Special): Shield (in the safe)": HasAny("Air Base (Agent)", "Air Base (Special Agent)", "Air Base", options=[mission_item_pool_filter], filtered_resolution=True)
                                                           & Has("Shield")
                                                           & Has("Stewardess Disguise")
                                                           & has_sedate
                                                           & complete_air_base_weapons,
 
-        "Air Force One (Agent/Special): Shield (in piano room)": HasAny("Air Force One - Agent", "Air Force One - Special Agent", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Air Force One (Agent/Special): Shield (in piano room)": HasAny("Air Force One (Agent)", "Air Force One (Special Agent)", "Air Force One", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                  & Has("Shield"),
 
-        "Crash Site (Agent/Special): Shield (behind President's clone)": HasAny("Crash Site - Agent", "Crash Site - Special Agent", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Crash Site (Agent/Special): Shield (behind President's clone)": HasAny("Crash Site (Agent)", "Crash Site (Special Agent)", "Crash Site", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                          & Has("Shield")
                                                                          & Has("Night Vision", options=[normal_and_veteran_logic], filtered_resolution=True)
                                                                          & has_crash_site_weapon,
 
-        "Pelagic II (Agent/Special): Shield (on the sub hangar crate)": HasAny("Pelagic II - Agent", "Pelagic II - Special Agent", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Pelagic II (Agent/Special): Shield (on the sub hangar crate)": HasAny("Pelagic II (Agent)", "Pelagic II (Special Agent)", "Pelagic II", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                         & Has("Shield")
                                                                         & has_pelagic_weapon,
 
-        "Deep Sea (Agent/Special): Shield (on the left path)": HasAny("Deep Sea - Agent", "Deep Sea - Special Agent", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Deep Sea (Agent/Special): Shield (on the left path)": HasAny("Deep Sea (Agent)", "Deep Sea (Special Agent)", "Deep Sea", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                & Has("Shield")
                                                                & has_deep_sea_weapon,
 
-        "CI Defense (Agent/Special): Basement Shield": HasAny("CI Defense - Agent", "CI Defense - Special Agent", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True)
+        "CI Defense (Agent/Special): Basement Shield": HasAny("CI Defense (Agent)", "CI Defense (Special Agent)", "CI Defense", options=[mission_item_pool_filter], filtered_resolution=True)
                                                        & Has("Carrington", options=[npc_filter], filtered_resolution=True)
                                                        & Has("Shield")
                                                        & (complete_defense_weapons
                                                        | perfect_logic),
 
-        "Attack Ship (Agent/Special): Shield (on table)": HasAny("Attack Ship - Agent", "Attack Ship - Special Agent", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Attack Ship (Agent/Special): Shield (on table)": HasAny("Attack Ship (Agent)", "Attack Ship (Special Agent)", "Attack Ship", options=[mission_item_pool_filter], filtered_resolution=True)
                                                           & Has("Shield")
                                                           & Has("Cassandra", options=[npc_filter], filtered_resolution=True)
                                                           & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                           & has_attack_ship_weapon,
 
-        "Skedar Ruins (Agent/Special): Shield (area past the gap to the right)": HasAny("Skedar Ruins - Agent", "Skedar Ruins - Special Agent", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Skedar Ruins (Agent/Special): Shield (area past the gap to the right)": HasAny("Skedar Ruins (Agent)", "Skedar Ruins (Special Agent)", "Skedar Ruins", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                                  & Has("Shield")
                                                                                  & Has("Elvis", options=[npc_filter], filtered_resolution=True)
                                                                                  & has_skedar_ruins_weapon
                                                                                  & has_skedar_ruins_explosive,
 
-        "Mr. Blonde's Revenge (Agent/Special): 3F Shield": HasAny("Mr. Blonde's Revenge - Agent", "Mr. Blonde's Revenge - Special Agent", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True)
+        "Mr. Blonde's Revenge (Agent/Special): 3F Shield": HasAny("Mr. Blonde's Revenge (Agent)", "Mr. Blonde's Revenge (Special Agent)", "Mr. Blonde's Revenge", options=[mission_item_pool_filter], filtered_resolution=True)
                                                            & Has("Shield")
                                                            & complete_mbr_weapons
                                                            & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True),
     }
 
     pickupsanity_rules_special_or_perfect = {
-        "dD Investigation: ammo box (front of room with one scientist)": HasAny("dD Investigation - Special Agent", "dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
+        "dD Investigation: ammo box (front of room with one scientist)": HasAny("dD Investigation (Special Agent)", "dD Investigation (Perfect Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                          & (has_investigation_weapon
                                                                          | perfect_logic),
         
-        "dD Investigation: ammo box (back of room with one scientist)": HasAny("dD Investigation - Special Agent", "dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
+        "dD Investigation: ammo box (back of room with one scientist)": HasAny("dD Investigation (Special Agent)", "dD Investigation (Perfect Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                         & (has_investigation_weapon
                                                                         | perfect_logic),
 
-        "dD Investigation: ammo box (front of room near two scientists)": HasAny("dD Investigation - Special Agent", "dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
+        "dD Investigation: ammo box (front of room near two scientists)": HasAny("dD Investigation (Special Agent)", "dD Investigation (Perfect Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                           & (has_investigation_weapon
                                                                           | perfect_logic),
         
-        "dD Investigation: ammo box (back of room near two scientists)": HasAny("dD Investigation - Special Agent", "dD Investigation - Perfect Agent", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
+        "dD Investigation: ammo box (back of room near two scientists)": HasAny("dD Investigation (Special Agent)", "dD Investigation (Perfect Agent)", "dD Investigation", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                          & (has_investigation_weapon
                                                                          | perfect_logic),
 
@@ -3312,11 +3600,11 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                      & HAS_G5_KEYS
                                                      & has_nbomb
                                                      & has_g5_weapon
-                                                     & HasAny("Chicago - Special Agent", "Chicago - Perfect Agent", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True)
+                                                     & HasAny("Chicago (Special Agent)", "Chicago (Perfect Agent)", "Chicago", options=[mission_item_pool_filter], filtered_resolution=True)
                                                      & has_chicago_remote_mine
                                                      & has_chicago_weapon,
 
-        "A51 Infiltration: double MagSec 4 (after placing comms rider)": HasAny("A51 Infiltration - Special Agent", "A51 Infiltration - Perfect Agent", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True)
+        "A51 Infiltration: double MagSec 4 (after placing comms rider)": HasAny("A51 Infiltration (Special Agent)", "A51 Infiltration (Perfect Agent)", "A51 Infiltration", options=[mission_item_pool_filter], filtered_resolution=True)
                                                                          & Has("Comms Rider")
                                                                          & has_magsec4
                                                                          & has_infiltration_weapon,

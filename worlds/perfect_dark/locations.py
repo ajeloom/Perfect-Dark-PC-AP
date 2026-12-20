@@ -48,294 +48,294 @@ FIRING_RANGE_WEAPONS = [
 ]
 
 LOCATION_NAME_TO_ID = {
-    "dD Defection - Agent Objective 1": 1,
-    "dD Investigation - Agent Objective 1": 4,
-	"dD Investigation - Agent Objective 2": 5,
-    "dD Extraction - Agent Objective 1": 7,
-	"dD Extraction - Agent Objective 2": 8,
-	"dD Extraction - Agent Objective 3": 9,
-    "Carrington Villa - Agent Objective 1": 10,
-	"Carrington Villa - Agent Objective 2": 11,
-	"Carrington Villa - Agent Objective 3": 12,
-    "Chicago - Agent Objective 1": 13,
-	"Chicago - Agent Objective 2": 14,
-	"Chicago - Agent Objective 3": 15,
-    "G5 Building - Agent Objective 1": 16,
-	"G5 Building - Agent Objective 2": 17,
-	"G5 Building - Agent Objective 3": 18,
-    "A51 Infiltration - Agent Objective 1": 19,
-	"A51 Infiltration - Agent Objective 2": 20,
-	"A51 Infiltration - Agent Objective 3": 21,
-    "A51 Rescue - Agent Objective 1": 22,
-	"A51 Rescue - Agent Objective 2": 23,
-	"A51 Rescue - Agent Objective 3": 24,
-    "A51 Escape - Agent Objective 1": 25,
-	"A51 Escape - Agent Objective 2": 26,
-	"A51 Escape - Agent Objective 3": 27,
-    "Air Base - Agent Objective 1": 28,
-	"Air Base - Agent Objective 2": 29,
-	"Air Base - Agent Objective 3": 30,
-    "Air Force One - Agent Objective 1": 31,
-	"Air Force One - Agent Objective 2": 32,
-	"Air Force One - Agent Objective 3": 33,
-    "Crash Site - Agent Objective 1": 34,
-	"Crash Site - Agent Objective 2": 35,
-	"Crash Site - Agent Objective 3": 36,
-    "Pelagic II - Agent Objective 1": 37,
-	"Pelagic II - Agent Objective 2": 38,
-	"Pelagic II - Agent Objective 3": 39,
-    "Deep Sea - Agent Objective 1": 40,
-	"Deep Sea - Agent Objective 2": 41,
-	"Deep Sea - Agent Objective 3": 42,
-    "CI Defense - Agent Objective 1": 43,
-	"CI Defense - Agent Objective 2": 44,
-	"CI Defense - Agent Objective 3": 45,
-    "Attack Ship - Agent Objective 1": 46,
-	"Attack Ship - Agent Objective 2": 47,
-	"Attack Ship - Agent Objective 3": 48,
-    "Skedar Ruins - Agent Objective 1": 49,
-	"Skedar Ruins - Agent Objective 2": 50,
-	"Skedar Ruins - Agent Objective 3": 51,
-    "Mr. Blonde's Revenge - Agent Objective 1": 52,
-    "Maian SOS - Agent Objective 1": 55,
-    "WAR! - Agent Objective 1": 58,
-    "The Duel - Agent Objective 1": 61,
-	"dD Defection - Special Agent Objective 1": 62,
-	"dD Defection - Special Agent Objective 2": 63,
-	"dD Defection - Special Agent Objective 3": 64,
-	"dD Defection - Special Agent Objective 4": 65,
-    "dD Investigation - Special Agent Objective 1": 66,
-	"dD Investigation - Special Agent Objective 2": 67,
-	"dD Investigation - Special Agent Objective 3": 68,
-	"dD Investigation - Special Agent Objective 4": 69,
-    "dD Extraction - Special Agent Objective 1": 70,
-	"dD Extraction - Special Agent Objective 2": 71,
-	"dD Extraction - Special Agent Objective 3": 72,
-	"dD Extraction - Special Agent Objective 4": 73,
-    "Carrington Villa - Special Agent Objective 1": 74,
-	"Carrington Villa - Special Agent Objective 2": 75,
-	"Carrington Villa - Special Agent Objective 3": 76,
-	"Carrington Villa - Special Agent Objective 4": 77,
-    "Chicago - Special Agent Objective 1": 78,
-	"Chicago - Special Agent Objective 2": 79,
-	"Chicago - Special Agent Objective 3": 80,
-	"Chicago - Special Agent Objective 4": 81,
-    "G5 Building - Special Agent Objective 1": 82,
-	"G5 Building - Special Agent Objective 2": 83,
-	"G5 Building - Special Agent Objective 3": 84,
-	"G5 Building - Special Agent Objective 4": 85,
-    "A51 Infiltration - Special Agent Objective 1": 86,
-	"A51 Infiltration - Special Agent Objective 2": 87,
-	"A51 Infiltration - Special Agent Objective 3": 88,
-	"A51 Infiltration - Special Agent Objective 4": 89,
-    "A51 Rescue - Special Agent Objective 1": 90,
-	"A51 Rescue - Special Agent Objective 2": 91,
-	"A51 Rescue - Special Agent Objective 3": 92,
-	"A51 Rescue - Special Agent Objective 4": 93,
-    "A51 Escape - Special Agent Objective 1": 94,
-	"A51 Escape - Special Agent Objective 2": 95,
-	"A51 Escape - Special Agent Objective 3": 96,
-	"A51 Escape - Special Agent Objective 4": 97,
-    "Air Base - Special Agent Objective 1": 98,
-	"Air Base - Special Agent Objective 2": 99,
-	"Air Base - Special Agent Objective 3": 100,
-	"Air Base - Special Agent Objective 4": 101,
-    "Air Force One - Special Agent Objective 1": 102,
-	"Air Force One - Special Agent Objective 2": 103,
-	"Air Force One - Special Agent Objective 3": 104,
-	"Air Force One - Special Agent Objective 4": 105,
-    "Crash Site - Special Agent Objective 1": 106,
-	"Crash Site - Special Agent Objective 2": 107,
-	"Crash Site - Special Agent Objective 3": 108,
-	"Crash Site - Special Agent Objective 4": 109,
-    "Pelagic II - Special Agent Objective 1": 110,
-	"Pelagic II - Special Agent Objective 2": 111,
-	"Pelagic II - Special Agent Objective 3": 112,
-	"Pelagic II - Special Agent Objective 4": 113,
-    "Deep Sea - Special Agent Objective 1": 114,
-	"Deep Sea - Special Agent Objective 2": 115,
-	"Deep Sea - Special Agent Objective 3": 116,
-	"Deep Sea - Special Agent Objective 4": 117,
-    "CI Defense - Special Agent Objective 1": 118,
-	"CI Defense - Special Agent Objective 2": 119,
-	"CI Defense - Special Agent Objective 3": 120,
-	"CI Defense - Special Agent Objective 4": 121,
-    "Attack Ship - Special Agent Objective 1": 122,
-	"Attack Ship - Special Agent Objective 2": 123,
-	"Attack Ship - Special Agent Objective 3": 124,
-	"Attack Ship - Special Agent Objective 4": 125,
-    "Skedar Ruins - Special Agent Objective 1": 126,
-	"Skedar Ruins - Special Agent Objective 2": 127,
-	"Skedar Ruins - Special Agent Objective 3": 128,
-	"Skedar Ruins - Special Agent Objective 4": 129,
-    "Mr. Blonde's Revenge - Special Agent Objective 1": 130,
-	"Mr. Blonde's Revenge - Special Agent Objective 2": 131,
-    "Maian SOS - Special Agent Objective 1": 134,
-	"Maian SOS - Special Agent Objective 2": 135,
-    "WAR! - Special Agent Objective 1": 138,
-	"WAR! - Special Agent Objective 2": 139,
-    "The Duel - Special Agent Objective 1": 142,
-	"The Duel - Special Agent Objective 2": 143,
-	"dD Defection - Perfect Agent Objective 1": 144,
-	"dD Defection - Perfect Agent Objective 2": 145,
-	"dD Defection - Perfect Agent Objective 3": 146,
-	"dD Defection - Perfect Agent Objective 4": 147,
-	"dD Defection - Perfect Agent Objective 5": 148,
-	"dD Investigation - Perfect Agent Objective 1": 149,
-	"dD Investigation - Perfect Agent Objective 2": 150,
-	"dD Investigation - Perfect Agent Objective 3": 151,
-	"dD Investigation - Perfect Agent Objective 4": 152,
-	"dD Investigation - Perfect Agent Objective 5": 153,
-	"dD Extraction - Perfect Agent Objective 1": 154,
-	"dD Extraction - Perfect Agent Objective 2": 155,
-	"dD Extraction - Perfect Agent Objective 3": 156,
-	"dD Extraction - Perfect Agent Objective 4": 157,
-	"dD Extraction - Perfect Agent Objective 5": 158,
-	"Carrington Villa - Perfect Agent Objective 1": 159,
-	"Carrington Villa - Perfect Agent Objective 2": 160,
-	"Carrington Villa - Perfect Agent Objective 3": 161,
-	"Carrington Villa - Perfect Agent Objective 4": 162,
-	"Carrington Villa - Perfect Agent Objective 5": 163,
-	"Chicago - Perfect Agent Objective 1": 164,
-	"Chicago - Perfect Agent Objective 2": 165,
-	"Chicago - Perfect Agent Objective 3": 166,
-	"Chicago - Perfect Agent Objective 4": 167,
-	"Chicago - Perfect Agent Objective 5": 168,
-	"G5 Building - Perfect Agent Objective 1": 169,
-	"G5 Building - Perfect Agent Objective 2": 170,
-	"G5 Building - Perfect Agent Objective 3": 171,
-	"G5 Building - Perfect Agent Objective 4": 172,
-	"G5 Building - Perfect Agent Objective 5": 173,
-	"A51 Infiltration - Perfect Agent Objective 1": 174,
-	"A51 Infiltration - Perfect Agent Objective 2": 175,
-	"A51 Infiltration - Perfect Agent Objective 3": 176,
-	"A51 Infiltration - Perfect Agent Objective 4": 177,
-	"A51 Infiltration - Perfect Agent Objective 5": 178,
-	"A51 Rescue - Perfect Agent Objective 1": 179,
-	"A51 Rescue - Perfect Agent Objective 2": 180,
-	"A51 Rescue - Perfect Agent Objective 3": 181,
-	"A51 Rescue - Perfect Agent Objective 4": 182,
-	"A51 Rescue - Perfect Agent Objective 5": 183,
-	"A51 Escape - Perfect Agent Objective 1": 184,
-	"A51 Escape - Perfect Agent Objective 2": 185,
-	"A51 Escape - Perfect Agent Objective 3": 186,
-	"A51 Escape - Perfect Agent Objective 4": 187,
-	"A51 Escape - Perfect Agent Objective 5": 188,
-	"Air Base - Perfect Agent Objective 1": 189,
-	"Air Base - Perfect Agent Objective 2": 190,
-	"Air Base - Perfect Agent Objective 3": 191,
-	"Air Base - Perfect Agent Objective 4": 192,
-	"Air Base - Perfect Agent Objective 5": 193,
-	"Air Force One - Perfect Agent Objective 1": 194,
-	"Air Force One - Perfect Agent Objective 2": 195,
-	"Air Force One - Perfect Agent Objective 3": 196,
-	"Air Force One - Perfect Agent Objective 4": 197,
-	"Air Force One - Perfect Agent Objective 5": 198,
-	"Crash Site - Perfect Agent Objective 1": 199,
-	"Crash Site - Perfect Agent Objective 2": 200,
-	"Crash Site - Perfect Agent Objective 3": 201,
-	"Crash Site - Perfect Agent Objective 4": 202,
-	"Crash Site - Perfect Agent Objective 5": 203,
-	"Pelagic II - Perfect Agent Objective 1": 204,
-	"Pelagic II - Perfect Agent Objective 2": 205,
-	"Pelagic II - Perfect Agent Objective 3": 206,
-	"Pelagic II - Perfect Agent Objective 4": 207,
-	"Pelagic II - Perfect Agent Objective 5": 208,
-	"Deep Sea - Perfect Agent Objective 1": 209,
-	"Deep Sea - Perfect Agent Objective 2": 210,
-	"Deep Sea - Perfect Agent Objective 3": 211,
-	"Deep Sea - Perfect Agent Objective 4": 212,
-	"Deep Sea - Perfect Agent Objective 5": 213,
-	"CI Defense - Perfect Agent Objective 1": 214,
-	"CI Defense - Perfect Agent Objective 2": 215,
-	"CI Defense - Perfect Agent Objective 3": 216,
-	"CI Defense - Perfect Agent Objective 4": 217,
-	"CI Defense - Perfect Agent Objective 5": 218,
-	"Attack Ship - Perfect Agent Objective 1": 219,
-	"Attack Ship - Perfect Agent Objective 2": 220,
-	"Attack Ship - Perfect Agent Objective 3": 221,
-	"Attack Ship - Perfect Agent Objective 4": 222,
-	"Attack Ship - Perfect Agent Objective 5": 223,
-	"Skedar Ruins - Perfect Agent Objective 1": 224,
-	"Skedar Ruins - Perfect Agent Objective 2": 225,
-	"Skedar Ruins - Perfect Agent Objective 3": 226,
-	"Skedar Ruins - Perfect Agent Objective 4": 227,
-	"Skedar Ruins - Perfect Agent Objective 5": 228,
-	"Mr. Blonde's Revenge - Perfect Agent Objective 1": 229,
-	"Mr. Blonde's Revenge - Perfect Agent Objective 2": 230,
-	"Mr. Blonde's Revenge - Perfect Agent Objective 3": 231,
-	"Maian SOS - Perfect Agent Objective 1": 234,
-	"Maian SOS - Perfect Agent Objective 2": 235,
-	"Maian SOS - Perfect Agent Objective 3": 236,
-	"WAR! - Perfect Agent Objective 1": 239,
-	"WAR! - Perfect Agent Objective 2": 240,
-	"WAR! - Perfect Agent Objective 3": 241,	
-	"The Duel - Perfect Agent Objective 1": 244,
-	"The Duel - Perfect Agent Objective 2": 245,
-	"The Duel - Perfect Agent Objective 3": 246,
-    "Complete: dD Defection - Agent": 247,
-    "Complete: dD Defection - Special Agent": 248,
-    "Complete: dD Defection - Perfect Agent": 249,
-    "Complete: dD Investigation - Agent": 250,
-    "Complete: dD Investigation - Special Agent": 251,
-    "Complete: dD Investigation - Perfect Agent": 252,
-    "Complete: dD Extraction - Agent": 253,
-    "Complete: dD Extraction - Special Agent": 254,
-    "Complete: dD Extraction - Perfect Agent": 255,
-    "Complete: Carrington Villa - Agent": 256,
-    "Complete: Carrington Villa - Special Agent": 257,
-    "Complete: Carrington Villa - Perfect Agent": 258,
-    "Complete: Chicago - Agent": 259,
-    "Complete: Chicago - Special Agent": 260,
-    "Complete: Chicago - Perfect Agent": 261,
-    "Complete: G5 Building - Agent": 262,
-    "Complete: G5 Building - Special Agent": 263,
-    "Complete: G5 Building - Perfect Agent": 264,
-    "Complete: A51 Infiltration - Agent": 265,
-    "Complete: A51 Infiltration - Special Agent": 266,
-    "Complete: A51 Infiltration - Perfect Agent": 267,
-    "Complete: A51 Rescue - Agent": 268,
-    "Complete: A51 Rescue - Special Agent": 269,
-    "Complete: A51 Rescue - Perfect Agent": 270,
-    "Complete: A51 Escape - Agent": 271,
-    "Complete: A51 Escape - Special Agent": 272,
-    "Complete: A51 Escape - Perfect Agent": 273,
-    "Complete: Air Base - Agent": 274,
-    "Complete: Air Base - Special Agent": 275,
-    "Complete: Air Base - Perfect Agent": 276,
-    "Complete: Air Force One - Agent": 277,
-    "Complete: Air Force One - Special Agent": 278,
-    "Complete: Air Force One - Perfect Agent": 279,
-    "Complete: Crash Site - Agent": 280,
-    "Complete: Crash Site - Special Agent": 281,
-    "Complete: Crash Site - Perfect Agent": 282,
-    "Complete: Pelagic II - Agent": 283,
-    "Complete: Pelagic II - Special Agent": 284,
-    "Complete: Pelagic II - Perfect Agent": 285,
-    "Complete: Deep Sea - Agent": 286,
-    "Complete: Deep Sea - Special Agent": 287,
-    "Complete: Deep Sea - Perfect Agent": 288,
-    "Complete: CI Defense - Agent": 289,
-    "Complete: CI Defense - Special Agent": 290,
-    "Complete: CI Defense - Perfect Agent": 291,
-    "Complete: Attack Ship - Agent": 292,
-    "Complete: Attack Ship - Special Agent": 293,
-    "Complete: Attack Ship - Perfect Agent": 294,
-    "Complete: Skedar Ruins - Agent": 295,
-    "Complete: Skedar Ruins - Special Agent": 296,
-    "Complete: Skedar Ruins - Perfect Agent": 297,
-    "Complete: Mr. Blonde's Revenge - Agent": 298,
-    "Complete: Mr. Blonde's Revenge - Special Agent": 299,
-    "Complete: Mr. Blonde's Revenge - Perfect Agent": 300,
-    "Complete: Maian SOS - Agent": 301,
-    "Complete: Maian SOS - Special Agent": 302,
-    "Complete: Maian SOS - Perfect Agent": 303,
-    "Complete: WAR! - Agent": 304,
-    "Complete: WAR! - Special Agent": 305,
-    "Complete: WAR! - Perfect Agent": 306,
-    "Complete: The Duel - Agent": 307,
-    "Complete: The Duel - Special Agent": 308,
-    "Complete: The Duel - Perfect Agent": 309,
+    "dD Defection (Agent): Gain entrance to laboratory": 1,
+    "dD Investigation (Agent): Holograph radioactive isotope": 4,
+	"dD Investigation (Agent): Locate Dr. Caroll": 5,
+    "dD Extraction (Agent): Access foyer elevator": 7,
+	"dD Extraction (Agent): Defeat Cassandra's bodyguards": 8,
+	"dD Extraction (Agent): Rendezvous at helipad": 9,
+    "Carrington Villa (Agent): Save the negotiator": 10,
+	"Carrington Villa (Agent): Activate wind generator": 11,
+	"Carrington Villa (Agent): Rescue Carrington": 12,
+    "Chicago (Agent): Retrieve drop point equipment": 13,
+	"Chicago (Agent): Create vehicular diversion": 14,
+	"Chicago (Agent): Gain entry to G5 Building": 15,
+    "G5 Building (Agent): Holograph meeting conspirators": 16,
+	"G5 Building (Agent): Retrieve Dr. Caroll backup from safe": 17,
+	"G5 Building (Agent): Exit building": 18,
+    "A51 Infiltration (Agent): Shut down air intercept radar": 19,
+	"A51 Infiltration (Agent): Gain access to hangar lift": 20,
+	"A51 Infiltration (Agent): Make contact with CI spy": 21,
+    "A51 Rescue (Agent): Obtain and use lab technician disguise": 22,
+	"A51 Rescue (Agent): Gain access to autopsy lab": 23,
+	"A51 Rescue (Agent): Rescue the crash Survivor": 24,
+    "A51 Escape (Agent): Rendezvous with CI spy": 25,
+	"A51 Escape (Agent): Locate secret hangar": 26,
+	"A51 Escape (Agent): Escape from Area 51": 27,
+    "Air Base (Agent): Obtain disguise and enter base": 28,
+	"Air Base (Agent): Subvert security monitoring system": 29,
+	"Air Base (Agent): Board Air Force One": 30,
+    "Air Force One (Agent): Locate President": 31,
+	"Air Force One (Agent): Get President to escape capsule": 32,
+	"Air Force One (Agent): Detach UFO from Air Force One": 33,
+    "Crash Site (Agent): Activate distress beacon": 34,
+	"Crash Site (Agent): Retire Presidential clone": 35,
+	"Crash Site (Agent): Locate and rescue President": 36,
+    "Pelagic II (Agent): Disable primary power source": 37,
+	"Pelagic II (Agent): Deactivate GPS and autopilot": 38,
+	"Pelagic II (Agent): Rendezvous and escape with Elvis": 39,
+    "Deep Sea (Agent): Reactivate teleportals": 40,
+	"Deep Sea (Agent): Disable Cetan megaweapon": 41,
+	"Deep Sea (Agent): Escape from Cetan ship": 42,
+    "CI Defense (Agent): Release hostages": 43,
+	"CI Defense (Agent): Retrieve experimental weapon": 44,
+	"CI Defense (Agent): Deactivate bomb": 45,
+    "Attack Ship (Agent): Disable shield system": 46,
+	"Attack Ship (Agent): Access navigational systems": 47,
+	"Attack Ship (Agent): Gain control of bridge": 48,
+    "Skedar Ruins (Agent): Identify temple targets": 49,
+	"Skedar Ruins (Agent): Activate bridge": 50,
+	"Skedar Ruins (Agent): Assassinate Skedar leader": 51,
+    "Mr. Blonde's Revenge (Agent): Locate and escort Cassandra to helipad": 52,
+    "Maian SOS (Agent): Activate distress signal": 55,
+    "WAR! (Agent): Kill Skedar King": 58,
+    "The Duel (Agent): Defeat dataDyne guard": 61,
+	"dD Defection (Special Agent): Disable internal security hub": 62,
+	"dD Defection (Special Agent): Obtain keycode necklace": 63,
+	"dD Defection (Special Agent): Disable external comms hub": 64,
+	"dD Defection (Special Agent): Gain entrance to laboratory": 65,
+    "dD Investigation (Special Agent): Holograph radioactive isotope": 66,
+	"dD Investigation (Special Agent): Start security maintenance cycle": 67,
+	"dD Investigation (Special Agent): Shut down experiments": 68,
+	"dD Investigation (Special Agent): Locate Dr. Caroll": 69,
+    "dD Extraction (Special Agent): Access foyer elevator": 70,
+	"dD Extraction (Special Agent): Destroy dataDyne hovercopter": 71,
+	"dD Extraction (Special Agent): Defeat Cassandra's bodyguards": 72,
+	"dD Extraction (Special Agent): Rendezvous at helipad": 73,
+    "Carrington Villa (Special Agent): Save the negotiator": 74,
+	"Carrington Villa (Special Agent): Eliminate rooftop snipers": 75,
+	"Carrington Villa (Special Agent): Activate wind generator": 76,
+	"Carrington Villa (Special Agent): Rescue Carrington": 77,
+    "Chicago (Special Agent): Retrieve drop point equipment": 78,
+	"Chicago (Special Agent): Prepare escape point": 79,
+	"Chicago (Special Agent): Create vehicular diversion": 80,
+	"Chicago (Special Agent): Gain entry to G5 Building": 81,
+    "G5 Building (Special Agent): Deactivate laser grid systems": 82,
+	"G5 Building (Special Agent): Holograph meeting conspirators": 83,
+	"G5 Building (Special Agent): Retrieve Dr. Caroll backup from safe": 84,
+	"G5 Building (Special Agent): Exit building": 85,
+    "A51 Infiltration (Special Agent): Shut down air intercept radar": 86,
+	"A51 Infiltration (Special Agent): Plant comms device on antenna": 87,
+	"A51 Infiltration (Special Agent): Gain access to hangar lift": 88,
+	"A51 Infiltration (Special Agent): Make contact with CI spy": 89,
+    "A51 Rescue (Special Agent): Locate conspiracy evidence": 90,
+	"A51 Rescue (Special Agent): Obtain and use lab technician disguise": 91,
+	"A51 Rescue (Special Agent): Gain access to autospy lab": 92,
+	"A51 Rescue (Special Agent): Rescue the crash Survivor": 93,
+    "A51 Escape (Special Agent): Rendezvous with CI spy": 94,
+	"A51 Escape (Special Agent): Locate secret hangar": 95,
+	"A51 Escape (Special Agent): Revive Maian Bodyguard": 96,
+	"A51 Escape (Special Agent): Escape from Area 51": 97,
+    "Air Base (Special Agent): Obtain disguise and enter base": 98,
+	"Air Base (Special Agent): Check in equipment": 99,
+	"Air Base (Special Agent): Subvert security monitoring system": 100,
+	"Air Base (Special Agent): Board Air Force One": 101,
+    "Air Force One (Special Agent): Locate and retrieve equipment": 102,
+	"Air Force One (Special Agent): Locate President": 103,
+	"Air Force One (Special Agent): Get President to escape capsule": 104,
+	"Air Force One (Special Agent): Detach UFO from Air Force One": 105,
+    "Crash Site (Special Agent): Retrieve Presidential medical scanner": 106,
+	"Crash Site (Special Agent): Activate distress beacon": 107,
+	"Crash Site (Special Agent): Retire Presidential clone": 108,
+	"Crash Site (Special Agent): Locate and rescue President": 109,
+    "Pelagic II (Special Agent): Disable primary power source": 110,
+	"Pelagic II (Special Agent): Deactivate GPS and autopilot": 111,
+	"Pelagic II (Special Agent): Activate Moon Pool lift": 112,
+	"Pelagic II (Special Agent): Rendezvous and escape with Elvis": 113,
+    "Deep Sea (Special Agent): Reactivate teleportals": 114,
+	"Deep Sea (Special Agent): Disable Cetan megaweapon": 115,
+	"Deep Sea (Special Agent): Secure control room": 116,
+	"Deep Sea (Special Agent): Escape from Cetan ship": 117,
+    "CI Defense (Special Agent): Reactivate automatic defenses": 118,
+	"CI Defense (Special Agent): Release hostages": 119,
+	"CI Defense (Special Agent): Retrieve experimental weapon": 120,
+	"CI Defense (Special Agent): Deactivate bomb": 121,
+    "Attack Ship (Special Agent): Disable shield system": 122,
+	"Attack Ship (Special Agent): Access navigational systems": 123,
+	"Attack Ship (Special Agent): Sabotage engine systems": 124,
+	"Attack Ship (Special Agent): Gain control of bridge": 125,
+    "Skedar Ruins (Special Agent): Identify temple targets": 126,
+	"Skedar Ruins (Special Agent): Activate bridge": 127,
+	"Skedar Ruins (Special Agent): Gain access to Inner Sanctum": 128,
+	"Skedar Ruins (Special Agent): Assassinate Skedar leader": 129,
+    "Mr. Blonde's Revenge (Special Agent): Plant explosive device in lab lift": 130,
+	"Mr. Blonde's Revenge (Special Agent): Locate and escort Cassandra to helipad": 131,
+    "Maian SOS (Special Agent): Sabotage enemy medical experiment": 134,
+	"Maian SOS (Special Agent): Activate distress signal": 135,
+    "WAR! (Special Agent): Kill Skedar King": 138,
+	"WAR! (Special Agent): Kill Skedar King 2": 139,
+    "The Duel (Special Agent): Defeat dataDyne guard": 142,
+	"The Duel (Special Agent): Defeat Jonathan Dark": 143,
+	"dD Defection (Perfect Agent): Disable internal security hub": 144,
+	"dD Defection (Perfect Agent): Obtain keycode necklace": 145,
+	"dD Defection (Perfect Agent): Download project files": 146,
+	"dD Defection (Perfect Agent): Disable external comms hub": 147,
+	"dD Defection (Perfect Agent): Gain entrance to laboratory": 148,
+	"dD Investigation (Perfect Agent): Holograph radioactive isotope": 149,
+	"dD Investigation (Perfect Agent): Start security maintenance cycle": 150,
+	"dD Investigation (Perfect Agent): Shut down experiments": 151,
+	"dD Investigation (Perfect Agent): Obtain experimental technologies": 152,
+	"dD Investigation (Perfect Agent): Locate Dr. Caroll": 153,
+	"dD Extraction (Perfect Agent): Access foyer elevator": 154,
+	"dD Extraction (Perfect Agent): Reactivate office elevator": 155,
+	"dD Extraction (Perfect Agent): Destroy dataDyne hovercopter": 156,
+	"dD Extraction (Perfect Agent): Defeat Cassandra's bodyguards": 157,
+	"dD Extraction (Perfect Agent): Rendezvous at helipad": 158,
+	"Carrington Villa (Perfect Agent): Eliminate rooftop snipers": 159,
+	"Carrington Villa (Perfect Agent): Activate wind generator": 160,
+	"Carrington Villa (Perfect Agent): Locate and eliminate dataDyne hackers": 161,
+	"Carrington Villa (Perfect Agent): Capture dataDyne guard": 162,
+	"Carrington Villa (Perfect Agent): Rescue Carrington": 163,
+	"Chicago (Perfect Agent): Retrieve drop point equipment": 164,
+	"Chicago (Perfect Agent): Attach tracer to limousine": 165,
+	"Chicago (Perfect Agent): Prepare escape route": 166,
+	"Chicago (Perfect Agent): Create vehicular diversion": 167,
+	"Chicago (Perfect Agent): Gain entry to G5 Building": 168,
+	"G5 Building (Perfect Agent): Disable damping field generator": 169,
+	"G5 Building (Perfect Agent): Deactivate laser grid systems": 170,
+	"G5 Building (Perfect Agent): Holograph meeting conspirators": 171,
+	"G5 Building (Perfect Agent): Retrieve Dr. Caroll backup from safe": 172,
+	"G5 Building (Perfect Agent): Exit building": 173,
+	"A51 Infiltration (Perfect Agent): Shut down air intercept radar": 174,
+	"A51 Infiltration (Perfect Agent): Plant comms device on antenna": 175,
+	"A51 Infiltration (Perfect Agent): Disable all robot interceptors": 176,
+	"A51 Infiltration (Perfect Agent): Gain access to hangar lift": 177,
+	"A51 Infiltration (Perfect Agent): Make contact with CI spy": 178,
+	"A51 Rescue (Perfect Agent): Destroy computer records": 179,
+	"A51 Rescue (Perfect Agent): Locate conspiracy evidence": 180,
+	"A51 Rescue (Perfect Agent): Obtain and use lab technician disguise": 181,
+	"A51 Rescue (Perfect Agent): Gain access to autospy lab": 182,
+	"A51 Rescue (Perfect Agent): Rescue the crash Survivor": 183,
+	"A51 Escape (Perfect Agent): Locate alien tech medpack": 184,
+	"A51 Escape (Perfect Agent): Rendezvous with CI spy": 185,
+	"A51 Escape (Perfect Agent): Locate secret hangar": 186,
+	"A51 Escape (Perfect Agent): Revive Maian Bodyguard": 187,
+	"A51 Escape (Perfect Agent): Escape from Area 51": 188,
+	"Air Base (Perfect Agent): Obtain disguise and enter base": 189,
+	"Air Base (Perfect Agent): Check in equipment": 190,
+	"Air Base (Perfect Agent): Subvert security monitoring system": 191,
+	"Air Base (Perfect Agent): Obtain flight plans from safe": 192,
+	"Air Base (Perfect Agent): Board Air Force One": 193,
+	"Air Force One (Perfect Agent): Locate and retrieve equipment": 194,
+	"Air Force One (Perfect Agent): Locate President": 195,
+	"Air Force One (Perfect Agent): Get President to escape capsule": 196,
+	"Air Force One (Perfect Agent): Secure Air Force One flight plan": 197,
+	"Air Force One (Perfect Agent): Detach UFO from Air Force One": 198,
+	"Crash Site (Perfect Agent): Retrieve Presidential medical scanner": 199,
+	"Crash Site (Perfect Agent): Activate distress beacon": 200,
+	"Crash Site (Perfect Agent): Shut down enemy jamming device": 201,
+	"Crash Site (Perfect Agent): Retire Presidential clone": 202,
+	"Crash Site (Perfect Agent): Locate and rescue President": 203,
+	"Pelagic II (Perfect Agent): Disable primary power source": 204,
+	"Pelagic II (Perfect Agent): Secure laboratories and research data": 205,
+	"Pelagic II (Perfect Agent): Deactivate GPS and autopilot": 206,
+	"Pelagic II (Perfect Agent): Activate Moon Pool lift": 207,
+	"Pelagic II (Perfect Agent): Rendezvous and escape with Elvis": 208,
+	"Deep Sea (Perfect Agent): Reactivate teleportals": 209,
+	"Deep Sea (Perfect Agent): Disable Cetan megaweapon": 210,
+	"Deep Sea (Perfect Agent): Secure control room": 211,
+	"Deep Sea (Perfect Agent): Restore Dr. Caroll's personality": 212,
+	"Deep Sea (Perfect Agent): Escape from Cetan ship": 213,
+	"CI Defense (Perfect Agent): Reactivate automatic defenses": 214,
+	"CI Defense (Perfect Agent): Release hostages": 215,
+	"CI Defense (Perfect Agent): Retrieve experimental weapon": 216,
+	"CI Defense (Perfect Agent): Destroy sensitive information": 217,
+	"CI Defense (Perfect Agent): Deactivate bomb": 218,
+	"Attack Ship (Perfect Agent): Disable shield system": 219,
+	"Attack Ship (Perfect Agent): Open hangar doors": 220,
+	"Attack Ship (Perfect Agent): Access navigational systems": 221,
+	"Attack Ship (Perfect Agent): Sabotage engine systems": 222,
+	"Attack Ship (Perfect Agent): Gain control of bridge": 223,
+	"Skedar Ruins (Perfect Agent): Identify temple targets": 224,
+	"Skedar Ruins (Perfect Agent): Activate bridge": 225,
+	"Skedar Ruins (Perfect Agent): Gain access to Inner Sanctum": 226,
+	"Skedar Ruins (Perfect Agent): Destroy secret Skedar army": 227,
+	"Skedar Ruins (Perfect Agent): Assassinate Skedar leader": 228,
+	"Mr. Blonde's Revenge (Perfect Agent): Plant explosive device in lab lift": 229,
+	"Mr. Blonde's Revenge (Perfect Agent): Eliminate dataDyne Captain": 230,
+	"Mr. Blonde's Revenge (Perfect Agent): Locate and escort Cassandra to helipad": 231,
+	"Maian SOS (Perfect Agent): Sabotage enemy medical experiment": 234,
+	"Maian SOS (Perfect Agent): Destroy captured Maian saucer": 235,
+	"Maian SOS (Perfect Agent): Activate distress signal": 236,
+	"WAR! (Perfect Agent): Kill Skedar King": 239,
+	"WAR! (Perfect Agent): Kill Skedar King 2": 240,
+	"WAR! (Perfect Agent): Kill Skedar King 3": 241,	
+	"The Duel (Perfect Agent): Defeat dataDyne guard": 244,
+	"The Duel (Perfect Agent): Defeat Jonathan Dark": 245,
+	"The Duel (Perfect Agent): Defeat Trent Easton": 246,
+    "Complete: dD Defection (Agent)": 247,
+    "Complete: dD Defection (Special Agent)": 248,
+    "Complete: dD Defection (Perfect Agent)": 249,
+    "Complete: dD Investigation (Agent)": 250,
+    "Complete: dD Investigation (Special Agent)": 251,
+    "Complete: dD Investigation (Perfect Agent)": 252,
+    "Complete: dD Extraction (Agent)": 253,
+    "Complete: dD Extraction (Special Agent)": 254,
+    "Complete: dD Extraction (Perfect Agent)": 255,
+    "Complete: Carrington Villa (Agent)": 256,
+    "Complete: Carrington Villa (Special Agent)": 257,
+    "Complete: Carrington Villa (Perfect Agent)": 258,
+    "Complete: Chicago (Agent)": 259,
+    "Complete: Chicago (Special Agent)": 260,
+    "Complete: Chicago (Perfect Agent)": 261,
+    "Complete: G5 Building (Agent)": 262,
+    "Complete: G5 Building (Special Agent)": 263,
+    "Complete: G5 Building (Perfect Agent)": 264,
+    "Complete: A51 Infiltration (Agent)": 265,
+    "Complete: A51 Infiltration (Special Agent)": 266,
+    "Complete: A51 Infiltration (Perfect Agent)": 267,
+    "Complete: A51 Rescue (Agent)": 268,
+    "Complete: A51 Rescue (Special Agent)": 269,
+    "Complete: A51 Rescue (Perfect Agent)": 270,
+    "Complete: A51 Escape (Agent)": 271,
+    "Complete: A51 Escape (Special Agent)": 272,
+    "Complete: A51 Escape (Perfect Agent)": 273,
+    "Complete: Air Base (Agent)": 274,
+    "Complete: Air Base (Special Agent)": 275,
+    "Complete: Air Base (Perfect Agent)": 276,
+    "Complete: Air Force One (Agent)": 277,
+    "Complete: Air Force One (Special Agent)": 278,
+    "Complete: Air Force One (Perfect Agent)": 279,
+    "Complete: Crash Site (Agent)": 280,
+    "Complete: Crash Site (Special Agent)": 281,
+    "Complete: Crash Site (Perfect Agent)": 282,
+    "Complete: Pelagic II (Agent)": 283,
+    "Complete: Pelagic II (Special Agent)": 284,
+    "Complete: Pelagic II (Perfect Agent)": 285,
+    "Complete: Deep Sea (Agent)": 286,
+    "Complete: Deep Sea (Special Agent)": 287,
+    "Complete: Deep Sea (Perfect Agent)": 288,
+    "Complete: CI Defense (Agent)": 289,
+    "Complete: CI Defense (Special Agent)": 290,
+    "Complete: CI Defense (Perfect Agent)": 291,
+    "Complete: Attack Ship (Agent)": 292,
+    "Complete: Attack Ship (Special Agent)": 293,
+    "Complete: Attack Ship (Perfect Agent)": 294,
+    "Complete: Skedar Ruins (Agent)": 295,
+    "Complete: Skedar Ruins (Special Agent)": 296,
+    "Complete: Skedar Ruins (Perfect Agent)": 297,
+    "Complete: Mr. Blonde's Revenge (Agent)": 298,
+    "Complete: Mr. Blonde's Revenge (Special Agent)": 299,
+    "Complete: Mr. Blonde's Revenge (Perfect Agent)": 300,
+    "Complete: Maian SOS (Agent)": 301,
+    "Complete: Maian SOS (Special Agent)": 302,
+    "Complete: Maian SOS (Perfect Agent)": 303,
+    "Complete: WAR! (Agent)": 304,
+    "Complete: WAR! (Special Agent)": 305,
+    "Complete: WAR! (Perfect Agent)": 306,
+    "Complete: The Duel (Agent)": 307,
+    "Complete: The Duel (Special Agent)": 308,
+    "Complete: The Duel (Perfect Agent)": 309,
 	"Complete: Challenge 1": 310,
 	"Complete: Challenge 2": 311,
 	"Complete: Challenge 3": 312,
@@ -1292,99 +1292,99 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
     # Missions
     if "Agent" in world.options.difficulties:
-        defection_locations_list.append("dD Defection - Agent Objective 1")
-        defection_locations_list.append("Complete: dD Defection - Agent")
+        defection_locations_list.append("dD Defection (Agent): Gain entrance to laboratory")
+        defection_locations_list.append("Complete: dD Defection (Agent)")
 
-        investigation_locations_list.append("dD Investigation - Agent Objective 1")
-        investigation_locations_list.append("dD Investigation - Agent Objective 2")
-        investigation_locations_list.append("Complete: dD Investigation - Agent")
+        investigation_locations_list.append("dD Investigation (Agent): Holograph radioactive isotope")
+        investigation_locations_list.append("dD Investigation (Agent): Locate Dr. Caroll")
+        investigation_locations_list.append("Complete: dD Investigation (Agent)")
 
-        extraction_locations_list.append("dD Extraction - Agent Objective 1")
-        extraction_locations_list.append("dD Extraction - Agent Objective 2")
-        extraction_locations_list.append("dD Extraction - Agent Objective 3")
-        extraction_locations_list.append("Complete: dD Extraction - Agent")
+        extraction_locations_list.append("dD Extraction (Agent): Access foyer elevator")
+        extraction_locations_list.append("dD Extraction (Agent): Defeat Cassandra's bodyguards")
+        extraction_locations_list.append("dD Extraction (Agent): Rendezvous at helipad")
+        extraction_locations_list.append("Complete: dD Extraction (Agent)")
 
-        villa_locations_list.append("Carrington Villa - Agent Objective 1")
-        villa_locations_list.append("Carrington Villa - Agent Objective 2")
-        villa_locations_list.append("Carrington Villa - Agent Objective 3")
-        villa_locations_list.append("Complete: Carrington Villa - Agent")
+        villa_locations_list.append("Carrington Villa (Agent): Save the negotiator")
+        villa_locations_list.append("Carrington Villa (Agent): Activate wind generator")
+        villa_locations_list.append("Carrington Villa (Agent): Rescue Carrington")
+        villa_locations_list.append("Complete: Carrington Villa (Agent)")
 
-        chicago_locations_list.append("Chicago - Agent Objective 1")
-        chicago_locations_list.append("Chicago - Agent Objective 2")
-        chicago_locations_list.append("Chicago - Agent Objective 3")
-        chicago_locations_list.append("Complete: Chicago - Agent")
+        chicago_locations_list.append("Chicago (Agent): Retrieve drop point equipment")
+        chicago_locations_list.append("Chicago (Agent): Create vehicular diversion")
+        chicago_locations_list.append("Chicago (Agent): Gain entry to G5 Building")
+        chicago_locations_list.append("Complete: Chicago (Agent)")
 
-        g5_locations_list.append("G5 Building - Agent Objective 1")
-        g5_locations_list.append("G5 Building - Agent Objective 2")
-        g5_locations_list.append("G5 Building - Agent Objective 3")
-        g5_locations_list.append("Complete: G5 Building - Agent")
+        g5_locations_list.append("G5 Building (Agent): Holograph meeting conspirators")
+        g5_locations_list.append("G5 Building (Agent): Retrieve Dr. Caroll backup from safe")
+        g5_locations_list.append("G5 Building (Agent): Exit building")
+        g5_locations_list.append("Complete: G5 Building (Agent)")
 
-        infiltration_locations_list.append("A51 Infiltration - Agent Objective 1")
-        infiltration_locations_list.append("A51 Infiltration - Agent Objective 2")
-        infiltration_locations_list.append("A51 Infiltration - Agent Objective 3")
-        infiltration_locations_list.append("Complete: A51 Infiltration - Agent")
+        infiltration_locations_list.append("A51 Infiltration (Agent): Shut down air intercept radar")
+        infiltration_locations_list.append("A51 Infiltration (Agent): Gain access to hangar lift")
+        infiltration_locations_list.append("A51 Infiltration (Agent): Make contact with CI spy")
+        infiltration_locations_list.append("Complete: A51 Infiltration (Agent)")
 
-        rescue_locations_list.append("A51 Rescue - Agent Objective 1")
-        rescue_locations_list.append("A51 Rescue - Agent Objective 2")
-        rescue_locations_list.append("A51 Rescue - Agent Objective 3")
-        rescue_locations_list.append("Complete: A51 Rescue - Agent")
+        rescue_locations_list.append("A51 Rescue (Agent): Obtain and use lab technician disguise")
+        rescue_locations_list.append("A51 Rescue (Agent): Gain access to autopsy lab")
+        rescue_locations_list.append("A51 Rescue (Agent): Rescue the crash Survivor")
+        rescue_locations_list.append("Complete: A51 Rescue (Agent)")
 
-        escape_locations_list.append("A51 Escape - Agent Objective 1")
-        escape_locations_list.append("A51 Escape - Agent Objective 2")
-        escape_locations_list.append("A51 Escape - Agent Objective 3")
-        escape_locations_list.append("Complete: A51 Escape - Agent")
+        escape_locations_list.append("A51 Escape (Agent): Rendezvous with CI spy")
+        escape_locations_list.append("A51 Escape (Agent): Locate secret hangar")
+        escape_locations_list.append("A51 Escape (Agent): Escape from Area 51")
+        escape_locations_list.append("Complete: A51 Escape (Agent)")
 
-        airbase_locations_list.append("Air Base - Agent Objective 1")
-        airbase_locations_list.append("Air Base - Agent Objective 2")
-        airbase_locations_list.append("Air Base - Agent Objective 3")
-        airbase_locations_list.append("Complete: Air Base - Agent")
+        airbase_locations_list.append("Air Base (Agent): Obtain disguise and enter base")
+        airbase_locations_list.append("Air Base (Agent): Subvert security monitoring system")
+        airbase_locations_list.append("Air Base (Agent): Board Air Force One")
+        airbase_locations_list.append("Complete: Air Base (Agent)")
 
-        afo_locations_list.append("Air Force One - Agent Objective 1")
-        afo_locations_list.append("Air Force One - Agent Objective 2")
-        afo_locations_list.append("Air Force One - Agent Objective 3")
-        afo_locations_list.append("Complete: Air Force One - Agent")
+        afo_locations_list.append("Air Force One (Agent): Locate President")
+        afo_locations_list.append("Air Force One (Agent): Get President to escape capsule")
+        afo_locations_list.append("Air Force One (Agent): Detach UFO from Air Force One")
+        afo_locations_list.append("Complete: Air Force One (Agent)")
 
-        crashsite_locations_list.append("Crash Site - Agent Objective 1")
-        crashsite_locations_list.append("Crash Site - Agent Objective 2")
-        crashsite_locations_list.append("Crash Site - Agent Objective 3")
-        crashsite_locations_list.append("Complete: Crash Site - Agent")
+        crashsite_locations_list.append("Crash Site (Agent): Activate distress beacon")
+        crashsite_locations_list.append("Crash Site (Agent): Retire Presidential clone")
+        crashsite_locations_list.append("Crash Site (Agent): Locate and rescue President")
+        crashsite_locations_list.append("Complete: Crash Site (Agent)")
 
-        pelagic_locations_list.append("Pelagic II - Agent Objective 1")
-        pelagic_locations_list.append("Pelagic II - Agent Objective 2")
-        pelagic_locations_list.append("Pelagic II - Agent Objective 3")
-        pelagic_locations_list.append("Complete: Pelagic II - Agent")
+        pelagic_locations_list.append("Pelagic II (Agent): Disable primary power source")
+        pelagic_locations_list.append("Pelagic II (Agent): Deactivate GPS and autopilot")
+        pelagic_locations_list.append("Pelagic II (Agent): Rendezvous and escape with Elvis")
+        pelagic_locations_list.append("Complete: Pelagic II (Agent)")
 
-        deepsea_locations_list.append("Deep Sea - Agent Objective 1")
-        deepsea_locations_list.append("Deep Sea - Agent Objective 2")
-        deepsea_locations_list.append("Deep Sea - Agent Objective 3")
-        deepsea_locations_list.append("Complete: Deep Sea - Agent")
+        deepsea_locations_list.append("Deep Sea (Agent): Reactivate teleportals")
+        deepsea_locations_list.append("Deep Sea (Agent): Disable Cetan megaweapon")
+        deepsea_locations_list.append("Deep Sea (Agent): Escape from Cetan ship")
+        deepsea_locations_list.append("Complete: Deep Sea (Agent)")
 
-        defense_locations_list.append("CI Defense - Agent Objective 1")
-        defense_locations_list.append("CI Defense - Agent Objective 2")
-        defense_locations_list.append("CI Defense - Agent Objective 3")
-        defense_locations_list.append("Complete: CI Defense - Agent")
+        defense_locations_list.append("CI Defense (Agent): Release hostages")
+        defense_locations_list.append("CI Defense (Agent): Retrieve experimental weapon")
+        defense_locations_list.append("CI Defense (Agent): Deactivate bomb")
+        defense_locations_list.append("Complete: CI Defense (Agent)")
 
-        attackship_locations_list.append("Attack Ship - Agent Objective 1")
-        attackship_locations_list.append("Attack Ship - Agent Objective 2")
-        attackship_locations_list.append("Attack Ship - Agent Objective 3")
-        attackship_locations_list.append("Complete: Attack Ship - Agent")
+        attackship_locations_list.append("Attack Ship (Agent): Disable shield system")
+        attackship_locations_list.append("Attack Ship (Agent): Access navigational systems")
+        attackship_locations_list.append("Attack Ship (Agent): Gain control of bridge")
+        attackship_locations_list.append("Complete: Attack Ship (Agent)")
 
-        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 1")
-        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 2")
-        skedarruins_locations_list.append("Skedar Ruins - Agent Objective 3")
-        skedarruins_locations_list.append("Complete: Skedar Ruins - Agent")
+        skedarruins_locations_list.append("Skedar Ruins (Agent): Identify temple targets")
+        skedarruins_locations_list.append("Skedar Ruins (Agent): Activate bridge")
+        skedarruins_locations_list.append("Skedar Ruins (Agent): Assassinate Skedar leader")
+        skedarruins_locations_list.append("Complete: Skedar Ruins (Agent)")
 
-        mbr_locations_list.append("Mr. Blonde's Revenge - Agent Objective 1")
-        mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Agent")
+        mbr_locations_list.append("Mr. Blonde's Revenge (Agent): Locate and escort Cassandra to helipad")
+        mbr_locations_list.append("Complete: Mr. Blonde's Revenge (Agent)")
 
-        maiansos_locations_list.append("Maian SOS - Agent Objective 1")
-        maiansos_locations_list.append("Complete: Maian SOS - Agent")
+        maiansos_locations_list.append("Maian SOS (Agent): Activate distress signal")
+        maiansos_locations_list.append("Complete: Maian SOS (Agent)")
     
-        war_locations_list.append("WAR! - Agent Objective 1")
-        war_locations_list.append("Complete: WAR! - Agent")
+        war_locations_list.append("WAR! (Agent): Kill Skedar King")
+        war_locations_list.append("Complete: WAR! (Agent)")
     
-        duel_locations_list.append("The Duel - Agent Objective 1")
-        duel_locations_list.append("Complete: The Duel - Agent")
+        duel_locations_list.append("The Duel (Agent): Defeat dataDyne guard")
+        duel_locations_list.append("Complete: The Duel (Agent)")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
             if (("Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties)
@@ -1412,123 +1412,123 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if "Special Agent" in world.options.difficulties:
-        defection_locations_list.append("dD Defection - Special Agent Objective 1")
-        defection_locations_list.append("dD Defection - Special Agent Objective 2")
-        defection_locations_list.append("dD Defection - Special Agent Objective 3")
-        defection_locations_list.append("dD Defection - Special Agent Objective 4")
-        defection_locations_list.append("Complete: dD Defection - Special Agent")
+        defection_locations_list.append("dD Defection (Special Agent): Disable internal security hub")
+        defection_locations_list.append("dD Defection (Special Agent): Obtain keycode necklace")
+        defection_locations_list.append("dD Defection (Special Agent): Disable external comms hub")
+        defection_locations_list.append("dD Defection (Special Agent): Gain entrance to laboratory")
+        defection_locations_list.append("Complete: dD Defection (Special Agent)")
 
-        investigation_locations_list.append("dD Investigation - Special Agent Objective 1")
-        investigation_locations_list.append("dD Investigation - Special Agent Objective 2")
-        investigation_locations_list.append("dD Investigation - Special Agent Objective 3")
-        investigation_locations_list.append("dD Investigation - Special Agent Objective 4")
-        investigation_locations_list.append("Complete: dD Investigation - Special Agent")
+        investigation_locations_list.append("dD Investigation (Special Agent): Holograph radioactive isotope")
+        investigation_locations_list.append("dD Investigation (Special Agent): Start security maintenance cycle")
+        investigation_locations_list.append("dD Investigation (Special Agent): Shut down experiments")
+        investigation_locations_list.append("dD Investigation (Special Agent): Locate Dr. Caroll")
+        investigation_locations_list.append("Complete: dD Investigation (Special Agent)")
 
-        extraction_locations_list.append("dD Extraction - Special Agent Objective 1")
-        extraction_locations_list.append("dD Extraction - Special Agent Objective 2")
-        extraction_locations_list.append("dD Extraction - Special Agent Objective 3")
-        extraction_locations_list.append("dD Extraction - Special Agent Objective 4")
-        extraction_locations_list.append("Complete: dD Extraction - Special Agent")
+        extraction_locations_list.append("dD Extraction (Special Agent): Access foyer elevator")
+        extraction_locations_list.append("dD Extraction (Special Agent): Destroy dataDyne hovercopter")
+        extraction_locations_list.append("dD Extraction (Special Agent): Defeat Cassandra's bodyguards")
+        extraction_locations_list.append("dD Extraction (Special Agent): Rendezvous at helipad")
+        extraction_locations_list.append("Complete: dD Extraction (Special Agent)")
 
-        villa_locations_list.append("Carrington Villa - Special Agent Objective 1")
-        villa_locations_list.append("Carrington Villa - Special Agent Objective 2")
-        villa_locations_list.append("Carrington Villa - Special Agent Objective 3")
-        villa_locations_list.append("Carrington Villa - Special Agent Objective 4")
-        villa_locations_list.append("Complete: Carrington Villa - Special Agent")
+        villa_locations_list.append("Carrington Villa (Special Agent): Save the negotiator")
+        villa_locations_list.append("Carrington Villa (Special Agent): Eliminate rooftop snipers")
+        villa_locations_list.append("Carrington Villa (Special Agent): Activate wind generator")
+        villa_locations_list.append("Carrington Villa (Special Agent): Rescue Carrington")
+        villa_locations_list.append("Complete: Carrington Villa (Special Agent)")
 
-        chicago_locations_list.append("Chicago - Special Agent Objective 1")
-        chicago_locations_list.append("Chicago - Special Agent Objective 2")
-        chicago_locations_list.append("Chicago - Special Agent Objective 3")
-        chicago_locations_list.append("Chicago - Special Agent Objective 4")
-        chicago_locations_list.append("Complete: Chicago - Special Agent")
+        chicago_locations_list.append("Chicago (Special Agent): Retrieve drop point equipment")
+        chicago_locations_list.append("Chicago (Special Agent): Prepare escape point")
+        chicago_locations_list.append("Chicago (Special Agent): Create vehicular diversion")
+        chicago_locations_list.append("Chicago (Special Agent): Gain entry to G5 Building")
+        chicago_locations_list.append("Complete: Chicago (Special Agent)")
 
-        g5_locations_list.append("G5 Building - Special Agent Objective 1")
-        g5_locations_list.append("G5 Building - Special Agent Objective 2")
-        g5_locations_list.append("G5 Building - Special Agent Objective 3")
-        g5_locations_list.append("G5 Building - Special Agent Objective 4")
-        g5_locations_list.append("Complete: G5 Building - Special Agent")
+        g5_locations_list.append("G5 Building (Special Agent): Deactivate laser grid systems")
+        g5_locations_list.append("G5 Building (Special Agent): Holograph meeting conspirators")
+        g5_locations_list.append("G5 Building (Special Agent): Retrieve Dr. Caroll backup from safe")
+        g5_locations_list.append("G5 Building (Special Agent): Exit building")
+        g5_locations_list.append("Complete: G5 Building (Special Agent)")
 
-        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 1")
-        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 2")
-        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 3")
-        infiltration_locations_list.append("A51 Infiltration - Special Agent Objective 4")
-        infiltration_locations_list.append("Complete: A51 Infiltration - Special Agent")
+        infiltration_locations_list.append("A51 Infiltration (Special Agent): Shut down air intercept radar")
+        infiltration_locations_list.append("A51 Infiltration (Special Agent): Plant comms device on antenna")
+        infiltration_locations_list.append("A51 Infiltration (Special Agent): Gain access to hangar lift")
+        infiltration_locations_list.append("A51 Infiltration (Special Agent): Make contact with CI spy")
+        infiltration_locations_list.append("Complete: A51 Infiltration (Special Agent)")
 
-        rescue_locations_list.append("A51 Rescue - Special Agent Objective 1")
-        rescue_locations_list.append("A51 Rescue - Special Agent Objective 2")
-        rescue_locations_list.append("A51 Rescue - Special Agent Objective 3")
-        rescue_locations_list.append("A51 Rescue - Special Agent Objective 4")
-        rescue_locations_list.append("Complete: A51 Rescue - Special Agent")
+        rescue_locations_list.append("A51 Rescue (Special Agent): Locate conspiracy evidence")
+        rescue_locations_list.append("A51 Rescue (Special Agent): Obtain and use lab technician disguise")
+        rescue_locations_list.append("A51 Rescue (Special Agent): Gain access to autospy lab")
+        rescue_locations_list.append("A51 Rescue (Special Agent): Rescue the crash Survivor")
+        rescue_locations_list.append("Complete: A51 Rescue (Special Agent)")
 
-        escape_locations_list.append("A51 Escape - Special Agent Objective 1")
-        escape_locations_list.append("A51 Escape - Special Agent Objective 2")
-        escape_locations_list.append("A51 Escape - Special Agent Objective 3")
-        escape_locations_list.append("A51 Escape - Special Agent Objective 4")
-        escape_locations_list.append("Complete: A51 Escape - Special Agent")
+        escape_locations_list.append("A51 Escape (Special Agent): Rendezvous with CI spy")
+        escape_locations_list.append("A51 Escape (Special Agent): Locate secret hangar")
+        escape_locations_list.append("A51 Escape (Special Agent): Revive Maian Bodyguard")
+        escape_locations_list.append("A51 Escape (Special Agent): Escape from Area 51")
+        escape_locations_list.append("Complete: A51 Escape (Special Agent)")
 
-        airbase_locations_list.append("Air Base - Special Agent Objective 1")
-        airbase_locations_list.append("Air Base - Special Agent Objective 2")
-        airbase_locations_list.append("Air Base - Special Agent Objective 3")
-        airbase_locations_list.append("Air Base - Special Agent Objective 4")
-        airbase_locations_list.append("Complete: Air Base - Special Agent")
+        airbase_locations_list.append("Air Base (Special Agent): Obtain disguise and enter base")
+        airbase_locations_list.append("Air Base (Special Agent): Check in equipment")
+        airbase_locations_list.append("Air Base (Special Agent): Subvert security monitoring system")
+        airbase_locations_list.append("Air Base (Special Agent): Board Air Force One")
+        airbase_locations_list.append("Complete: Air Base (Special Agent)")
 
-        afo_locations_list.append("Air Force One - Special Agent Objective 1")
-        afo_locations_list.append("Air Force One - Special Agent Objective 2")
-        afo_locations_list.append("Air Force One - Special Agent Objective 3")
-        afo_locations_list.append("Air Force One - Special Agent Objective 4")
-        afo_locations_list.append("Complete: Air Force One - Special Agent")
+        afo_locations_list.append("Air Force One (Special Agent): Locate and retrieve equipment")
+        afo_locations_list.append("Air Force One (Special Agent): Locate President")
+        afo_locations_list.append("Air Force One (Special Agent): Get President to escape capsule")
+        afo_locations_list.append("Air Force One (Special Agent): Detach UFO from Air Force One")
+        afo_locations_list.append("Complete: Air Force One (Special Agent)")
 
-        crashsite_locations_list.append("Crash Site - Special Agent Objective 1")
-        crashsite_locations_list.append("Crash Site - Special Agent Objective 2")
-        crashsite_locations_list.append("Crash Site - Special Agent Objective 3")
-        crashsite_locations_list.append("Crash Site - Special Agent Objective 4")
-        crashsite_locations_list.append("Complete: Crash Site - Special Agent")
+        crashsite_locations_list.append("Crash Site (Special Agent): Retrieve Presidential medical scanner")
+        crashsite_locations_list.append("Crash Site (Special Agent): Activate distress beacon")
+        crashsite_locations_list.append("Crash Site (Special Agent): Retire Presidential clone")
+        crashsite_locations_list.append("Crash Site (Special Agent): Locate and rescue President")
+        crashsite_locations_list.append("Complete: Crash Site (Special Agent)")
 
-        pelagic_locations_list.append("Pelagic II - Special Agent Objective 1")
-        pelagic_locations_list.append("Pelagic II - Special Agent Objective 2")
-        pelagic_locations_list.append("Pelagic II - Special Agent Objective 3")
-        pelagic_locations_list.append("Pelagic II - Special Agent Objective 4")
-        pelagic_locations_list.append("Complete: Pelagic II - Special Agent")
+        pelagic_locations_list.append("Pelagic II (Special Agent): Disable primary power source")
+        pelagic_locations_list.append("Pelagic II (Special Agent): Deactivate GPS and autopilot")
+        pelagic_locations_list.append("Pelagic II (Special Agent): Activate Moon Pool lift")
+        pelagic_locations_list.append("Pelagic II (Special Agent): Rendezvous and escape with Elvis")
+        pelagic_locations_list.append("Complete: Pelagic II (Special Agent)")
 
-        deepsea_locations_list.append("Deep Sea - Special Agent Objective 1")
-        deepsea_locations_list.append("Deep Sea - Special Agent Objective 2")
-        deepsea_locations_list.append("Deep Sea - Special Agent Objective 3")
-        deepsea_locations_list.append("Deep Sea - Special Agent Objective 4")
-        deepsea_locations_list.append("Complete: Deep Sea - Special Agent")
+        deepsea_locations_list.append("Deep Sea (Special Agent): Reactivate teleportals")
+        deepsea_locations_list.append("Deep Sea (Special Agent): Disable Cetan megaweapon")
+        deepsea_locations_list.append("Deep Sea (Special Agent): Secure control room")
+        deepsea_locations_list.append("Deep Sea (Special Agent): Escape from Cetan ship")
+        deepsea_locations_list.append("Complete: Deep Sea (Special Agent)")
 
-        defense_locations_list.append("CI Defense - Special Agent Objective 1")
-        defense_locations_list.append("CI Defense - Special Agent Objective 2")
-        defense_locations_list.append("CI Defense - Special Agent Objective 3")
-        defense_locations_list.append("CI Defense - Special Agent Objective 4")
-        defense_locations_list.append("Complete: CI Defense - Special Agent")
+        defense_locations_list.append("CI Defense (Special Agent): Reactivate automatic defenses")
+        defense_locations_list.append("CI Defense (Special Agent): Release hostages")
+        defense_locations_list.append("CI Defense (Special Agent): Retrieve experimental weapon")
+        defense_locations_list.append("CI Defense (Special Agent): Deactivate bomb")
+        defense_locations_list.append("Complete: CI Defense (Special Agent)")
 
-        attackship_locations_list.append("Attack Ship - Special Agent Objective 1")
-        attackship_locations_list.append("Attack Ship - Special Agent Objective 2")
-        attackship_locations_list.append("Attack Ship - Special Agent Objective 3")
-        attackship_locations_list.append("Attack Ship - Special Agent Objective 4")
-        attackship_locations_list.append("Complete: Attack Ship - Special Agent")
+        attackship_locations_list.append("Attack Ship (Special Agent): Disable shield system")
+        attackship_locations_list.append("Attack Ship (Special Agent): Access navigational systems")
+        attackship_locations_list.append("Attack Ship (Special Agent): Sabotage engine systems")
+        attackship_locations_list.append("Attack Ship (Special Agent): Gain control of bridge")
+        attackship_locations_list.append("Complete: Attack Ship (Special Agent)")
 
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 1")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 2")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 3")
-        skedarruins_locations_list.append("Skedar Ruins - Special Agent Objective 4")
-        skedarruins_locations_list.append("Complete: Skedar Ruins - Special Agent")
+        skedarruins_locations_list.append("Skedar Ruins (Special Agent): Identify temple targets")
+        skedarruins_locations_list.append("Skedar Ruins (Special Agent): Activate bridge")
+        skedarruins_locations_list.append("Skedar Ruins (Special Agent): Gain access to Inner Sanctum")
+        skedarruins_locations_list.append("Skedar Ruins (Special Agent): Assassinate Skedar leader")
+        skedarruins_locations_list.append("Complete: Skedar Ruins (Special Agent)")
 
-        mbr_locations_list.append("Mr. Blonde's Revenge - Special Agent Objective 1")
-        mbr_locations_list.append("Mr. Blonde's Revenge - Special Agent Objective 2")
-        mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Special Agent")
+        mbr_locations_list.append("Mr. Blonde's Revenge (Special Agent): Plant explosive device in lab lift")
+        mbr_locations_list.append("Mr. Blonde's Revenge (Special Agent): Locate and escort Cassandra to helipad")
+        mbr_locations_list.append("Complete: Mr. Blonde's Revenge (Special Agent)")
 
-        maiansos_locations_list.append("Maian SOS - Special Agent Objective 1")
-        maiansos_locations_list.append("Maian SOS - Special Agent Objective 2")
-        maiansos_locations_list.append("Complete: Maian SOS - Special Agent")
+        maiansos_locations_list.append("Maian SOS (Special Agent): Sabotage enemy medical experiment")
+        maiansos_locations_list.append("Maian SOS (Special Agent): Activate distress signal")
+        maiansos_locations_list.append("Complete: Maian SOS (Special Agent)")
 
-        war_locations_list.append("WAR! - Special Agent Objective 1")
-        war_locations_list.append("WAR! - Special Agent Objective 2")
-        war_locations_list.append("Complete: WAR! - Special Agent")
+        war_locations_list.append("WAR! (Special Agent): Kill Skedar King")
+        war_locations_list.append("WAR! (Special Agent): Kill Skedar King 2")
+        war_locations_list.append("Complete: WAR! (Special Agent)")
 
-        duel_locations_list.append("The Duel - Special Agent Objective 1")
-        duel_locations_list.append("The Duel - Special Agent Objective 2")
-        duel_locations_list.append("Complete: The Duel - Special Agent")
+        duel_locations_list.append("The Duel (Special Agent): Defeat dataDyne guard")
+        duel_locations_list.append("The Duel (Special Agent): Defeat Jonathan Dark")
+        duel_locations_list.append("Complete: The Duel (Special Agent)")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
             g5_item = world.random.choice(["Complete G5 Building (Special Agent): Bottom Exit", "Complete G5 Building (Special Agent): Upper Exit"])
@@ -1552,144 +1552,144 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
 
 
     if "Perfect Agent" in world.options.difficulties:
-        defection_locations_list.append("dD Defection - Perfect Agent Objective 1")
-        defection_locations_list.append("dD Defection - Perfect Agent Objective 2")
-        defection_locations_list.append("dD Defection - Perfect Agent Objective 3")
-        defection_locations_list.append("dD Defection - Perfect Agent Objective 4")
-        defection_locations_list.append("dD Defection - Perfect Agent Objective 5")
-        defection_locations_list.append("Complete: dD Defection - Perfect Agent")
+        defection_locations_list.append("dD Defection (Perfect Agent): Disable internal security hub")
+        defection_locations_list.append("dD Defection (Perfect Agent): Obtain keycode necklace")
+        defection_locations_list.append("dD Defection (Perfect Agent): Download project files")
+        defection_locations_list.append("dD Defection (Perfect Agent): Disable external comms hub")
+        defection_locations_list.append("dD Defection (Perfect Agent): Gain entrance to laboratory")
+        defection_locations_list.append("Complete: dD Defection (Perfect Agent)")
 
-        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 1")
-        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 2")
-        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 3")
-        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 4")
-        investigation_locations_list.append("dD Investigation - Perfect Agent Objective 5")
-        investigation_locations_list.append("Complete: dD Investigation - Perfect Agent")
+        investigation_locations_list.append("dD Investigation (Perfect Agent): Holograph radioactive isotope")
+        investigation_locations_list.append("dD Investigation (Perfect Agent): Start security maintenance cycle")
+        investigation_locations_list.append("dD Investigation (Perfect Agent): Shut down experiments")
+        investigation_locations_list.append("dD Investigation (Perfect Agent): Obtain experimental technologies")
+        investigation_locations_list.append("dD Investigation (Perfect Agent): Locate Dr. Caroll")
+        investigation_locations_list.append("Complete: dD Investigation (Perfect Agent)")
 
-        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 1")
-        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 2")
-        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 3")
-        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 4")
-        extraction_locations_list.append("dD Extraction - Perfect Agent Objective 5")
-        extraction_locations_list.append("Complete: dD Extraction - Perfect Agent")
+        extraction_locations_list.append("dD Extraction (Perfect Agent): Access foyer elevator")
+        extraction_locations_list.append("dD Extraction (Perfect Agent): Reactivate office elevator")
+        extraction_locations_list.append("dD Extraction (Perfect Agent): Destroy dataDyne hovercopter")
+        extraction_locations_list.append("dD Extraction (Perfect Agent): Defeat Cassandra's bodyguards")
+        extraction_locations_list.append("dD Extraction (Perfect Agent): Rendezvous at helipad")
+        extraction_locations_list.append("Complete: dD Extraction (Perfect Agent)")
 
-        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 1")
-        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 2")
-        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 3")
-        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 4")
-        villa_locations_list.append("Carrington Villa - Perfect Agent Objective 5")
-        villa_locations_list.append("Complete: Carrington Villa - Perfect Agent")
+        villa_locations_list.append("Carrington Villa (Perfect Agent): Eliminate rooftop snipers")
+        villa_locations_list.append("Carrington Villa (Perfect Agent): Activate wind generator")
+        villa_locations_list.append("Carrington Villa (Perfect Agent): Locate and eliminate dataDyne hackers")
+        villa_locations_list.append("Carrington Villa (Perfect Agent): Capture dataDyne guard")
+        villa_locations_list.append("Carrington Villa (Perfect Agent): Rescue Carrington")
+        villa_locations_list.append("Complete: Carrington Villa (Perfect Agent)")
 
-        chicago_locations_list.append("Chicago - Perfect Agent Objective 1")
-        chicago_locations_list.append("Chicago - Perfect Agent Objective 2")
-        chicago_locations_list.append("Chicago - Perfect Agent Objective 3")
-        chicago_locations_list.append("Chicago - Perfect Agent Objective 4")
-        chicago_locations_list.append("Chicago - Perfect Agent Objective 5")
-        chicago_locations_list.append("Complete: Chicago - Perfect Agent")
+        chicago_locations_list.append("Chicago (Perfect Agent): Retrieve drop point equipment")
+        chicago_locations_list.append("Chicago (Perfect Agent): Attach tracer to limousine")
+        chicago_locations_list.append("Chicago (Perfect Agent): Prepare escape route")
+        chicago_locations_list.append("Chicago (Perfect Agent): Create vehicular diversion")
+        chicago_locations_list.append("Chicago (Perfect Agent): Gain entry to G5 Building")
+        chicago_locations_list.append("Complete: Chicago (Perfect Agent)")
 
-        g5_locations_list.append("G5 Building - Perfect Agent Objective 1")
-        g5_locations_list.append("G5 Building - Perfect Agent Objective 2")
-        g5_locations_list.append("G5 Building - Perfect Agent Objective 3")
-        g5_locations_list.append("G5 Building - Perfect Agent Objective 4")
-        g5_locations_list.append("G5 Building - Perfect Agent Objective 5")
-        g5_locations_list.append("Complete: G5 Building - Perfect Agent")
+        g5_locations_list.append("G5 Building (Perfect Agent): Disable damping field generator")
+        g5_locations_list.append("G5 Building (Perfect Agent): Deactivate laser grid systems")
+        g5_locations_list.append("G5 Building (Perfect Agent): Holograph meeting conspirators")
+        g5_locations_list.append("G5 Building (Perfect Agent): Retrieve Dr. Caroll backup from safe")
+        g5_locations_list.append("G5 Building (Perfect Agent): Exit building")
+        g5_locations_list.append("Complete: G5 Building (Perfect Agent)")
 
-        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 1")
-        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 2")
-        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 3")
-        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 4")
-        infiltration_locations_list.append("A51 Infiltration - Perfect Agent Objective 5")
-        infiltration_locations_list.append("Complete: A51 Infiltration - Perfect Agent")
+        infiltration_locations_list.append("A51 Infiltration (Perfect Agent): Shut down air intercept radar")
+        infiltration_locations_list.append("A51 Infiltration (Perfect Agent): Plant comms device on antenna")
+        infiltration_locations_list.append("A51 Infiltration (Perfect Agent): Disable all robot interceptors")
+        infiltration_locations_list.append("A51 Infiltration (Perfect Agent): Gain access to hangar lift")
+        infiltration_locations_list.append("A51 Infiltration (Perfect Agent): Make contact with CI spy")
+        infiltration_locations_list.append("Complete: A51 Infiltration (Perfect Agent)")
 
-        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 1")
-        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 2")
-        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 3")
-        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 4")
-        rescue_locations_list.append("A51 Rescue - Perfect Agent Objective 5")
-        rescue_locations_list.append("Complete: A51 Rescue - Perfect Agent")
+        rescue_locations_list.append("A51 Rescue (Perfect Agent): Destroy computer records")
+        rescue_locations_list.append("A51 Rescue (Perfect Agent): Locate conspiracy evidence")
+        rescue_locations_list.append("A51 Rescue (Perfect Agent): Obtain and use lab technician disguise")
+        rescue_locations_list.append("A51 Rescue (Perfect Agent): Gain access to autospy lab")
+        rescue_locations_list.append("A51 Rescue (Perfect Agent): Rescue the crash Survivor")
+        rescue_locations_list.append("Complete: A51 Rescue (Perfect Agent)")
 
-        escape_locations_list.append("A51 Escape - Perfect Agent Objective 1")
-        escape_locations_list.append("A51 Escape - Perfect Agent Objective 2")
-        escape_locations_list.append("A51 Escape - Perfect Agent Objective 3")
-        escape_locations_list.append("A51 Escape - Perfect Agent Objective 4")
-        escape_locations_list.append("A51 Escape - Perfect Agent Objective 5")
-        escape_locations_list.append("Complete: A51 Escape - Perfect Agent")
+        escape_locations_list.append("A51 Escape (Perfect Agent): Locate alien tech medpack")
+        escape_locations_list.append("A51 Escape (Perfect Agent): Rendezvous with CI spy")
+        escape_locations_list.append("A51 Escape (Perfect Agent): Locate secret hangar")
+        escape_locations_list.append("A51 Escape (Perfect Agent): Revive Maian Bodyguard")
+        escape_locations_list.append("A51 Escape (Perfect Agent): Escape from Area 51")
+        escape_locations_list.append("Complete: A51 Escape (Perfect Agent)")
 
-        airbase_locations_list.append("Air Base - Perfect Agent Objective 1")
-        airbase_locations_list.append("Air Base - Perfect Agent Objective 2")
-        airbase_locations_list.append("Air Base - Perfect Agent Objective 3")
-        airbase_locations_list.append("Air Base - Perfect Agent Objective 4")
-        airbase_locations_list.append("Air Base - Perfect Agent Objective 5")
-        airbase_locations_list.append("Complete: Air Base - Perfect Agent")
+        airbase_locations_list.append("Air Base (Perfect Agent): Obtain disguise and enter base")
+        airbase_locations_list.append("Air Base (Perfect Agent): Check in equipment")
+        airbase_locations_list.append("Air Base (Perfect Agent): Subvert security monitoring system")
+        airbase_locations_list.append("Air Base (Perfect Agent): Obtain flight plans from safe")
+        airbase_locations_list.append("Air Base (Perfect Agent): Board Air Force One")
+        airbase_locations_list.append("Complete: Air Base (Perfect Agent)")
 
-        afo_locations_list.append("Air Force One - Perfect Agent Objective 1")
-        afo_locations_list.append("Air Force One - Perfect Agent Objective 2")
-        afo_locations_list.append("Air Force One - Perfect Agent Objective 3")
-        afo_locations_list.append("Air Force One - Perfect Agent Objective 4")
-        afo_locations_list.append("Air Force One - Perfect Agent Objective 5")
-        afo_locations_list.append("Complete: Air Force One - Perfect Agent")
+        afo_locations_list.append("Air Force One (Perfect Agent): Locate and retrieve equipment")
+        afo_locations_list.append("Air Force One (Perfect Agent): Locate President")
+        afo_locations_list.append("Air Force One (Perfect Agent): Get President to escape capsule")
+        afo_locations_list.append("Air Force One (Perfect Agent): Secure Air Force One flight plan")
+        afo_locations_list.append("Air Force One (Perfect Agent): Detach UFO from Air Force One")
+        afo_locations_list.append("Complete: Air Force One (Perfect Agent)")
 
-        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 1")
-        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 2")
-        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 3")
-        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 4")
-        crashsite_locations_list.append("Crash Site - Perfect Agent Objective 5")
-        crashsite_locations_list.append("Complete: Crash Site - Perfect Agent")
+        crashsite_locations_list.append("Crash Site (Perfect Agent): Retrieve Presidential medical scanner")
+        crashsite_locations_list.append("Crash Site (Perfect Agent): Activate distress beacon")
+        crashsite_locations_list.append("Crash Site (Perfect Agent): Shut down enemy jamming device")
+        crashsite_locations_list.append("Crash Site (Perfect Agent): Retire Presidential clone")
+        crashsite_locations_list.append("Crash Site (Perfect Agent): Locate and rescue President")
+        crashsite_locations_list.append("Complete: Crash Site (Perfect Agent)")
 
-        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 1")
-        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 2")
-        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 3")
-        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 4")
-        pelagic_locations_list.append("Pelagic II - Perfect Agent Objective 5")
-        pelagic_locations_list.append("Complete: Pelagic II - Perfect Agent")
+        pelagic_locations_list.append("Pelagic II (Perfect Agent): Disable primary power source")
+        pelagic_locations_list.append("Pelagic II (Perfect Agent): Secure laboratories and research data")
+        pelagic_locations_list.append("Pelagic II (Perfect Agent): Deactivate GPS and autopilot")
+        pelagic_locations_list.append("Pelagic II (Perfect Agent): Activate Moon Pool lift")
+        pelagic_locations_list.append("Pelagic II (Perfect Agent): Rendezvous and escape with Elvis")
+        pelagic_locations_list.append("Complete: Pelagic II (Perfect Agent)")
 
-        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 1")
-        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 2")
-        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 3")
-        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 4")
-        deepsea_locations_list.append("Deep Sea - Perfect Agent Objective 5")
-        deepsea_locations_list.append("Complete: Deep Sea - Perfect Agent")
+        deepsea_locations_list.append("Deep Sea (Perfect Agent): Reactivate teleportals")
+        deepsea_locations_list.append("Deep Sea (Perfect Agent): Disable Cetan megaweapon")
+        deepsea_locations_list.append("Deep Sea (Perfect Agent): Secure control room")
+        deepsea_locations_list.append("Deep Sea (Perfect Agent): Restore Dr. Caroll's personality")
+        deepsea_locations_list.append("Deep Sea (Perfect Agent): Escape from Cetan ship")
+        deepsea_locations_list.append("Complete: Deep Sea (Perfect Agent)")
 
-        defense_locations_list.append("CI Defense - Perfect Agent Objective 1")
-        defense_locations_list.append("CI Defense - Perfect Agent Objective 2")
-        defense_locations_list.append("CI Defense - Perfect Agent Objective 3")
-        defense_locations_list.append("CI Defense - Perfect Agent Objective 4")
-        defense_locations_list.append("CI Defense - Perfect Agent Objective 5")
-        defense_locations_list.append("Complete: CI Defense - Perfect Agent")
+        defense_locations_list.append("CI Defense (Perfect Agent): Reactivate automatic defenses")
+        defense_locations_list.append("CI Defense (Perfect Agent): Release hostages")
+        defense_locations_list.append("CI Defense (Perfect Agent): Retrieve experimental weapon")
+        defense_locations_list.append("CI Defense (Perfect Agent): Destroy sensitive information")
+        defense_locations_list.append("CI Defense (Perfect Agent): Deactivate bomb")
+        defense_locations_list.append("Complete: CI Defense (Perfect Agent)")
 
-        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 1")
-        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 2")
-        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 3")
-        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 4")
-        attackship_locations_list.append("Attack Ship - Perfect Agent Objective 5")
-        attackship_locations_list.append("Complete: Attack Ship - Perfect Agent")
+        attackship_locations_list.append("Attack Ship (Perfect Agent): Disable shield system")
+        attackship_locations_list.append("Attack Ship (Perfect Agent): Open hangar doors")
+        attackship_locations_list.append("Attack Ship (Perfect Agent): Access navigational systems")
+        attackship_locations_list.append("Attack Ship (Perfect Agent): Sabotage engine systems")
+        attackship_locations_list.append("Attack Ship (Perfect Agent): Gain control of bridge")
+        attackship_locations_list.append("Complete: Attack Ship (Perfect Agent)")
 
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 1")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 2")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 3")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 4")
-        skedarruins_locations_list.append("Skedar Ruins - Perfect Agent Objective 5")
-        skedarruins_locations_list.append("Complete: Skedar Ruins - Perfect Agent")
+        skedarruins_locations_list.append("Skedar Ruins (Perfect Agent): Identify temple targets")
+        skedarruins_locations_list.append("Skedar Ruins (Perfect Agent): Activate bridge")
+        skedarruins_locations_list.append("Skedar Ruins (Perfect Agent): Gain access to Inner Sanctum")
+        skedarruins_locations_list.append("Skedar Ruins (Perfect Agent): Destroy secret Skedar army")
+        skedarruins_locations_list.append("Skedar Ruins (Perfect Agent): Assassinate Skedar leader")
+        skedarruins_locations_list.append("Complete: Skedar Ruins (Perfect Agent)")
 
-        mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 1")
-        mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 2")
-        mbr_locations_list.append("Mr. Blonde's Revenge - Perfect Agent Objective 3")
-        mbr_locations_list.append("Complete: Mr. Blonde's Revenge - Perfect Agent")
+        mbr_locations_list.append("Mr. Blonde's Revenge (Perfect Agent): Plant explosive device in lab lift")
+        mbr_locations_list.append("Mr. Blonde's Revenge (Perfect Agent): Eliminate dataDyne Captain")
+        mbr_locations_list.append("Mr. Blonde's Revenge (Perfect Agent): Locate and escort Cassandra to helipad")
+        mbr_locations_list.append("Complete: Mr. Blonde's Revenge (Perfect Agent)")
 
-        maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 1")
-        maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 2")
-        maiansos_locations_list.append("Maian SOS - Perfect Agent Objective 3")
-        maiansos_locations_list.append("Complete: Maian SOS - Perfect Agent")
+        maiansos_locations_list.append("Maian SOS (Perfect Agent): Sabotage enemy medical experiment")
+        maiansos_locations_list.append("Maian SOS (Perfect Agent): Destroy captured Maian saucer")
+        maiansos_locations_list.append("Maian SOS (Perfect Agent): Activate distress signal")
+        maiansos_locations_list.append("Complete: Maian SOS (Perfect Agent)")
 
-        war_locations_list.append("WAR! - Perfect Agent Objective 1")
-        war_locations_list.append("WAR! - Perfect Agent Objective 2")
-        war_locations_list.append("WAR! - Perfect Agent Objective 3")
-        war_locations_list.append("Complete: WAR! - Perfect Agent")
+        war_locations_list.append("WAR! (Perfect Agent): Kill Skedar King")
+        war_locations_list.append("WAR! (Perfect Agent): Kill Skedar King 2")
+        war_locations_list.append("WAR! (Perfect Agent): Kill Skedar King 3")
+        war_locations_list.append("Complete: WAR! (Perfect Agent)")
 
-        duel_locations_list.append("The Duel - Perfect Agent Objective 1")
-        duel_locations_list.append("The Duel - Perfect Agent Objective 2")
-        duel_locations_list.append("The Duel - Perfect Agent Objective 3")
-        duel_locations_list.append("Complete: The Duel - Perfect Agent")
+        duel_locations_list.append("The Duel (Perfect Agent): Defeat dataDyne guard")
+        duel_locations_list.append("The Duel (Perfect Agent): Defeat Jonathan Dark")
+        duel_locations_list.append("The Duel (Perfect Agent): Defeat Trent Easton")
+        duel_locations_list.append("Complete: The Duel (Perfect Agent)")
 
         if world.options.alternate_exits.value == AlternateExits.option_one:
             g5_item = world.random.choice(["Complete G5 Building (Perfect Agent): Bottom Exit", "Complete G5 Building (Perfect Agent): Upper Exit"])
@@ -2722,25 +2722,25 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
     # Make sure no progressive items are in Skedar Ruins
     if world.options.goal.value == Goal.option_complete_skedar_ruins:
         if "Agent" in world.options.difficulties:
-            world.multiworld.get_location("Skedar Ruins - Agent Objective 1", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Agent Objective 2", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Agent Objective 3", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Complete: Skedar Ruins - Agent", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Agent): Identify temple targets", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Agent): Activate bridge", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Agent): Assassinate Skedar leader", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Complete: Skedar Ruins (Agent)", world.player).progress_type = LocationProgressType.EXCLUDED
 
         if "Special Agent" in world.options.difficulties:
-            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 1", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 2", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 3", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Special Agent Objective 4", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Complete: Skedar Ruins - Special Agent", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Special Agent): Identify temple targets", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Special Agent): Activate bridge", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Special Agent): Gain access to Inner Sanctum", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Special Agent): Assassinate Skedar leader", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Complete: Skedar Ruins (Special Agent)", world.player).progress_type = LocationProgressType.EXCLUDED
 
         if "Perfect Agent" in world.options.difficulties:
-            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 1", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 2", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 3", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 4", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Skedar Ruins - Perfect Agent Objective 5", world.player).progress_type = LocationProgressType.EXCLUDED
-            world.multiworld.get_location("Complete: Skedar Ruins - Perfect Agent", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Perfect Agent): Identify temple targets", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Perfect Agent): Activate bridge", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Perfect Agent): Gain access to Inner Sanctum", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Perfect Agent): Destroy secret Skedar army", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Skedar Ruins (Perfect Agent): Assassinate Skedar leader", world.player).progress_type = LocationProgressType.EXCLUDED
+            world.multiworld.get_location("Complete: Skedar Ruins (Perfect Agent)", world.player).progress_type = LocationProgressType.EXCLUDED
 
         if world.options.completion_cheats:
             world.multiworld.get_location("Cheat Unlock: Complete Skedar Ruins", world.player).progress_type = LocationProgressType.EXCLUDED
