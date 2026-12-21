@@ -91,6 +91,7 @@ class PerfectDarkWorld(World):
                 self.options.alternate_exits.value = passthrough["alternate_exits"]
                 self.options.pickupsanity.value = passthrough["pickupsanity"]
                 self.options.glassanity.value = passthrough["glassanity"]
+                self.options.invincible_mission_objects.value = passthrough["invincible_mission_objects"]
                 self.options.random_enemy_weapons.value = passthrough["random_enemy_weapons"]
 
     def create_regions(self) -> None:
@@ -145,6 +146,7 @@ class PerfectDarkWorld(World):
             "alternate_exits": self.options.alternate_exits.value,
             "pickupsanity": self.options.pickupsanity.value,
             "glassanity": self.options.glassanity.value,
+            "invincible_mission_objects": self.options.invincible_mission_objects.value,
             "random_music": self.options.random_music.value,
             "random_heads": self.options.random_heads.value,
             "random_bodies": self.options.random_bodies.value,

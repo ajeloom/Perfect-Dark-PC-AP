@@ -396,6 +396,14 @@ class Glassanity(Toggle):
     display_name = "Glassanity"
 
 
+class InvincibleMissionObjects(Toggle):
+    """
+    Makes all objects and characters, that can fail a mission, invincible.
+    """
+
+    display_name = "Invincible Mission Objects"
+
+
 class RandomMusic(Toggle):
     """
     It will play a random song anywhere a song plays.
@@ -551,6 +559,7 @@ class PerfectDarkOptions(PerGameCommonOptions):
     alternate_exits: AlternateExits
     pickupsanity: Pickupsanity
     glassanity: Glassanity
+    invincible_mission_objects: InvincibleMissionObjects
     random_music: RandomMusic
     random_heads: RandomHeads
     random_bodies: RandomBodies
@@ -595,6 +604,7 @@ option_groups = [
             AlternateExits,
             Pickupsanity,
             Glassanity,
+            InvincibleMissionObjects,
             RandomMusic,
             RandomHeads,
             RandomBodies,
@@ -639,6 +649,7 @@ option_presets = {
         "alternate_exits": AlternateExits.option_disabled,
         "pickupsanity": False,
         "glassanity": False,
+        "invincible_mission_objects": False,
         "random_music": False,
         "random_heads": False,
         "random_bodies": False,
@@ -678,6 +689,7 @@ option_presets = {
         "alternate_exits": AlternateExits.option_disabled,
         "pickupsanity": False,
         "glassanity": False,
+        "invincible_mission_objects": False,
         "random_music": False,
         "random_heads": False,
         "random_bodies": False,
