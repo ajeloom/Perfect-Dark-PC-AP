@@ -380,6 +380,7 @@ class Pickupsanity(Toggle):
     """
     Adds checks for picking up ammo crates, shields, and hidden items in missions.
     Some checks are only in certain difficulties.
+    If challenges are enabled, it will add the item pick ups in each challenge as a check.
     """
 
     display_name = "Pickupsanity"
@@ -389,6 +390,7 @@ class Glassanity(Toggle):
     """
     Adds checks for breaking glass in the missions.
     Some checks are only in certain difficulties.
+    If challenges are enabled, it will add the glass on the multiplayer maps as checks.
     """
 
     display_name = "Glassanity"

@@ -1225,6 +1225,196 @@ LOCATION_NAME_TO_ID = {
     "Attack Ship: Engine System Glass 4": 60416,
     "Attack Ship: Engine System Glass 5": 60417,
     "Attack Ship: Engine System Glass 6": 60418,
+    "Grid: Floor Glass 1": 62000,
+    "Grid: Floor Glass 2": 62001,
+    "Grid: Floor Glass 3": 62002,
+    "Grid: Floor Glass 4": 62003,
+    "Grid: Floor Glass 5": 62004,
+    "Grid: Floor Glass 6": 62005,
+    "Grid: Floor Glass 7": 62006,
+    "Grid: Floor Glass 8": 62007,
+    "Grid: Floor Glass 9": 62008,
+    "Grid: Glass 1": 62208,
+    "Grid: Glass 2": 62209,
+    "Grid: Glass 3": 62210,
+    "Grid: Glass 4": 62211,
+    "Grid: Glass 5": 62212,
+    "Grid: Glass 6": 62213,
+    "Grid: Glass 7": 62214,
+    "Grid: Glass 8": 62215,
+    "Grid: Glass 9": 62216,
+    "Grid: Glass 10": 62217,
+    "Area 52: Glass 1": 62070,
+    "Area 52: Glass 2": 62071,
+    "Area 52: Glass 3": 62072,
+    "Area 52: Glass 4": 62073,
+    "Area 52: Glass 5": 62074,
+    "Area 52: Glass 6": 62075,
+    "Area 52: Glass 7": 62076,
+    "Area 52: Glass 8": 62077,
+    "Challenge 1: Falcon 2": 64002,
+    "Challenge 1: CMP150": 64010,
+    "Challenge 1: Sniper Rifle": 64021,
+    "Challenge 1: DY357 Magnum": 64008,
+    "Challenge 1: Dragon": 64015,
+    "Challenge 2: Combat Knife": 64126,
+    "Challenge 2: Falcon 2": 64102,
+    "Challenge 2: Cyclone": 64111,
+    "Challenge 2: Dragon": 64115,
+    "Challenge 2: Rocket Launcher": 64124,
+    "Challenge 3: MagSec 4": 64205,
+    "Challenge 3: CMP150": 64210,
+    "Challenge 3: Timed Mine": 64232,
+    "Challenge 3: Dragon": 64215,
+    "Challenge 3: AR34": 64217,
+    "Challenge 4: MagSec 4": 64305,
+    "Challenge 4: CMP150": 64310,
+    "Challenge 4: Dragon": 64315,
+    "Challenge 4: K7 Avenger": 64316,
+    "Challenge 4: Shield": 64391,
+    "Challenge 5: Cyclone": 64411,
+    "Challenge 5: Grenade": 64430,
+    "Challenge 5: AR34": 64417,
+    "Challenge 5: FarSight XR-20": 64422,
+    "Challenge 5: Shield": 64491,
+    "Challenge 6: CMP150": 64510,
+    "Challenge 6: DY357 Magnum": 64508,
+    "Challenge 6: Shotgun": 64519,
+    "Challenge 6: K7 Avenger": 64516,
+    "Challenge 6: Shield": 64591,
+    "Challenge 6: Briefcase": 64587,
+    "Challenge 7: Falcon 2 (Silencer)": 64603,
+    "Challenge 7: MagSec 4": 64605,
+    "Challenge 7: Cyclone": 64611,
+    "Challenge 7: Grenade": 64630,
+    "Challenge 7: Shield": 64691,
+    "Challenge 8: MagSec 4": 64705,
+    "Challenge 8: K7 Avenger": 64716,
+    "Challenge 8: Shotgun": 64719,
+    "Challenge 8: SuperDragon": 64718,
+    "Challenge 8: Shield": 64791,
+    "Challenge 8: Briefcase": 64787,
+    "Challenge 9: Falcon 2": 64802,
+    "Challenge 9: DY357 Magnum": 64808,
+    "Challenge 9: Timed Mine": 64832,
+    "Challenge 9: Laptop Gun": 64814,
+    "Challenge 9: FarSight XR-20": 64822,
+    "Challenge 10: CMP150": 64910,
+    "Challenge 10: Cyclone": 64911,
+    "Challenge 10: Remote Mine": 64934,
+    "Challenge 10: AR34": 64917,
+    "Challenge 10: Shield": 64991,
+    "Challenge 10: Data Uplink": 64954,
+    "Challenge 11: MagSec 4": 65005,
+    "Challenge 11: Tranquilizer": 65028,
+    "Challenge 11: Shotgun": 65019,
+    "Challenge 11: K7 Avenger": 65016,
+    "Challenge 11: Shield": 65091,
+    "Challenge 12: Falcon 2 (Scope)": 65104,
+    "Challenge 12: Sniper Rifle": 65121,
+    "Challenge 12: Shotgun": 65119,
+    "Challenge 12: SuperDragon": 65118,
+    "Challenge 12: Shield": 65191,
+    "Challenge 13: Falcon 2 (Silencer)": 65203,
+    "Challenge 13: Tranquilizer": 65228,
+    "Challenge 13: Laptop Gun": 65214,
+    "Challenge 13: Grenade": 65230,
+    "Challenge 13: Reaper": 65220,
+    "Challenge 14: Cyclone": 65311,
+    "Challenge 14: SuperDragon": 65318,
+    "Challenge 14: K7 Avenger": 65316,
+    "Challenge 14: FarSight XR-20": 65322,
+    "Challenge 14: Cloaking Device": 65349,
+    "Challenge 14: Briefcase": 65387,
+    "Challenge 15: MagSec 4": 65405,
+    "Challenge 15: Dragon": 65415,
+    "Challenge 15: Shotgun": 65419,
+    "Challenge 15: Devastator": 65423,
+    "Challenge 15: Shield": 65491,
+    "Challenge 15: Briefcase": 65487,
+    "Challenge 16: Falcon 2": 65502,
+    "Challenge 16: K7 Avenger": 65516,
+    "Challenge 16: SuperDragon": 65518,
+    "Challenge 16: Proximity Mine": 65533,
+    "Challenge 16: Shield": 65591,
+    "Challenge 17: DY357 Magnum": 65608,
+    "Challenge 17: AR34": 65617,
+    "Challenge 17: Reaper": 65620,
+    "Challenge 17: Slayer": 65625,
+    "Challenge 17: Shield": 65691,
+    "Challenge 18: Falcon 2": 65702,
+    "Challenge 18: Phoenix": 65707,
+    "Challenge 18: Tranquilizer": 65728,
+    "Challenge 18: Laptop Gun": 65714,
+    "Challenge 18: Shield": 65791,
+    "Challenge 18: Cloaking Device": 65749,
+    "Challenge 19: CMP150": 65810,
+    "Challenge 19: Shotgun": 65819,
+    "Challenge 19: Rocket Launcher": 65824,
+    "Challenge 19: FarSight XR-20": 65822,
+    "Challenge 19: Shield": 65891,
+    "Challenge 19: Combat Boost": 65835,
+    "Challenge 20: Mauler": 65906,
+    "Challenge 20: Falcon 2": 65902,
+    "Challenge 20: MagSec 4": 65905,
+    "Challenge 20: DY357 Magnum": 65908,
+    "Challenge 20: Shield": 65991,
+    "Challenge 21: Mauler": 66006,
+    "Challenge 21: Reaper": 66020,
+    "Challenge 21: Shotgun": 66019,
+    "Challenge 21: Callisto NTG": 66012,
+    "Challenge 21: Cloaking Device": 66049,
+    "Challenge 21: Data Uplink": 66054,
+    "Challenge 22: Falcon 2": 66102,
+    "Challenge 22: Sniper Rifle": 66121,
+    "Challenge 22: Crossbow": 66127,
+    "Challenge 22: K7 Avenger": 66116,
+    "Challenge 22: Shield": 66191,
+    "Challenge 22: Briefcase": 66187,
+    "Challenge 23: MagSec 4": 66205,
+    "Challenge 23: Grenade": 66230,
+    "Challenge 23: Laptop Gun": 66214,
+    "Challenge 23: RC-P120": 66213,
+    "Challenge 23: Shield": 66291,
+    "Challenge 23: Combat Boost": 66235,
+    "Challenge 24: CMP150": 66310,
+    "Challenge 24: Tranquilizer": 66328,
+    "Challenge 24: Devastator": 66323,
+    "Challenge 24: SuperDragon": 66318,
+    "Challenge 24: DY357-LX": 66309,
+    "Challenge 24: Briefcase": 66387,
+    "Challenge 25: Mauler": 66406,
+    "Challenge 25: N-Bomb": 66431,
+    "Challenge 25: K7 Avenger": 66416,
+    "Challenge 25: FarSight XR-20": 66422,
+    "Challenge 25: Cloaking Device": 66449,
+    "Challenge 26: Falcon 2": 66502,
+    "Challenge 26: Mauler": 66506,
+    "Challenge 26: Cyclone": 66511,
+    "Challenge 26: Laptop Gun": 66514,
+    "Challenge 26: Reaper": 66520,
+    "Challenge 27: Falcon 2": 66602,
+    "Challenge 27: MagSec 4": 66605,
+    "Challenge 27: CMP150": 66610,
+    "Challenge 27: Rocket Launcher": 66624,
+    "Challenge 27: Shield": 66691,
+    "Challenge 27: Data Uplink": 66654,
+    "Challenge 28: Falcon 2": 66702,
+    "Challenge 28: Falcon 2 (Silencer)": 66703,
+    "Challenge 28: DY357 Magnum": 66708,
+    "Challenge 28: AR34": 66717,
+    "Challenge 28: Shotgun": 66719,
+    "Challenge 28: Briefcase": 66787,
+    "Challenge 29: Falcon 2": 66802,
+    "Challenge 29: Cyclone": 66811,
+    "Challenge 29: DY357 Magnum": 66808,
+    "Challenge 29: CMP150": 66810,
+    "Challenge 29: Dragon": 66815,
+    "Challenge 30: Falcon 2": 66902,
+    "Challenge 30: Falcon 2 (Scope)": 66904,
+    "Challenge 30: MagSec 4": 66905,
+    "Challenge 30: Mauler": 66906,
+    "Challenge 30: DY357 Magnum": 66908,
 }
 
 class PerfectDarkLocation(Location):
@@ -1946,8 +2136,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
         institute_locations_list.append("Cheat Unlock: Get gold on Tranquilizer, Reaper, and Devastator")
 
 
-    if world.options.pickupsanity \
-            and ("Agent" in world.options.difficulties or "Special Agent" in world.options.difficulties or "Perfect Agent" in world.options.difficulties):
+    if world.options.pickupsanity:
         defection_locations_list.append("dD Defection: 2F double Falcon 2 (silencer)")
         defection_locations_list.append("dD Defection: 3F tiny ammo box (on corner desk)")
         defection_locations_list.append("dD Defection: 3F tiny ammo box (on table near couch)")
@@ -2136,6 +2325,200 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             defection_locations_list.append("dD Defection: 2F Laptop Gun")
             defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on right)")
             defection_locations_list.append("dD Defection: 2F Falcon 2 (silencer) (on left)")
+
+        if world.options.challenges:
+            institute_locations_list.append("Challenge 1: Falcon 2")
+            institute_locations_list.append("Challenge 1: CMP150")
+            institute_locations_list.append("Challenge 1: Sniper Rifle")
+            institute_locations_list.append("Challenge 1: DY357 Magnum")
+            institute_locations_list.append("Challenge 1: Dragon")
+
+            institute_locations_list.append("Challenge 2: Combat Knife")
+            institute_locations_list.append("Challenge 2: Falcon 2")
+            institute_locations_list.append("Challenge 2: Cyclone")
+            institute_locations_list.append("Challenge 2: Dragon")
+            institute_locations_list.append("Challenge 2: Rocket Launcher")
+
+            institute_locations_list.append("Challenge 3: MagSec 4")
+            institute_locations_list.append("Challenge 3: CMP150")
+            institute_locations_list.append("Challenge 3: Timed Mine")
+            institute_locations_list.append("Challenge 3: Dragon")
+            institute_locations_list.append("Challenge 3: AR34")
+
+            institute_locations_list.append("Challenge 4: MagSec 4")
+            institute_locations_list.append("Challenge 4: CMP150")
+            institute_locations_list.append("Challenge 4: Dragon")
+            institute_locations_list.append("Challenge 4: K7 Avenger")
+            institute_locations_list.append("Challenge 4: Shield")
+
+            institute_locations_list.append("Challenge 5: Cyclone")
+            institute_locations_list.append("Challenge 5: Grenade")
+            institute_locations_list.append("Challenge 5: AR34")
+            institute_locations_list.append("Challenge 5: FarSight XR-20")
+            institute_locations_list.append("Challenge 5: Shield")
+
+            institute_locations_list.append("Challenge 6: CMP150")
+            institute_locations_list.append("Challenge 6: DY357 Magnum")
+            institute_locations_list.append("Challenge 6: Shotgun")
+            institute_locations_list.append("Challenge 6: K7 Avenger")
+            institute_locations_list.append("Challenge 6: Shield")
+            institute_locations_list.append("Challenge 6: Briefcase")
+
+            institute_locations_list.append("Challenge 7: Falcon 2 (Silencer)")
+            institute_locations_list.append("Challenge 7: MagSec 4")
+            institute_locations_list.append("Challenge 7: Cyclone")
+            institute_locations_list.append("Challenge 7: Grenade")
+            institute_locations_list.append("Challenge 7: Shield")
+
+            institute_locations_list.append("Challenge 8: MagSec 4")
+            institute_locations_list.append("Challenge 8: K7 Avenger")
+            institute_locations_list.append("Challenge 8: Shotgun")
+            institute_locations_list.append("Challenge 8: SuperDragon")
+            institute_locations_list.append("Challenge 8: Shield")
+            institute_locations_list.append("Challenge 8: Briefcase")
+
+            institute_locations_list.append("Challenge 9: Falcon 2")
+            institute_locations_list.append("Challenge 9: DY357 Magnum")
+            institute_locations_list.append("Challenge 9: Timed Mine")
+            institute_locations_list.append("Challenge 9: Laptop Gun")
+            institute_locations_list.append("Challenge 9: FarSight XR-20")
+
+            institute_locations_list.append("Challenge 10: CMP150")
+            institute_locations_list.append("Challenge 10: Cyclone")
+            institute_locations_list.append("Challenge 10: Remote Mine")
+            institute_locations_list.append("Challenge 10: AR34")
+            institute_locations_list.append("Challenge 10: Shield")
+            institute_locations_list.append("Challenge 10: Data Uplink")
+
+            institute_locations_list.append("Challenge 11: MagSec 4")
+            institute_locations_list.append("Challenge 11: Tranquilizer")
+            institute_locations_list.append("Challenge 11: Shotgun")
+            institute_locations_list.append("Challenge 11: K7 Avenger")
+            institute_locations_list.append("Challenge 11: Shield")
+
+            institute_locations_list.append("Challenge 12: Falcon 2 (Scope)")
+            institute_locations_list.append("Challenge 12: Sniper Rifle")
+            institute_locations_list.append("Challenge 12: Shotgun")
+            institute_locations_list.append("Challenge 12: SuperDragon")
+            institute_locations_list.append("Challenge 12: Shield")
+
+            institute_locations_list.append("Challenge 13: Falcon 2 (Silencer)")
+            institute_locations_list.append("Challenge 13: Tranquilizer")
+            institute_locations_list.append("Challenge 13: Laptop Gun")
+            institute_locations_list.append("Challenge 13: Grenade")
+            institute_locations_list.append("Challenge 13: Reaper")
+
+            institute_locations_list.append("Challenge 14: Cyclone")
+            institute_locations_list.append("Challenge 14: SuperDragon")
+            institute_locations_list.append("Challenge 14: K7 Avenger")
+            institute_locations_list.append("Challenge 14: FarSight XR-20")
+            institute_locations_list.append("Challenge 14: Cloaking Device")
+            institute_locations_list.append("Challenge 14: Briefcase")
+
+            institute_locations_list.append("Challenge 15: MagSec 4")
+            institute_locations_list.append("Challenge 15: Dragon")
+            institute_locations_list.append("Challenge 15: Shotgun")
+            institute_locations_list.append("Challenge 15: Devastator")
+            institute_locations_list.append("Challenge 15: Shield")
+            institute_locations_list.append("Challenge 15: Briefcase")
+
+            institute_locations_list.append("Challenge 16: Falcon 2")
+            institute_locations_list.append("Challenge 16: K7 Avenger")
+            institute_locations_list.append("Challenge 16: SuperDragon")
+            institute_locations_list.append("Challenge 16: Proximity Mine")
+            institute_locations_list.append("Challenge 16: Shield")
+
+            institute_locations_list.append("Challenge 17: DY357 Magnum")
+            institute_locations_list.append("Challenge 17: AR34")
+            institute_locations_list.append("Challenge 17: Reaper")
+            institute_locations_list.append("Challenge 17: Slayer")
+            institute_locations_list.append("Challenge 17: Shield")
+
+            institute_locations_list.append("Challenge 18: Falcon 2")
+            institute_locations_list.append("Challenge 18: Phoenix")
+            institute_locations_list.append("Challenge 18: Tranquilizer")
+            institute_locations_list.append("Challenge 18: Laptop Gun")
+            institute_locations_list.append("Challenge 18: Shield")
+            institute_locations_list.append("Challenge 18: Cloaking Device")
+
+            institute_locations_list.append("Challenge 19: CMP150")
+            institute_locations_list.append("Challenge 19: Shotgun")
+            institute_locations_list.append("Challenge 19: Rocket Launcher")
+            institute_locations_list.append("Challenge 19: FarSight XR-20")
+            institute_locations_list.append("Challenge 19: Shield")
+            institute_locations_list.append("Challenge 19: Combat Boost")
+
+            institute_locations_list.append("Challenge 20: Mauler")
+            institute_locations_list.append("Challenge 20: Falcon 2")
+            institute_locations_list.append("Challenge 20: MagSec 4")
+            institute_locations_list.append("Challenge 20: DY357 Magnum")
+            institute_locations_list.append("Challenge 20: Shield")
+
+            institute_locations_list.append("Challenge 21: Mauler")
+            institute_locations_list.append("Challenge 21: Reaper")
+            institute_locations_list.append("Challenge 21: Shotgun")
+            institute_locations_list.append("Challenge 21: Callisto NTG")
+            institute_locations_list.append("Challenge 21: Cloaking Device")
+            institute_locations_list.append("Challenge 21: Data Uplink")
+
+            institute_locations_list.append("Challenge 22: Falcon 2")
+            institute_locations_list.append("Challenge 22: Sniper Rifle")
+            institute_locations_list.append("Challenge 22: Crossbow")
+            institute_locations_list.append("Challenge 22: K7 Avenger")
+            institute_locations_list.append("Challenge 22: Shield")
+            institute_locations_list.append("Challenge 22: Briefcase")
+
+            institute_locations_list.append("Challenge 23: MagSec 4")
+            institute_locations_list.append("Challenge 23: Grenade")
+            institute_locations_list.append("Challenge 23: Laptop Gun")
+            institute_locations_list.append("Challenge 23: RC-P120")
+            institute_locations_list.append("Challenge 23: Shield")
+            institute_locations_list.append("Challenge 23: Combat Boost")
+
+            institute_locations_list.append("Challenge 24: CMP150")
+            institute_locations_list.append("Challenge 24: Tranquilizer")
+            institute_locations_list.append("Challenge 24: Devastator")
+            institute_locations_list.append("Challenge 24: SuperDragon")
+            institute_locations_list.append("Challenge 24: DY357-LX")
+            institute_locations_list.append("Challenge 24: Briefcase")
+
+            institute_locations_list.append("Challenge 25: Mauler")
+            institute_locations_list.append("Challenge 25: N-Bomb")
+            institute_locations_list.append("Challenge 25: K7 Avenger")
+            institute_locations_list.append("Challenge 25: FarSight XR-20")
+            institute_locations_list.append("Challenge 25: Cloaking Device")
+
+            institute_locations_list.append("Challenge 26: Falcon 2")
+            institute_locations_list.append("Challenge 26: Mauler")
+            institute_locations_list.append("Challenge 26: Cyclone")
+            institute_locations_list.append("Challenge 26: Laptop Gun")
+            institute_locations_list.append("Challenge 26: Reaper")
+
+            institute_locations_list.append("Challenge 27: Falcon 2")
+            institute_locations_list.append("Challenge 27: MagSec 4")
+            institute_locations_list.append("Challenge 27: CMP150")
+            institute_locations_list.append("Challenge 27: Rocket Launcher")
+            institute_locations_list.append("Challenge 27: Shield")
+            institute_locations_list.append("Challenge 27: Data Uplink")
+
+            institute_locations_list.append("Challenge 28: Falcon 2")
+            institute_locations_list.append("Challenge 28: Falcon 2 (Silencer)")
+            institute_locations_list.append("Challenge 28: DY357 Magnum")
+            institute_locations_list.append("Challenge 28: AR34")
+            institute_locations_list.append("Challenge 28: Shotgun")
+            institute_locations_list.append("Challenge 28: Briefcase")
+
+            institute_locations_list.append("Challenge 29: Falcon 2")
+            institute_locations_list.append("Challenge 29: Cyclone")
+            institute_locations_list.append("Challenge 29: DY357 Magnum")
+            institute_locations_list.append("Challenge 29: CMP150")
+            institute_locations_list.append("Challenge 29: Dragon")
+
+            institute_locations_list.append("Challenge 30: Falcon 2")
+            institute_locations_list.append("Challenge 30: Falcon 2 (Scope)")
+            institute_locations_list.append("Challenge 30: MagSec 4")
+            institute_locations_list.append("Challenge 30: Mauler")
+            institute_locations_list.append("Challenge 30: DY357 Magnum")
 
     if world.options.glassanity:
         dd_central_locations_list.append("dD Central: Top Glass Railing (stairs between roof and 4F)")
@@ -2648,6 +3031,35 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
             defense_locations_list.append("CI Defense: Firing Range Glass 6")
             defense_locations_list.append("CI Defense: Firing Range Glass 7")
             defense_locations_list.append("CI Defense: Firing Range Glass 8")
+
+        if world.options.challenges:
+            institute_locations_list.append("Grid: Floor Glass 1")
+            institute_locations_list.append("Grid: Floor Glass 2")
+            institute_locations_list.append("Grid: Floor Glass 3")
+            institute_locations_list.append("Grid: Floor Glass 4")
+            institute_locations_list.append("Grid: Floor Glass 5")
+            institute_locations_list.append("Grid: Floor Glass 6")
+            institute_locations_list.append("Grid: Floor Glass 7")
+            institute_locations_list.append("Grid: Floor Glass 8")
+            institute_locations_list.append("Grid: Floor Glass 9")
+            institute_locations_list.append("Grid: Glass 1")
+            institute_locations_list.append("Grid: Glass 2")
+            institute_locations_list.append("Grid: Glass 3")
+            institute_locations_list.append("Grid: Glass 4")
+            institute_locations_list.append("Grid: Glass 5")
+            institute_locations_list.append("Grid: Glass 6")
+            institute_locations_list.append("Grid: Glass 7")
+            institute_locations_list.append("Grid: Glass 8")
+            institute_locations_list.append("Grid: Glass 9")
+            institute_locations_list.append("Grid: Glass 10")
+            institute_locations_list.append("Area 52: Glass 1")
+            institute_locations_list.append("Area 52: Glass 2")
+            institute_locations_list.append("Area 52: Glass 3")
+            institute_locations_list.append("Area 52: Glass 4")
+            institute_locations_list.append("Area 52: Glass 5")
+            institute_locations_list.append("Area 52: Glass 6")
+            institute_locations_list.append("Area 52: Glass 7")
+            institute_locations_list.append("Area 52: Glass 8")
 
 
     institute_locations = get_location_names_with_ids(institute_locations_list)

@@ -3625,6 +3625,365 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
                                                                                          & Has("Cloaking Device", options=[normal_and_veteran_logic], filtered_resolution=True),
     }
 
+    has_challenge_1 = Has("Challenge 1", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_2 = Has("Challenge 2", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_3 = Has("Challenge 3", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_4 = Has("Challenge 4", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_5 = Has("Challenge 5", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_6 = Has("Challenge 6", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_7 = Has("Challenge 7", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_8 = Has("Challenge 8", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_9 = Has("Challenge 9", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_10 = Has("Challenge 10", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_11 = Has("Challenge 11", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_12 = Has("Challenge 12", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_13 = Has("Challenge 13", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_14 = Has("Challenge 14", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_15 = Has("Challenge 15", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_16 = Has("Challenge 16", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_17 = Has("Challenge 17", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_18 = Has("Challenge 18", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_19 = Has("Challenge 19", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_20 = Has("Challenge 20", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_21 = Has("Challenge 21", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_22 = Has("Challenge 22", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_23 = Has("Challenge 23", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_24 = Has("Challenge 24", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_25 = Has("Challenge 25", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_26 = Has("Challenge 26", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_27 = Has("Challenge 27", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_28 = Has("Challenge 28", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_29 = Has("Challenge 29", options=[challenge_item_pool_filter], filtered_resolution=True)
+    has_challenge_30 = Has("Challenge 30", options=[challenge_item_pool_filter], filtered_resolution=True)
+
+    pickupsanity_rules_challenges = {
+        "Challenge 1: Falcon 2": has_challenge_1 & has_falcon2,
+        
+        "Challenge 1: CMP150": has_challenge_1 & has_cmp150,
+        
+        "Challenge 1: Sniper Rifle": has_challenge_1 & has_sniper_rifle,
+        
+        "Challenge 1: DY357 Magnum": has_challenge_1 & has_dy357,
+        
+        "Challenge 1: Dragon": has_challenge_1 & has_dragon,
+    
+        "Challenge 2: Combat Knife": has_challenge_2 & has_knife,
+        
+        "Challenge 2: Falcon 2": has_challenge_2 & has_falcon2,
+        
+        "Challenge 2: Cyclone": has_challenge_2 & has_cyclone,
+        
+        "Challenge 2: Dragon": has_challenge_2 & has_dragon,
+        
+        "Challenge 2: Rocket Launcher": has_challenge_2 & has_rocket_launcher,
+    
+        "Challenge 3: MagSec 4": has_challenge_3 & has_magsec4,
+        
+        "Challenge 3: CMP150": has_challenge_3 & has_cmp150,
+        
+        "Challenge 3: Timed Mine": has_challenge_3 & has_timed_mine,
+        
+        "Challenge 3: Dragon": has_challenge_3 & has_dragon,
+        
+        "Challenge 3: AR34": has_challenge_3 & has_ar34,
+    
+        "Challenge 4: MagSec 4": has_challenge_4 & has_magsec4,
+        
+        "Challenge 4: CMP150": has_challenge_4 & has_cmp150,
+        
+        "Challenge 4: Dragon": has_challenge_4 & has_dragon,
+        
+        "Challenge 4: K7 Avenger": has_challenge_4 & has_k7,
+        
+        "Challenge 4: Shield": has_challenge_4 & Has("Shield"),
+    
+        "Challenge 5: Cyclone": has_challenge_5 & has_cyclone,
+        
+        "Challenge 5: Grenade": has_challenge_5 & has_grenade,
+        
+        "Challenge 5: AR34": has_challenge_5 & has_ar34,
+        
+        "Challenge 5: FarSight XR-20": has_challenge_5 & has_farsight,
+        
+        "Challenge 5: Shield": has_challenge_5 & Has("Shield"),
+    
+        "Challenge 6: CMP150": has_challenge_6 & has_cmp150,
+        
+        "Challenge 6: DY357 Magnum": has_challenge_6 & has_dy357,
+        
+        "Challenge 6: Shotgun": has_challenge_6 & has_shotgun,
+        
+        "Challenge 6: K7 Avenger": has_challenge_6 & has_k7,
+        
+        "Challenge 6: Shield": has_challenge_6 & Has("Shield"),
+        
+        "Challenge 6: Briefcase": has_challenge_6 & Has("Briefcase"),
+    
+        "Challenge 7: Falcon 2 (Silencer)": has_challenge_7 & has_falcon2_silencer,
+        
+        "Challenge 7: MagSec 4": has_challenge_7 & has_magsec4,
+        
+        "Challenge 7: Cyclone": has_challenge_7 & has_cyclone,
+        
+        "Challenge 7: Grenade": has_challenge_7 & has_grenade,
+        
+        "Challenge 7: Shield": has_challenge_7 & Has("Shield"),
+    
+        "Challenge 8: MagSec 4": has_challenge_8 & has_magsec4,
+        
+        "Challenge 8: K7 Avenger": has_challenge_8 & has_k7,
+        
+        "Challenge 8: Shotgun": has_challenge_8 & has_shotgun,
+        
+        "Challenge 8: SuperDragon": has_challenge_8 & has_superdragon,
+        
+        "Challenge 8: Shield": has_challenge_8 & Has("Shield"),
+        
+        "Challenge 8: Briefcase": has_challenge_8 & Has("Briefcase"),
+    
+        "Challenge 9: Falcon 2": has_challenge_9 & has_falcon2,
+        
+        "Challenge 9: DY357 Magnum": has_challenge_9 & has_dy357,
+        
+        "Challenge 9: Timed Mine": has_challenge_9 & has_timed_mine,
+        
+        "Challenge 9: Laptop Gun": has_challenge_9 & has_laptop_gun,
+        
+        "Challenge 9: FarSight XR-20": has_challenge_9 & has_farsight,
+    
+        "Challenge 10: CMP150": has_challenge_10 & has_cmp150,
+        
+        "Challenge 10: Cyclone": has_challenge_10 & has_cyclone,
+        
+        "Challenge 10: Remote Mine": has_challenge_10 & has_remote_mine,
+        
+        "Challenge 10: AR34": has_challenge_10 & has_ar34,
+        
+        "Challenge 10: Shield": has_challenge_10 & Has("Shield"),
+        
+        "Challenge 10: Data Uplink": has_challenge_10 & Has("Data Uplink"),
+    
+        "Challenge 11: MagSec 4": has_challenge_11 & has_magsec4,
+        
+        "Challenge 11: Tranquilizer": has_challenge_11 & has_tranquilizer,
+        
+        "Challenge 11: Shotgun": has_challenge_11 & has_shotgun,
+        
+        "Challenge 11: K7 Avenger": has_challenge_11 & has_k7,
+        
+        "Challenge 11: Shield": has_challenge_11 & Has("Shield"),
+
+        "Challenge 12: Falcon 2 (Scope)": has_challenge_12 & has_falcon2_scope,
+
+        "Challenge 12: Sniper Rifle": has_challenge_12 & has_sniper_rifle,
+
+        "Challenge 12: Shotgun": has_challenge_12 & has_shotgun,
+
+        "Challenge 12: SuperDragon": has_challenge_12 & has_superdragon,
+
+        "Challenge 12: Shield": has_challenge_12 & Has("Shield"),
+    
+        "Challenge 13: Falcon 2 (Silencer)": has_challenge_13 & has_falcon2_silencer,
+
+        "Challenge 13: Tranquilizer": has_challenge_13 & has_tranquilizer,
+
+        "Challenge 13: Laptop Gun": has_challenge_13 & has_laptop_gun,
+
+        "Challenge 13: Grenade": has_challenge_13 & has_grenade,
+
+        "Challenge 13: Reaper": has_challenge_13 & has_reaper,
+
+        "Challenge 14: Cyclone": has_challenge_14 & has_cyclone,
+
+        "Challenge 14: SuperDragon": has_challenge_14 & has_superdragon,
+
+        "Challenge 14: K7 Avenger": has_challenge_14 & has_k7,
+
+        "Challenge 14: FarSight XR-20": has_challenge_14 & has_farsight,
+
+        "Challenge 14: Cloaking Device": has_challenge_14 & Has("Cloaking Device"),
+
+        "Challenge 14: Briefcase": has_challenge_14 & Has("Briefcase"),
+
+        "Challenge 15: MagSec 4": has_challenge_15 & has_magsec4,
+
+        "Challenge 15: Dragon": has_challenge_15 & has_dragon,
+
+        "Challenge 15: Shotgun": has_challenge_15 & has_shotgun,
+
+        "Challenge 15: Devastator": has_challenge_15 & has_devastator,
+
+        "Challenge 15: Shield": has_challenge_15 & Has("Shield"),
+
+        "Challenge 15: Briefcase": has_challenge_15 & Has("Briefcase"),
+
+        "Challenge 16: Falcon 2": has_challenge_16 & has_falcon2,
+
+        "Challenge 16: K7 Avenger": has_challenge_16 & has_k7,
+
+        "Challenge 16: SuperDragon": has_challenge_16 & has_superdragon,
+
+        "Challenge 16: Proximity Mine": has_challenge_16 & has_proxy_mine,
+
+        "Challenge 16: Shield": has_challenge_16 & Has("Shield"),
+    
+        "Challenge 17: DY357 Magnum": has_challenge_17 & has_dy357,
+
+        "Challenge 17: AR34": has_challenge_17 & has_ar34,
+
+        "Challenge 17: Reaper": has_challenge_17 & has_reaper,
+
+        "Challenge 17: Slayer": has_challenge_17 & has_slayer,
+
+        "Challenge 17: Shield": has_challenge_17 & Has("Shield"),
+
+        "Challenge 18: Falcon 2": has_challenge_18 & has_falcon2,
+
+        "Challenge 18: Phoenix": has_challenge_18 & has_phoenix,
+
+        "Challenge 18: Tranquilizer": has_challenge_18 & has_tranquilizer,
+
+        "Challenge 18: Laptop Gun": has_challenge_18 & has_laptop_gun,
+
+        "Challenge 18: Shield": has_challenge_18 & Has("Shield"),
+
+        "Challenge 18: Cloaking Device": has_challenge_18 & Has("Cloaking Device"),
+    
+        "Challenge 19: CMP150": has_challenge_19 & has_cmp150,
+
+        "Challenge 19: Shotgun": has_challenge_19 & has_shotgun,
+
+        "Challenge 19: Rocket Launcher": has_challenge_19 & has_rocket_launcher,
+
+        "Challenge 19: FarSight XR-20": has_challenge_19 & has_farsight,
+
+        "Challenge 19: Shield": has_challenge_19 & Has("Shield"),
+
+        "Challenge 19: Combat Boost": has_challenge_19 & Has("Combat Boost"),
+
+        "Challenge 20: Mauler": has_challenge_20 & has_mauler,
+
+        "Challenge 20: Falcon 2": has_challenge_20 & has_falcon2,
+
+        "Challenge 20: MagSec 4": has_challenge_20 & has_magsec4,
+
+        "Challenge 20: DY357 Magnum": has_challenge_20 & has_dy357,
+
+        "Challenge 20: Shield": has_challenge_20 & Has("Shield"),
+    
+        "Challenge 21: Mauler": has_challenge_21 & has_mauler,
+
+        "Challenge 21: Reaper": has_challenge_21 & has_reaper,
+
+        "Challenge 21: Shotgun": has_challenge_21 & has_shotgun,
+
+        "Challenge 21: Callisto NTG": has_challenge_21 & has_callisto,
+
+        "Challenge 21: Cloaking Device": has_challenge_21 & Has("Cloaking Device"),
+
+        "Challenge 21: Data Uplink": has_challenge_21 & Has("Data Uplink"),
+    
+        "Challenge 22: Falcon 2": has_challenge_22 & has_falcon2,
+
+        "Challenge 22: Sniper Rifle": has_challenge_22 & has_sniper_rifle,
+
+        "Challenge 22: Crossbow": has_challenge_22 & has_crossbow,
+
+        "Challenge 22: K7 Avenger": has_challenge_22 & has_k7,
+
+        "Challenge 22: Shield": has_challenge_22 & Has("Shield"),
+
+        "Challenge 22: Briefcase": has_challenge_22 & Has("Briefcase"),
+
+        "Challenge 23: MagSec 4": has_challenge_23 & has_magsec4,
+
+        "Challenge 23: Grenade": has_challenge_23 & has_grenade,
+
+        "Challenge 23: Laptop Gun": has_challenge_23 & has_laptop_gun,
+
+        "Challenge 23: RC-P120": has_challenge_23 & has_rcp120,
+
+        "Challenge 23: Shield": has_challenge_23 & Has("Shield"),
+
+        "Challenge 23: Combat Boost": has_challenge_23 & Has("Combat Boost"),
+    
+        "Challenge 24: CMP150": has_challenge_24 & has_cmp150,
+
+        "Challenge 24: Tranquilizer": has_challenge_24 & has_tranquilizer,
+
+        "Challenge 24: Devastator": has_challenge_24 & has_devastator,
+
+        "Challenge 24: SuperDragon": has_challenge_24 & has_superdragon,
+
+        "Challenge 24: DY357-LX": has_challenge_24 & has_dy357lx,
+
+        "Challenge 24: Briefcase": has_challenge_24 & Has("Briefcase"),
+    
+        "Challenge 25: Mauler": has_challenge_25 & has_mauler,
+
+        "Challenge 25: N-Bomb": has_challenge_25 & has_nbomb,
+
+        "Challenge 25: K7 Avenger": has_challenge_25 & has_k7,
+
+        "Challenge 25: FarSight XR-20": has_challenge_25 & has_farsight,
+
+        "Challenge 25: Cloaking Device": has_challenge_25 & Has("Cloaking Device"),
+
+        "Challenge 26: Falcon 2": has_challenge_26 & has_falcon2,
+
+        "Challenge 26: Mauler": has_challenge_26 & has_mauler,
+
+        "Challenge 26: Cyclone": has_challenge_26 & has_cyclone,
+
+        "Challenge 26: Laptop Gun": has_challenge_26 & has_laptop_gun,
+
+        "Challenge 26: Reaper": has_challenge_26 & has_reaper,
+
+        "Challenge 27: Falcon 2": has_challenge_27 & has_falcon2,
+
+        "Challenge 27: MagSec 4": has_challenge_27 & has_magsec4,
+
+        "Challenge 27: CMP150": has_challenge_27 & has_cmp150,
+
+        "Challenge 27: Rocket Launcher": has_challenge_27 & has_rocket_launcher,
+
+        "Challenge 27: Shield": has_challenge_27 & Has("Shield"),
+
+        "Challenge 27: Data Uplink": has_challenge_27 & Has("Data Uplink"),
+    
+        "Challenge 28: Falcon 2": has_challenge_28 & has_falcon2,
+
+        "Challenge 28: Falcon 2 (Silencer)": has_challenge_28 & has_falcon2_silencer,
+
+        "Challenge 28: DY357 Magnum": has_challenge_28 & has_dy357,
+
+        "Challenge 28: AR34": has_challenge_28 & has_ar34,
+
+        "Challenge 28: Shotgun": has_challenge_28 & has_shotgun,
+
+        "Challenge 28: Briefcase": has_challenge_28 & Has("Briefcase"),
+    
+        "Challenge 29: Falcon 2": has_challenge_29 & has_falcon2,
+
+        "Challenge 29: Cyclone": has_challenge_29 & has_cyclone,
+
+        "Challenge 29: DY357 Magnum": has_challenge_29 & has_dy357,
+
+        "Challenge 29: CMP150": has_challenge_29 & has_cmp150,
+
+        "Challenge 29: Dragon": has_challenge_29 & has_dragon,
+
+        "Challenge 30: Falcon 2": has_challenge_30 & has_falcon2,
+
+        "Challenge 30: Falcon 2 (Scope)": has_challenge_30 & has_falcon2_scope,
+
+        "Challenge 30: MagSec 4": has_challenge_30 & has_magsec4,
+
+        "Challenge 30: Mauler": has_challenge_30 & has_mauler,
+
+        "Challenge 30: DY357 Magnum": has_challenge_30 & has_dy357,
+    }
+
     # Glassanity Rules
     can_break_strong_glass = ((all_guns_filter & HasAny("Slayer", "Rocket Launcher")) 
                              | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Slayer"])
@@ -4829,6 +5188,9 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
 
         if "Perfect Agent" in world.options.difficulties:
             add_rules(world, pickupsanity_rules_perfect)
+
+        if world.options.challenges:
+            add_rules(world, pickupsanity_rules_challenges)
 
     if world.options.glassanity:
         add_rules(world, glassanity_rules)

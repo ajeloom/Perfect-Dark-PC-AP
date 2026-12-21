@@ -812,7 +812,8 @@ def create_item_with_correct_classification(world: PerfectDarkWorld, name: str) 
         classification = ItemClassification.progression | ItemClassification.useful
 
     if has_challenges(world) \
-            and world.options.challenge_logic.value == ChallengeLogic.option_strict \
+            and (world.options.challenge_logic.value == ChallengeLogic.option_strict
+            or world.options.pickupsanity) \
             and name == "Combat Boost":
         classification = ItemClassification.progression | ItemClassification.useful
 
