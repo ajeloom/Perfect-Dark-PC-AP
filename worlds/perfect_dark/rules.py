@@ -2541,7 +2541,7 @@ def set_all_location_rules(world: PerfectDarkWorld) -> None:
             & Has("President", options=[npc_filter], filtered_resolution=True)
             & complete_afo_weapons,
 
-        "Air Force One (Perfect Agent): Secure Air Force One flight plan": 
+        "Air Force One (Perfect Agent): Secure Air Force One flight path": 
             HAS_AFO_PF_AGENT
             & Has("Suitcase")
             & HAS_AFO_LIFT_KEY

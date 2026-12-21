@@ -229,7 +229,7 @@ LOCATION_NAME_TO_ID = {
 	"Air Force One (Perfect Agent): Locate and retrieve equipment": 194,
 	"Air Force One (Perfect Agent): Locate President": 195,
 	"Air Force One (Perfect Agent): Get President to escape capsule": 196,
-	"Air Force One (Perfect Agent): Secure Air Force One flight plan": 197,
+	"Air Force One (Perfect Agent): Secure Air Force One flight path": 197,
 	"Air Force One (Perfect Agent): Detach UFO from Air Force One": 198,
 	"Crash Site (Perfect Agent): Retrieve Presidential medical scanner": 199,
 	"Crash Site (Perfect Agent): Activate distress beacon": 200,
@@ -1626,7 +1626,7 @@ def create_regular_locations(world: PerfectDarkWorld) -> None:
         afo_locations_list.append("Air Force One (Perfect Agent): Locate and retrieve equipment")
         afo_locations_list.append("Air Force One (Perfect Agent): Locate President")
         afo_locations_list.append("Air Force One (Perfect Agent): Get President to escape capsule")
-        afo_locations_list.append("Air Force One (Perfect Agent): Secure Air Force One flight plan")
+        afo_locations_list.append("Air Force One (Perfect Agent): Secure Air Force One flight path")
         afo_locations_list.append("Air Force One (Perfect Agent): Detach UFO from Air Force One")
         afo_locations_list.append("Complete: Air Force One (Perfect Agent)")
 
