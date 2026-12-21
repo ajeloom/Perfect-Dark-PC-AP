@@ -318,9 +318,8 @@ PROGRESSIVE_EXPLOSIVE_NAME_TO_ID = {
     "Grenade": 3,
     "Slayer": 4,
     "Remote Mine": 5,
-    "N-Bomb": 6,
-    "Rocket Launcher": 7,
-    "Devastator": 8,
+    "Rocket Launcher": 6,
+    "Devastator": 7,
 }
 
 PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID = {
@@ -332,7 +331,8 @@ PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID = {
     "Sniper Rifle": 6,
     "Shotgun": 7,
     "Reaper": 8,
-    "FarSight XR-20": 9,
+    "N-Bomb": 9,
+    "FarSight XR-20": 10,
 }
 
 weapon_types = ("Progressive Pistol", "Progressive SMG", "Progressive Rifle", "Progressive Explosive")
@@ -481,7 +481,7 @@ has_grenade = (Has("Grenade")
 
 has_nbomb = (Has("N-Bomb")
             | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["N-Bomb"])
-            | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["N-Bomb"]))
+            | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["N-Bomb"]))
 
 has_timed_mine = (Has("Timed Mine")
                  | Has("Progressive Weapon", count=PROGRESSIVE_WEAPON_NAME_TO_ID["Timed Mine"])
@@ -5882,17 +5882,15 @@ def set_all_extra_location_rules(world: PerfectDarkWorld) -> None:
                         | (strict_logic
                             & Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"])
                             & Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"])
-                            & Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["N-Bomb"])
                             & Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"]))
                         | (normal_logic
-                            & Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["N-Bomb"])
+                            & Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["N-Bomb"])
                             & (Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"])
                                 | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"])
                                 | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"])))
                         | Has("Progressive Pistol", count=PROGRESSIVE_PISTOL_NAME_TO_ID["Mauler"], options=[hard_logic])
                         | Has("Progressive Rifle", count=PROGRESSIVE_RIFLE_NAME_TO_ID["K7 Avenger"], options=[hard_logic])
-                        | Has("Progressive Explosive", count=PROGRESSIVE_EXPLOSIVE_NAME_TO_ID["N-Bomb"], options=[hard_logic])
-                        | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["FarSight XR-20"], options=[hard_logic])),
+                        | Has("Progressive Other Weapon", count=PROGRESSIVE_OTHER_WEAPON_NAME_TO_ID["N-Bomb"], options=[hard_logic])),
 
         "Challenge 26": Has("Challenge 26", options=[challenge_item_pool_filter], filtered_resolution=True)
                         & (HasAll("Falcon 2", "Mauler", "Cyclone", "Laptop Gun", "Reaper", options=[strict_and_normal_logic])

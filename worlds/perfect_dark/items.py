@@ -1047,9 +1047,9 @@ def create_all_items(world:PerfectDarkWorld) -> None:
             itempool.append(world.create_item("Progressive SMG"))
         for _ in range(6):
             itempool.append(world.create_item("Progressive Rifle"))
-        for _ in range(8):
+        for _ in range(7):
             itempool.append(world.create_item("Progressive Explosive"))
-        for _ in range(9):
+        for _ in range(10):
             itempool.append(world.create_item("Progressive Other Weapon"))
 
 
